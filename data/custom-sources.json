@@ -1,11 +1,44 @@
 {
-  "generated_at": "2026-11-28T13:55:58.254726+00:00",
+  "generated_at": "2026-11-28T21:36:43.375506+00:00",
   "window_hours": 72,
   "source_count": 21,
-  "count": 91,
+  "count": 88,
   "items": [
     {
-      "id": "the-decoder-3714682947",
+      "id": "the-decoder-2000543053",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods. Simulated tests alone don't prove that monitors will hold up ...",
+      "link": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "published_at": "2026-11-28T18:46:09+00:00"
+    },
+    {
+      "id": "simon-willison-4829727412",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "summary": "<p>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as <a href=\"https://simonwillison.net/2026/Nov/24/llm-inflection-points/#3d-modeling-and-game-development-in-september-october\">discussed here previously</a>), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are <em>defined using code</em> you (or the ...",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "published_at": "2026-11-28T17:45:40+00:00"
+    },
+    {
+      "id": "the-decoder-4749480613",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/03/terence_tao_ai_math.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies \"toxic waste,\" saying the models solve problems but can't explain their results. Tao hopes for a new division of labor where AI delivers the first rough soluti...",
+      "link": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+      "published_at": "2026-11-28T14:45:01+00:00"
+    },
+    {
+      "id": "the-decoder-9882506154",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -16,7 +49,7 @@
       "published_at": "2026-11-28T13:42:00+00:00"
     },
     {
-      "id": "the-decoder-1001933487",
+      "id": "the-decoder-5613871307",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -27,7 +60,7 @@
       "published_at": "2026-11-28T11:12:30+00:00"
     },
     {
-      "id": "the-decoder-8465197014",
+      "id": "the-decoder-1225402144",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -38,7 +71,7 @@
       "published_at": "2026-11-28T10:48:18+00:00"
     },
     {
-      "id": "latent-space-8603733170",
+      "id": "latent-space-6423511395",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -49,7 +82,7 @@
       "published_at": "2026-11-28T03:45:59+00:00"
     },
     {
-      "id": "leiphone-4785620577",
+      "id": "leiphone-8380914508",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -60,7 +93,7 @@
       "published_at": "2026-11-28T02:40:00+00:00"
     },
     {
-      "id": "geekpark-4441688381",
+      "id": "geekpark-4254431504",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -71,7 +104,7 @@
       "published_at": "2026-11-28T00:53:50+00:00"
     },
     {
-      "id": "simon-willison-3658516636",
+      "id": "simon-willison-5512705864",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -82,7 +115,7 @@
       "published_at": "2026-11-27T23:57:17+00:00"
     },
     {
-      "id": "latent-space-821864886",
+      "id": "latent-space-3369482643",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -93,7 +126,7 @@
       "published_at": "2026-11-27T22:19:18+00:00"
     },
     {
-      "id": "the-decoder-4185709137",
+      "id": "the-decoder-369241361",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -104,7 +137,7 @@
       "published_at": "2026-11-27T19:38:37+00:00"
     },
     {
-      "id": "leiphone-4249662873",
+      "id": "leiphone-1796703915",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -115,7 +148,7 @@
       "published_at": "2026-11-27T19:14:00+00:00"
     },
     {
-      "id": "leiphone-3986698769",
+      "id": "leiphone-5367077324",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -126,7 +159,7 @@
       "published_at": "2026-11-27T19:06:00+00:00"
     },
     {
-      "id": "the-decoder-9427147905",
+      "id": "the-decoder-3758229582",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -137,7 +170,7 @@
       "published_at": "2026-11-27T18:27:02+00:00"
     },
     {
-      "id": "the-decoder-9913877062",
+      "id": "the-decoder-2558468809",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -148,7 +181,7 @@
       "published_at": "2026-11-27T16:58:56+00:00"
     },
     {
-      "id": "the-decoder-4881756907",
+      "id": "the-decoder-6625555103",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -159,7 +192,7 @@
       "published_at": "2026-11-27T16:06:43+00:00"
     },
     {
-      "id": "the-decoder-6493108567",
+      "id": "the-decoder-1253599534",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -170,29 +203,7 @@
       "published_at": "2026-11-27T16:05:23+00:00"
     },
     {
-      "id": "the-decoder-8585658089",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Rockstar's AI dilemma: Can GTA 6's staggered release model survive coding agents?",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1152\" src=\"https://the-decoder.com/wp-content/uploads/2026/11/Rockstar-logo-reihe.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"2048\" /></p>\n<p>        More than 40 projects are working to bring a leaked Xbox build of GTA 6 to PC through reverse engineering just days after its $3.79 billion record console launch. AI coding agents like Claude Code are speeding up the process so much that an early unofficial multiplayer mode is already running. Rockstar's delayed PC business model is coming under pressure.</p>\n<p>...",
-      "link": "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/",
-      "published_at": "2026-11-27T15:37:47+00:00"
-    },
-    {
-      "id": "the-decoder-4948067148",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "SAP plans to cut at least 10,000 jobs as it pivots to AI",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/05/SAP-Logo-Silouette.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        SAP is preparing to eliminate at least 10,000 positions as part of a sweeping AI restructuring, Bloomberg reports, citing people familiar with the matter.</p>\n<p>The article <a href=\"https://the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai/\">SAP plans to cut at least 10,000 jobs as it pivots to AI</a> appeared first on <a href=\"https://the-de...",
-      "link": "https://the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai/",
-      "published_at": "2026-11-27T14:57:25+00:00"
-    },
-    {
-      "id": "leiphone-2319483612",
+      "id": "leiphone-5839987079",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -203,7 +214,7 @@
       "published_at": "2026-11-27T12:24:00+00:00"
     },
     {
-      "id": "leiphone-3355207951",
+      "id": "leiphone-6274219973",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -214,7 +225,7 @@
       "published_at": "2026-11-27T12:23:00+00:00"
     },
     {
-      "id": "leiphone-3211252269",
+      "id": "leiphone-7688625406",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -225,7 +236,7 @@
       "published_at": "2026-11-27T10:28:00+00:00"
     },
     {
-      "id": "leiphone-4250439808",
+      "id": "leiphone-4876256177",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -236,7 +247,7 @@
       "published_at": "2026-11-27T09:56:00+00:00"
     },
     {
-      "id": "leiphone-5173819591",
+      "id": "leiphone-306511833",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -247,7 +258,7 @@
       "published_at": "2026-11-27T09:37:00+00:00"
     },
     {
-      "id": "geekpark-7190048568",
+      "id": "geekpark-3033851954",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -258,7 +269,7 @@
       "published_at": "2026-11-27T09:26:31+00:00"
     },
     {
-      "id": "thelec-7610678794",
+      "id": "thelec-2716311912",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -269,7 +280,7 @@
       "published_at": "2026-11-27T09:03:33+00:00"
     },
     {
-      "id": "thelec-1393880716",
+      "id": "thelec-7748327074",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -280,7 +291,7 @@
       "published_at": "2026-11-27T09:03:33+00:00"
     },
     {
-      "id": "thelec-1089156106",
+      "id": "thelec-9663629202",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -291,7 +302,7 @@
       "published_at": "2026-11-27T09:03:33+00:00"
     },
     {
-      "id": "leiphone-8807522573",
+      "id": "leiphone-7764455662",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -302,7 +313,7 @@
       "published_at": "2026-11-27T08:41:00+00:00"
     },
     {
-      "id": "geekpark-5561377680",
+      "id": "geekpark-3104400692",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -313,7 +324,7 @@
       "published_at": "2026-11-27T08:29:54+00:00"
     },
     {
-      "id": "leiphone-7051931705",
+      "id": "leiphone-937150934",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -324,7 +335,7 @@
       "published_at": "2026-11-27T08:18:00+00:00"
     },
     {
-      "id": "leiphone-1916423025",
+      "id": "leiphone-4130215356",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -335,7 +346,7 @@
       "published_at": "2026-11-27T07:43:00+00:00"
     },
     {
-      "id": "geekpark-9391461053",
+      "id": "geekpark-3358652127",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -346,7 +357,7 @@
       "published_at": "2026-11-27T07:16:24+00:00"
     },
     {
-      "id": "leiphone-5475635171",
+      "id": "leiphone-4732942643",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -357,7 +368,7 @@
       "published_at": "2026-11-27T07:10:00+00:00"
     },
     {
-      "id": "thelec-9144343559",
+      "id": "thelec-6463176722",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -368,7 +379,7 @@
       "published_at": "2026-11-27T07:00:27+00:00"
     },
     {
-      "id": "thelec-6942675852",
+      "id": "thelec-1899936931",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -379,7 +390,7 @@
       "published_at": "2026-11-27T07:00:25+00:00"
     },
     {
-      "id": "thelec-1239509353",
+      "id": "thelec-9858782053",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -390,7 +401,7 @@
       "published_at": "2026-11-27T06:59:59+00:00"
     },
     {
-      "id": "thelec-3958749915",
+      "id": "thelec-5538579802",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -401,7 +412,7 @@
       "published_at": "2026-11-27T06:59:29+00:00"
     },
     {
-      "id": "thelec-9849406430",
+      "id": "thelec-5388025011",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -412,7 +423,7 @@
       "published_at": "2026-11-27T06:59:24+00:00"
     },
     {
-      "id": "thelec-8635585627",
+      "id": "thelec-2143550835",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -423,7 +434,7 @@
       "published_at": "2026-11-27T06:59:15+00:00"
     },
     {
-      "id": "thelec-5612817730",
+      "id": "thelec-1285577460",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -434,7 +445,7 @@
       "published_at": "2026-11-27T06:59:07+00:00"
     },
     {
-      "id": "thelec-3431331041",
+      "id": "thelec-8188294557",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -445,7 +456,7 @@
       "published_at": "2026-11-27T06:59:03+00:00"
     },
     {
-      "id": "thelec-7649327300",
+      "id": "thelec-4670889534",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -456,7 +467,7 @@
       "published_at": "2026-11-27T06:58:58+00:00"
     },
     {
-      "id": "thelec-144654132",
+      "id": "thelec-1024716580",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -467,7 +478,7 @@
       "published_at": "2026-11-27T06:58:58+00:00"
     },
     {
-      "id": "thelec-1266287997",
+      "id": "thelec-5035791536",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -478,7 +489,7 @@
       "published_at": "2026-11-27T06:58:58+00:00"
     },
     {
-      "id": "thelec-4227547709",
+      "id": "thelec-9542774257",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -489,7 +500,7 @@
       "published_at": "2026-11-27T06:58:58+00:00"
     },
     {
-      "id": "thelec-5648725642",
+      "id": "thelec-273916742",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -500,7 +511,7 @@
       "published_at": "2026-11-27T06:58:58+00:00"
     },
     {
-      "id": "thelec-9061854642",
+      "id": "thelec-9811863003",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -511,7 +522,7 @@
       "published_at": "2026-11-27T06:58:58+00:00"
     },
     {
-      "id": "thelec-4382826977",
+      "id": "thelec-157607902",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -522,7 +533,7 @@
       "published_at": "2026-11-27T06:58:41+00:00"
     },
     {
-      "id": "thelec-9070839477",
+      "id": "thelec-7623379908",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -533,7 +544,7 @@
       "published_at": "2026-11-27T06:58:32+00:00"
     },
     {
-      "id": "leiphone-102672818",
+      "id": "leiphone-6766544844",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -544,7 +555,7 @@
       "published_at": "2026-11-27T06:46:00+00:00"
     },
     {
-      "id": "leiphone-8188038349",
+      "id": "leiphone-4138185813",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -555,7 +566,7 @@
       "published_at": "2026-11-27T06:26:00+00:00"
     },
     {
-      "id": "leiphone-8584126865",
+      "id": "leiphone-3981873660",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -566,7 +577,7 @@
       "published_at": "2026-11-27T05:52:00+00:00"
     },
     {
-      "id": "leiphone-5886250944",
+      "id": "leiphone-1077798462",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -577,7 +588,7 @@
       "published_at": "2026-11-27T05:25:00+00:00"
     },
     {
-      "id": "leiphone-2754614129",
+      "id": "leiphone-1182733358",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -588,7 +599,7 @@
       "published_at": "2026-11-27T05:22:00+00:00"
     },
     {
-      "id": "leiphone-3366436547",
+      "id": "leiphone-3715403716",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -599,7 +610,7 @@
       "published_at": "2026-11-27T03:47:00+00:00"
     },
     {
-      "id": "leiphone-3798752160",
+      "id": "leiphone-5521259422",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -610,7 +621,7 @@
       "published_at": "2026-11-27T03:07:00+00:00"
     },
     {
-      "id": "leiphone-7176503642",
+      "id": "leiphone-917437293",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -621,7 +632,7 @@
       "published_at": "2026-11-27T02:58:00+00:00"
     },
     {
-      "id": "thelec-2430000383",
+      "id": "thelec-6542512498",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -632,7 +643,7 @@
       "published_at": "2026-11-27T00:58:01+00:00"
     },
     {
-      "id": "thelec-4942680585",
+      "id": "thelec-3023467072",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -643,7 +654,7 @@
       "published_at": "2026-11-27T00:58:01+00:00"
     },
     {
-      "id": "thelec-1658501109",
+      "id": "thelec-6657997532",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -654,7 +665,7 @@
       "published_at": "2026-11-27T00:58:01+00:00"
     },
     {
-      "id": "thelec-9782938782",
+      "id": "thelec-8683263587",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -665,7 +676,7 @@
       "published_at": "2026-11-27T00:58:01+00:00"
     },
     {
-      "id": "thelec-7480605591",
+      "id": "thelec-9833467148",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -676,7 +687,7 @@
       "published_at": "2026-11-27T00:58:01+00:00"
     },
     {
-      "id": "thelec-3594630063",
+      "id": "thelec-8858111439",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -687,7 +698,7 @@
       "published_at": "2026-11-27T00:58:01+00:00"
     },
     {
-      "id": "thelec-2444352744",
+      "id": "thelec-4209188390",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -698,7 +709,7 @@
       "published_at": "2026-11-27T00:58:01+00:00"
     },
     {
-      "id": "geekpark-2943449740",
+      "id": "geekpark-4097494857",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -709,7 +720,7 @@
       "published_at": "2026-11-27T00:43:10+00:00"
     },
     {
-      "id": "simon-willison-6910056437",
+      "id": "simon-willison-6502569617",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -720,7 +731,7 @@
       "published_at": "2026-11-27T00:26:17+00:00"
     },
     {
-      "id": "huggingface-8993442707",
+      "id": "huggingface-2674097804",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -731,7 +742,7 @@
       "published_at": "2026-11-27T00:00:00+00:00"
     },
     {
-      "id": "latent-space-6374916477",
+      "id": "latent-space-903139000",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -742,7 +753,7 @@
       "published_at": "2026-11-26T23:02:48+00:00"
     },
     {
-      "id": "thelec-464234530",
+      "id": "thelec-4332004328",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -753,7 +764,7 @@
       "published_at": "2026-11-26T22:57:59+00:00"
     },
     {
-      "id": "thelec-2995387065",
+      "id": "thelec-9207214551",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -764,7 +775,7 @@
       "published_at": "2026-11-26T22:57:47+00:00"
     },
     {
-      "id": "thelec-6418694432",
+      "id": "thelec-7736185760",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -775,7 +786,7 @@
       "published_at": "2026-11-26T22:57:38+00:00"
     },
     {
-      "id": "simon-willison-9448773474",
+      "id": "simon-willison-8515819938",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -786,7 +797,7 @@
       "published_at": "2026-11-26T15:09:31+00:00"
     },
     {
-      "id": "nvidia-blog-5027383034",
+      "id": "nvidia-blog-5313030144",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -797,7 +808,7 @@
       "published_at": "2026-11-26T14:00:22+00:00"
     },
     {
-      "id": "huggingface-536191482",
+      "id": "huggingface-6120449842",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -808,7 +819,7 @@
       "published_at": "2026-11-26T11:37:17+00:00"
     },
     {
-      "id": "geekpark-5758560159",
+      "id": "geekpark-1447467811",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -819,7 +830,7 @@
       "published_at": "2026-11-26T09:04:47+00:00"
     },
     {
-      "id": "geekpark-4244485054",
+      "id": "geekpark-6465051633",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -830,7 +841,7 @@
       "published_at": "2026-11-26T08:38:54+00:00"
     },
     {
-      "id": "simon-willison-4410524191",
+      "id": "simon-willison-3189155660",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -841,7 +852,7 @@
       "published_at": "2026-11-26T06:08:25+00:00"
     },
     {
-      "id": "simon-willison-7137794686",
+      "id": "simon-willison-4309022761",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -852,7 +863,7 @@
       "published_at": "2026-11-26T05:08:46+00:00"
     },
     {
-      "id": "huggingface-2252717877",
+      "id": "huggingface-6511348983",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -863,7 +874,7 @@
       "published_at": "2026-11-26T05:05:36+00:00"
     },
     {
-      "id": "thelec-2531313520",
+      "id": "thelec-9138190709",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -874,7 +885,7 @@
       "published_at": "2026-11-26T01:26:01+00:00"
     },
     {
-      "id": "thelec-2255466013",
+      "id": "thelec-7128901884",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -885,7 +896,7 @@
       "published_at": "2026-11-26T00:56:06+00:00"
     },
     {
-      "id": "thelec-9002573068",
+      "id": "thelec-5952619706",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -896,7 +907,7 @@
       "published_at": "2026-11-26T00:56:06+00:00"
     },
     {
-      "id": "geekpark-78619962",
+      "id": "geekpark-3326652257",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -907,7 +918,7 @@
       "published_at": "2026-11-26T00:19:57+00:00"
     },
     {
-      "id": "thelec-6545681920",
+      "id": "thelec-1860358675",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -918,7 +929,7 @@
       "published_at": "2026-11-26T00:08:01+00:00"
     },
     {
-      "id": "huggingface-7775329315",
+      "id": "huggingface-9382841577",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -929,7 +940,7 @@
       "published_at": "2026-11-26T00:00:00+00:00"
     },
     {
-      "id": "simon-willison-2513770567",
+      "id": "simon-willison-5631883858",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -940,7 +951,7 @@
       "published_at": "2026-11-25T23:26:32+00:00"
     },
     {
-      "id": "latent-space-9031328398",
+      "id": "latent-space-9677599832",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -951,7 +962,7 @@
       "published_at": "2026-11-25T22:28:01+00:00"
     },
     {
-      "id": "latent-space-7699116105",
+      "id": "latent-space-2881530557",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -960,50 +971,6 @@
       "summary": "November 25, 2026 — From Erdős problems to new bounds for matrix multiplication and Fourier transforms.",
       "link": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
       "published_at": "2026-11-25T22:23:41+00:00"
-    },
-    {
-      "id": "huggingface-756510175",
-      "source_id": "huggingface",
-      "source_name": "HuggingFace Blog",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "Where scientists draw the line on AI agents",
-      "summary": "",
-      "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "published_at": "2026-11-25T18:52:55+00:00"
-    },
-    {
-      "id": "simon-willison-8227792904",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "datasette-charts 0.3a0",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.3a0\">datasette-charts 0.3a0</a></p>\n        <p>I added chart annotations to <a href=\"https://github.com/datasette/datasette-charts\">datasette-charts</a>!</p>\n<p>You can now render a chart and then annotate it with lines, shaded areas, labels, or a combination of the three.</p>\n<p>A chart with annotations looks like this:</p>\n<p><img alt=\"Screenshot of an annotated bar chart with the y-axis label &quot;↑ Total capacity_mw&quot;, showing blue bars for each decade from 1950 to 2010. Capacity is l...",
-      "link": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
-      "published_at": "2026-11-25T18:16:50+00:00"
-    },
-    {
-      "id": "google-research-6053966451",
-      "source_id": "google-research",
-      "source_name": "Google Research",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "Verifiable Social Reasoning for LLM Assistants",
-      "summary": "Generative AI",
-      "link": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
-      "published_at": "2026-11-25T17:10:27+00:00"
-    },
-    {
-      "id": "github-ai-4673205211",
-      "source_id": "github-ai",
-      "source_name": "GitHub AI & ML",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "How to choose the next safe step in application modernization",
-      "summary": "<p>Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill.</p>\n<p>The post <a href=\"https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/\">How to choose the next safe step in application modernization</a> appeared first on <a href=\"https://github.blog\">The GitHub Blog</a>.</p>",
-      "link": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-      "published_at": "2026-11-25T15:00:00+00:00"
     }
   ]
 }
