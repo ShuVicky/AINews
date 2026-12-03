@@ -1,22 +1,715 @@
 {
-  "generated_at": "2026-12-02T16:36:29.353196+00:00",
+  "generated_at": "2026-12-03T18:38:26.388247+00:00",
   "window_hours": 72,
   "source_count": 21,
-  "count": 149,
+  "count": 152,
   "items": [
     {
-      "id": "huggingface-4214264987",
+      "id": "nvidia-blog-5412348758",
+      "source_id": "nvidia-blog",
+      "source_name": "NVIDIA Blog",
+      "category": "ai-products",
+      "module": "🛠️ 产品与工具",
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, [&#8230;]",
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "published_at": "2026-12-03T17:43:50+00:00"
+    },
+    {
+      "id": "google-research-9395820609",
+      "source_id": "google-research",
+      "source_name": "Google Research",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "summary": "Generative AI",
+      "link": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "published_at": "2026-12-03T17:11:00+00:00"
+    },
+    {
+      "id": "nvidia-blog-871028110",
+      "source_id": "nvidia-blog",
+      "source_name": "NVIDIA Blog",
+      "category": "ai-products",
+      "module": "🛠️ 产品与工具",
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C.  Kelleher, senior director and global head of business [&#8230;]",
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "published_at": "2026-12-03T16:00:33+00:00"
+    },
+    {
+      "id": "huggingface-8220654744",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
       "module": "🤖 模型与研究",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "summary": "",
-      "link": "https://huggingface.co/blog/allenai/molmoweb2",
-      "published_at": "2026-12-02T15:59:23+00:00"
+      "link": "https://huggingface.co/blog/allenai/molmo3",
+      "published_at": "2026-12-03T15:55:32+00:00"
     },
     {
-      "id": "huggingface-1646809475",
+      "id": "the-decoder-4427510540",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/Kryptographie-NSA-BSI-Anthropic.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudflare has moved its migration timeline up by two years, and CEO Matthew Prince offered a cryptic warning: \"Yes, we were briefed...",
+      "link": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+      "published_at": "2026-12-03T14:21:39+00:00"
+    },
+    {
+      "id": "the-decoder-7124545177",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Leading AI models are becoming increasingly difficult to monitor",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/neuro_net_cot_blind.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI's GPT-6 Astra solves complex math problems with no visible calculation process, and Anthropic's Claude Mythos 5.2 suspects it's being tested 96 percent of the time. The safety net AI monitors provide is full of holes, and UK AISI sees no signs of that changing.</p>\n<p>The arti...",
+      "link": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+      "published_at": "2026-12-03T14:15:24+00:00"
+    },
+    {
+      "id": "the-decoder-8604018298",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Mistral AI applies language model architecture to vehicle crash physics",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1152\" src=\"https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"2048\" /></p>\n<p>        Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model weights are set to be released openly on Hugging Face starting in January 2027.</p>\n<p>The artic...",
+      "link": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+      "published_at": "2026-12-03T14:00:08+00:00"
+    },
+    {
+      "id": "openai-news-8587628653",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "link": "https://openai.com/business/customer-stories/intuit",
+      "published_at": "2026-12-03T14:00:00+00:00"
+    },
+    {
+      "id": "mit-tech-review-2820149502",
+      "source_id": "mit-tech-review",
+      "source_name": "MIT Technology Review",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Rethinking governance for AI at scale",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint&#8230;",
+      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "published_at": "2026-12-03T14:00:00+00:00"
+    },
+    {
+      "id": "mit-tech-review-8552486442",
+      "source_id": "mit-tech-review",
+      "source_name": "MIT Technology Review",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Building for two complementary modes of AI work",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,&#8230;",
+      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "published_at": "2026-12-03T14:00:00+00:00"
+    },
+    {
+      "id": "mistral-3535588685",
+      "source_id": "mistral",
+      "source_name": "Mistral AI",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "Introducing Mistral Crash Dynamics.",
+      "summary": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+      "link": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "published_at": "2026-12-03T12:00:09+00:00"
+    },
+    {
+      "id": "openai-news-1634409465",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "How we measure alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "link": "https://openai.com/index/how-we-measure-alignment",
+      "published_at": "2026-12-03T12:00:00+00:00"
+    },
+    {
+      "id": "geekpark-604410142",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场",
+      "summary": "<p>点开这篇文章的朋友，先给自己鼓个掌！</p>\n<p>手速在线、运气加持，今年极客公园创新大会为数不多的入场券，被你稳稳收入囊中。</p>\n<p>这份期待，我们不敢怠慢：两天议程里，主舞台和小场深谈双线并行，内容密、选择多。为了让你不迷路、不错过真正想听的那场，我们整理好了这份参会指南。</p>\n<p>建议先收藏，到场前再翻一遍。👇</p>\n<h1 style=\"text-align: center;\">&nbsp;</h1>\n<h1 style=\"text-align: center;\"><strong><em>01</em></strong></h1>\n<p style=\"text-align: center;\"><strong>活动场地</strong></p>\n<p style=\"text-align: center;\">&nbsp;</p>\n<p>今年我们根据内容板块，将活动分布在四个不同空间。</p>\n<p><strong>为了确保大家在大会两天时间里，不蜻蜓点水，而是真有收获。提醒大家 IF 大会每日的 主舞台 门票和每日单独主题的「小场深谈」门票，是相互独立的，不同的门票只能进入对应会场哦。（ P.S. 设置在会场 A 的一层展区，凭 任意场次 门票均可参观体验~ ）</strong></p>\n<p style=\"text-align: center;\">...",
+      "link": "http://www.geekpark.net/news/374871",
+      "published_at": "2026-12-03T11:55:38+00:00"
+    },
+    {
+      "id": "leiphone-6275533485",
+      "source_id": "leiphone",
+      "source_name": "雷峰网",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片；华为给鸿蒙6万员工加薪；曝2027年家电、数码国补将取消，淘宝、京东等平台客服回应",
+      "summary": "<section></section><section><section><section><section><section><section><section></section><section><section style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>要闻提示</strong></span></section><section><br /></section></section></section></section></section></section></section></section><p>1.跟我们接触毫无意义！马斯克：外星人不来地球，可能嫌弃人类太原始</p><p>2.抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片，预算至少近千亿元</p><p>3.华为给鸿蒙6万员工加工资</p><p>4.曝2027年家电、数码国补将取消，淘宝、京东、拼多多等平台客服回应：暂未接到相关通知</p><p>5.腾讯要求员工使用自研模型混元？知情人士回应</p><p>6.字节剪映系换帅，支颖出任负责人，张楠卸任</p><p>7.豆瓣回应实名传闻：实名制要求没有变化，原则上仅需手机号认证</p><p>8.大清洗开始！传黄仁勋逼退代理CEO克雷斯：限期清空办公室、交还公务车</p><...",
+      "link": "https://www.leiphone.com/category/zaobao/H7YrHIpu2DioWTLG.html",
+      "published_at": "2026-12-03T10:55:00+00:00"
+    },
+    {
+      "id": "leiphone-4484562494",
+      "source_id": "leiphone",
+      "source_name": "雷峰网",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "国内首款口服减重GLP-1药物穆优达®在美团买药开启预售",
+      "summary": "<p>近日，美团买药正式开启口服小分子GLP-1药物穆优达®（通用名：奥氟格列隆钙片，以下简称“奥氟格列隆”）预售，该药将于12月中旬在平台首发上线。即日起，用户在美团搜索“穆优达”即可下单锁定优先发货权，通过美团自营大药房下单还可享 “价保自动赔”权益。</p><p><img src=\"https://static.leiphone.com/uploads/new/images/20261203/6b113e536049d.jpg?imageMogr2/quality/90\" /></p><p style=\"text-align: center; font-size: 12px;\">▲穆优达在美团买药开启预售 图源：美团App截图</p><p>奥氟格列隆是国内首个获批用于成人体重管理的口服小分子GLP-1受体激动剂，也是全球首个且唯一获批的口服小分子非肽类GLP-1药物，其成人2型糖尿病适应症正在国家药监局审批中。该药适用于控制饮食和增加运动基础上的肥胖或超重（伴至少一种体重相关合并症）成人体重管理。</p><p>相比传统减重注射剂，奥氟格列隆最大的变化是给药方式。目前，司美格鲁肽、替尔泊肽等主流减重注射剂通常每周注射一次，而奥氟格列隆口服即可激活GLP-1受体，每日一次，全天任意时间可服，不受进餐与饮水限制。</p><p>数据显示，我国成人超重率达34.3%、肥胖率达16...",
+      "link": "https://www.leiphone.com/category/industrynews/U4Sf65viL0ZFHOtV.html",
+      "published_at": "2026-12-03T10:03:00+00:00"
+    },
+    {
+      "id": "the-decoder-1677822168",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/nsa_quantum_cryptography.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        The NSA, CISA, and ONCD warn that AI models pose new risks to current encryption, with US companies reporting their latest systems can solve the complex math underpinning cryptography. The agencies see no immediate threat but are pushing for a rapid shift to post-quantum cryptography, noting that adversaries are already harvesting encrypted data for later dec...",
+      "link": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+      "published_at": "2026-12-03T10:02:11+00:00"
+    },
+    {
+      "id": "geekpark-569083189",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "拼多多「免费送货入村」满一年 乡村市场投入初见成效",
+      "summary": "<div>\n<div class=\"ace-line ace-line old-record-id-doxcnMufo4ntpuWkcCEw8D6cRGe\"><strong>作者｜李苏</strong></div>\n<div class=\"ace-line ace-line old-record-id-doxcneaChmK8w1q6EzALTCj6Lye\"><strong>编辑｜郑玄</strong></div>\n</div>\n<p>拼多多的长期主义，在乡村物流上的投入还在持续。</p>\n<p>11 月中旬，江西省婺源县甲路村的伞艺基地接待了四百多名前来研学的学生。这个村子制作纸伞的历史相传始于南宋咸淳年间，甲路纸伞制作技艺于 2021 年入选第五批国家级非物质文化遗产代表性项目名录。</p>\n<p>如今每天下午，一辆快递车把村民网购的包裹送进村，返程时带走游客购买的甲路伞。这是拼多多自 2025 年四季度开始试点的免费送货入村项目，目前已覆盖江西、河南等 10 多个省级行政区。</p>\n<p>11 月 19 日，拼多多发布 2026 年第三季度财报，当季营收同比基本持平，公司在免费送货入村等长期项目上的投入仍在继续。</p>\n<h1 style=\"text-align: center;\">&nbsp;</h1>\n<h1 style=\"text-align: center;...",
+      "link": "http://www.geekpark.net/news/374869",
+      "published_at": "2026-12-03T09:58:58+00:00"
+    },
+    {
+      "id": "thelec-7772464855",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Nvidia Partners With SpaceXAI to Build Orbital Data Centers",
+      "summary": "Nvidia is partnering with SpaceXAI to build artificial intelligence (AI) data centers in orbit. The goal is to perform AI computing directly in space rather than transmitting all satellite-collected data to Earth for processing.Nvidia unveiled its Nvidia Space Computing platform on Dec. 2. At the he",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16124",
+      "published_at": "2026-12-03T09:41:02+00:00"
+    },
+    {
+      "id": "thelec-1128325379",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Nvidia Partners With Cerebras to Develop AI Inference System",
+      "summary": "Nvidia is partnering with Cerebras to develop an inference system for artificial intelligence (AI) agents. The system uses a disaggregated inference architecture in which separate systems handle prompt processing and token generation.Nvidia announced on Dec. 2 a strategic partnership with Cerebras t",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16123",
+      "published_at": "2026-12-03T09:41:01+00:00"
+    },
+    {
+      "id": "thelec-9458301816",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "INNOSPACE Receives Industry Minister’s Commendation",
+      "summary": "INNOSPACE said on Dec. 3 that it received a commendation from the Minister of Trade, Industry and Resources at a 3D convergence industry event held at the Korea Press Center in Seoul on Dec. 2. The company was recognized for its contributions to technological competitiveness and industrial developme",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16128",
+      "published_at": "2026-12-03T09:40:46+00:00"
+    },
+    {
+      "id": "thelec-2949132161",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Beijing Party Chief Visits HL Mando Plant",
+      "summary": "HL Mando said Yin Li, a member of the Communist Party of China’s Central Politburo and Beijing’s top official, visited its Beijing plant on Nov. 26.During an inspection tour of Beijing’s Miyun District, Yin visited the HL Mando facility to review its environmental policies, product quality and adopt",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16129",
+      "published_at": "2026-12-03T09:40:44+00:00"
+    },
+    {
+      "id": "thelec-1848137035",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "EcoPro Makes Profitability Its Top Priority for 2027",
+      "summary": "EcoPro has identified maintaining profitability as its top management priority for next year.EcoPro said on Dec. 3 that it held a meeting to review its 2027 business plans at its headquarters in Ochang, North Chungcheong Province, attended by senior executives from the holding company and its affili",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16130",
+      "published_at": "2026-12-03T09:40:40+00:00"
+    },
+    {
+      "id": "thelec-715803114",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Samsung SDI Begins US Shipments of LFP-Based SBB 2.0",
+      "summary": "Samsung SDI has begun shipments of its SBB (Samsung Battery Box) 2.0 energy storage system (ESS) solution equipped with lithium iron phosphate (LFP) batteries in the US.Samsung SDI said on Dec. 3 that it held a ceremony marking the first commercial shipments of SBB 2.0 at StarPlus Energy (SPE), its",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16132",
+      "published_at": "2026-12-03T09:40:37+00:00"
+    },
+    {
+      "id": "thelec-8259959172",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "WSTS Forecasts 44% Chip Market Growth to Nearly $2.6 Trillion in 2027",
+      "summary": "The global semiconductor market is expected to maintain strong growth next year, driven by memory and logic chips. However, the growth rate is expected to moderate compared with this year, when the market more than doubled from a year earlier.World Semiconductor Trade Statistics (WSTS) forecast on D",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16134",
+      "published_at": "2026-12-03T09:40:34+00:00"
+    },
+    {
+      "id": "thelec-427921155",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "AMD Expands Rack-Scale AI Partnership With HPE",
+      "summary": "AMD is expanding its artificial intelligence (AI) infrastructure partnership with Hewlett Packard Enterprise (HPE) from servers to rack-scale systems. The companies will enhance AMD’s Helios AI rack system and develop rack systems for agentic AI.AMD said on Dec. 3 that it is expanding its partnershi",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16135",
+      "published_at": "2026-12-03T09:40:27+00:00"
+    },
+    {
+      "id": "thelec-532145547",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Qualcomm Supports Edge AI Development at 15 Asia-Pacific Startups",
+      "summary": "Qualcomm has supported the development and commercialization of edge artificial intelligence (AI) technologies at 15 startups in South Korea, Japan and Singapore.Qualcomm said on Dec. 3 that it held the Qualcomm AI Innovator Program 2026 – APAC Demo Day in Tokyo, showcasing edge AI solutions develop",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16136",
+      "published_at": "2026-12-03T09:40:24+00:00"
+    },
+    {
+      "id": "thelec-1505445953",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Shinsung E&G Earns CDP Climate Change B Rating for Second Straight Year",
+      "summary": "Shinsung E&amp;G said on Dec. 3 that it received a B (Management) rating in this year’s climate change assessment by CDP, a global nonprofit environmental disclosure organization. It marks the second consecutive year the company has received a B rating.CDP is a UK-based nonprofit organization that opera",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16137",
+      "published_at": "2026-12-03T09:40:23+00:00"
+    },
+    {
+      "id": "thelec-5872344910",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Hanwha Systems Wins 150 Billion Won Solar Project in Haenam",
+      "summary": "Hanwha Systems said on Dec. 3 that its information and communications technology (ICT) division signed a contract with Haenam Hope Energy on Dec. 2 to build a solar power plant at a renewable energy complex.The project is a public-sector-led renewable energy development initiative spearheaded by Kor",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16138",
+      "published_at": "2026-12-03T09:40:10+00:00"
+    },
+    {
+      "id": "thelec-1545977673",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Telechips Names Former Samsung Electro-Mechanics Executive as COO",
+      "summary": "Telechips has hired Han Kyuhan, a former executive vice president (EVP) of Samsung Electro-Mechanics who spent 35 years at Samsung Electronics and Samsung Electro-Mechanics, as its chief operating officer (COO). The appointment is aimed at strengthening global sales and business operations as overse",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16141",
+      "published_at": "2026-12-03T09:40:01+00:00"
+    },
+    {
+      "id": "thelec-448867038",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "DS Neolux Earns Family-Friendly Certification",
+      "summary": "DS Neolux said on Dec. 3 that it had received family-friendly certification from South Korea\\'s Ministry of Gender Equality and Family in recognition of its policies supporting childbirth, childcare and flexible working arrangements. The certification is valid for three years, from Dec. 1, 2026, thro",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16143",
+      "published_at": "2026-12-03T09:39:49+00:00"
+    },
+    {
+      "id": "thelec-6153296136",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Namuga to Supply Motion-Sensing Cameras to North American Smart Gym Maker",
+      "summary": "Namuga will supply camera modules for artificial intelligence (AI)-powered fitness equipment to a North American smart home gym company.The company said on Dec. 3 that it had been selected as a supplier of camera modules for home fitness equipment by a North American company specializing in smart ho",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16144",
+      "published_at": "2026-12-03T09:39:47+00:00"
+    },
+    {
+      "id": "thelec-810522564",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Samsung to Host 'The First Look' Ahead of CES 2027",
+      "summary": "Samsung Electronics will hold a standalone event in Las Vegas two days before CES 2027 opens, unveiling new products and business strategies for its Device eXperience (DX) Division across TVs, home appliances and mobile devices.Samsung said on Dec. 3 that it will host \\\"The First Look 2027\\\" at Wynn L",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16145",
+      "published_at": "2026-12-03T09:39:46+00:00"
+    },
+    {
+      "id": "thelec-8131655114",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "LG Innotek to Supply Next-Generation Smart IC Substrates to IDEMIA",
+      "summary": "LG Innotek is beginning mass production of a smart integrated circuit (IC) substrate that cuts carbon emissions during manufacturing by half while tripling durability.LG Innotek said on Dec. 3 that it will supply Econova to IDEMIA Secure Transactions, a French payment and security solutions provider",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16146",
+      "published_at": "2026-12-03T09:39:44+00:00"
+    },
+    {
+      "id": "leiphone-4815809000",
+      "source_id": "leiphone",
+      "source_name": "雷峰网",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "罗小黑诉拓竹MakerWorld案一审宣判：模型平台胜诉",
+      "summary": "<p>据雷峰网获悉，备受关注的“罗小黑”动漫形象著作权纠纷案迎来一审结果。据悉，法院驳回了原告全部诉求，认定包括深圳创客世界科技有限公司（拓竹MakerWorld平台运营主体）在内的三被告未侵害原告著作权。</p><p>专家分析认为，3D打印技术本身具有中立属性，经营者作为网络服务的提供方，没有直接提供侵权作品。此外，由于MakerWorld等模型平台采取的是开放式分享模式，面对海量的用户投稿，尤其是“黑猫”这类常见形象，其界定本身就存在一定的复杂性，难以在前期做到精准识别。在实际操作中，平台通过用户协议划红线、建立侵权举报通道，并在获知侵权后及时采取下架措施，这在法律逻辑上已经尽到了“合理注意、采取必要措施”的义务。</p><p>这起案例对3D打印等新兴内容生态具有重要价值。它在保护版权方权益的同时，也为开放创作平台划定了合理的义务边界，为3D打印技术的健康发展提供了参考。</p><p><span style=\"color: #FFFFFF;\">雷峰网</span></p>",
+      "link": "https://www.leiphone.com/category/industrynews/SVg08XHDUhOI1OKQ.html",
+      "published_at": "2026-12-03T08:35:00+00:00"
+    },
+    {
+      "id": "leiphone-3874389552",
+      "source_id": "leiphone",
+      "source_name": "雷峰网",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "小米通讯获评“全国质量奖”，三项技术成果同获“质量技术奖”",
+      "summary": "<p>12月3日，在中国质量协会举办的第二十一届全国质量奖颁奖活动上，小米通讯技术有限公司（简称“小米通讯”）获中国质量协会“全国质量奖（组织类）”，小米相关团队的三项技术成果获“质量技术奖”三等奖。</p><p>“全国质量奖”是中国质量协会设立的质量管理领域专业奖项。本届共有18家企业获评，涵盖制造、能源、基建等多个行业。小米通讯是其中唯一一家来自消费电子和智能制造领域的科技企业。作为小米旗下全资子公司，小米通讯专注于智能手机、智能硬件与IoT平台产品的研发、生产和销售。</p><p>随着“人车家全生态”战略持续推进，小米已建立覆盖手机、家电、汽车等业务领域的质量管理体系，质量管理贯穿研发、生产、供应链、销售和服务全过程。目前，小米已建成802间实验室、35间联合实验室和3座智能工厂。</p><p>近年来，小米在质量管理领域持续获得权威认可，先后获评“全国质量标杆”、“北京市政府质量管理奖”等。此次小米通讯获评“全国质量奖（组织类）”，是小米长期推进质量管理体系建设的又一成果。</p><p><img src=\"https://static.leiphone.com/uploads/new/images/20261203/6b1119708c900.jpg?imageMogr2/quality/90\" /></p><p>（图注：小米集团副总裁、集团技术委员会主席屈恒出席活动并...",
+      "link": "https://www.leiphone.com/category/industrynews/gDwsu6Bv3rA2N67I.html",
+      "published_at": "2026-12-03T07:27:00+00:00"
+    },
+    {
+      "id": "leiphone-318851677",
+      "source_id": "leiphone",
+      "source_name": "雷峰网",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速",
+      "summary": "<p>&nbsp;<span>秉持</span><span>“人民需要什么，五菱就造什么”</span><span>的初心，上汽通用五菱四十余年深耕商用车，沉淀下超过2200万的用户基盘、技术底蕴与供应链优势。面对未来运力的新需求，企业并未止步，而是在天舆架构的技术积累之上，</span><span>以车规级标准正向开发智慧运力平台与装备</span><span>，为新时代奋斗者创富提供更可靠的运力支撑。</span></p><p style=\"margin-top: 0px; margin-bottom: 0px; text-align: center;\"><img border=\"0\" src=\"https://static.leiphone.com/uploads/new/images/20261203//6b111120e48a1.jpg?imageMogr2/quality/90\" /></p><p style=\"text-align: left; margin-top: 0; margin-bottom: 0;\"><span style=\"font-family: '微软雅黑'; font-size: 14pt; color: #auto; font-weight: bold;\">天舆架构智慧运力平台，为未来运力而生</span></p><p style=\"tex...",
+      "link": "https://www.leiphone.com/category/industrynews/7PFo9jeudvfkDh0H.html",
+      "published_at": "2026-12-03T07:08:00+00:00"
+    },
+    {
+      "id": "geekpark-4608877202",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "有多少企业，其实根本没学会怎么用好 AI Coding？",
+      "summary": "<div>\n<div class=\"ace-line ace-line old-record-id-doxcnDTm5Uqle5JqAfTXcDPQQMe\"><strong>作者｜Cynthia</strong></div>\n<div class=\"ace-line ace-line old-record-id-doxcn5mOjTR8FJLtCd9D4CV25Cc\"><strong>编辑｜靖宇</strong></div>\n</div>\n<p>如果要列一份最了解中国企业 AI 落地进展的人物榜单，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光，肯定算其中一个。</p>\n<p>过去一年，他拜访了近 200 家企业。企业类型各不相同，但把 AI Coding 用进日常开发却是共同的默契。与此同时，他发现，几乎每家企业都困惑于相同的问题：工具买了，代码生成速度提上去了，为什么真实的业务交付效率没涨多少？AI Coding 真的为企业创造了价值了吗？什么是好的 AI Coding 实践？</p>\n<p>对阿里云来说，这也是他们当下最关心的核心命题。过去一年，在 AI 带动下，云服务市场几乎回到了 2018 年以前的增长速度。其中，AI Coding 已是阿里云新增市场中增长最快的板块之一，它既是当下业绩的增长锚点，也是阿里云全栈 Agent 化升级中，最先走进真实生产环境、接受业...",
+      "link": "http://www.geekpark.net/news/374844",
+      "published_at": "2026-12-03T06:08:50+00:00"
+    },
+    {
+      "id": "latent-space-1261635345",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+      "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "published_at": "2026-12-03T06:03:43+00:00"
+    },
+    {
+      "id": "simon-willison-6289395085",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Quoting Matthew Prince",
+      "summary": "<blockquote cite=\"https://twitter.com/eastdakota/status/2128329678633287903\"><p>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://twitter.com/eastdakota/status/2128329678633287903\">Matthew Prince</a>, Cloudflare CEO, on <a href=\"https://twitter.com/anthropicai/status/2128328091781226844\">the Joint statement</a> from Amazon, Anthro...",
+      "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "published_at": "2026-12-03T05:06:41+00:00"
+    },
+    {
+      "id": "huggingface-9110829501",
+      "source_id": "huggingface",
+      "source_name": "HuggingFace Blog",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "summary": "",
+      "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "published_at": "2026-12-03T05:01:31+00:00"
+    },
+    {
+      "id": "leiphone-6737856888",
+      "source_id": "leiphone",
+      "source_name": "雷峰网",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "速卖通YouTube合作后首个黑五，5万博主在视频里挂上速卖通链接",
+      "summary": "<p>海外博主的帖子和视频，正在成为中国品牌的全新流量入口。</p><p>&nbsp;</p><p>记者从阿里旗下跨境电商平台速卖通AliExpress平台获悉，和YouTube达成合作仅1个月，在黑五大促中，英国、德国、巴西、美国四大市场有超过5万名YouTube创作者在视频中挂出速卖通商品，相关视频观看次数近4亿。此外，双方合作还新增西班牙、波兰、阿联酋、沙特、智利五个国家。</p><p>&nbsp;</p><p>今年10月，速卖通宣布和YouTube达成全球战略合作，加入YouTube购物联盟计划。消费者在浏览YouTube视频和直播时，可通过商品链接直达速卖通商品页面，实现边看边买。</p><p>&nbsp;</p><p>越来越多的海外达人开始重视速卖通。YouTube复古掌机测评博主PETER ARVIDSON称，“速卖通是我们的主要合作平台，过去几年效果都很好，双11黑五大促，我甚至会专门请假来盯。”</p><p>&nbsp;</p><p>达人内容种草加上边看边买的顺畅链路，为速卖通带来新品类增量。双11黑五大促期间，通过YouTube达人带货，速卖通上的键盘乐器这一小众类目在美国实现了从0到1的爆发。</p><p>&nbsp;</p><p style=\"text-align: center;\"><img src=\"https://static.leiphone....",
+      "link": "https://www.leiphone.com/category/industrynews/BEeVM2flxV7AhyWb.html",
+      "published_at": "2026-12-03T04:07:00+00:00"
+    },
+    {
+      "id": "leiphone-9462152068",
+      "source_id": "leiphone",
+      "source_name": "雷峰网",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "速卖通YouTube合作后首个黑五，5万博主在视频里挂上速卖通链接",
+      "summary": "<p>海外博主的帖子和视频，正在成为中国品牌的全新流量入口。记者从阿里旗下跨境电商平台速卖通AliExpress平台获悉，和YouTube达成合作仅1个月，黑五大促中，英国、德国、巴西、美国四大市场就有超5万名YouTube创作者在视频中挂出速卖通商品，相关视频观看次数近4亿；双方合作还新增西班牙、波兰、阿联酋、沙特、智利五个国家。达人内容种草加上边看边买的顺畅链路，为速卖通带来全新品类增量。双11黑五大促期间，通过YouTube达人带货，速卖通上的键盘乐器这一小众类目在美国实现从0到1的爆发，达人介绍的一款音频合成器单品8000台直接售罄。</p><p><br /></p>",
+      "link": "https://www.leiphone.com/category/industrynews/4E5FkFQFeMX0IICv.html",
+      "published_at": "2026-12-03T04:05:00+00:00"
+    },
+    {
+      "id": "leiphone-3437562646",
+      "source_id": "leiphone",
+      "source_name": "雷峰网",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "智谱GLM-5.4上架百度词元所",
+      "summary": "<p>12月2日，智谱新一代旗舰模型GLM-5.4已正式上线百度词元所模型市场。据百度智能云官方消息，词元所已与智谱展开深度合作，开发者在词元所上接入GLM原厂供应资源，享受可信、可靠的模型服务。</p><p><br /></p><p>GLM-5.4是智谱首款采用Loop Transformer架构的旗舰模型，新增视觉理解能力，并将编程拓展到视频制作、游戏开发、3D建模和机械设计。该模型在视觉Coding、视觉复刻和长程任务中表现突出。支持100万tokens（1M）上下文窗口与128K最大输出。</p><p><br /></p><p>作为开放可信的模型资源交易服务平台，词元所提供“验真”与“征信”两大关键能力，并持续汇聚主流模型与多元供应商资源，提供模型选型、统一API接入、供应商比较及可信评价等服务。平台上线首周新增申请入驻供应商已超700家，日均新增超100家。</p><p><br /></p>",
+      "link": "https://www.leiphone.com/category/industrynews/5CS8sYHGwUr85fgi.html",
+      "published_at": "2026-12-03T03:44:00+00:00"
+    },
+    {
+      "id": "latent-space-4876914658",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
+      "link": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+      "published_at": "2026-12-03T02:15:24+00:00"
+    },
+    {
+      "id": "leiphone-4330996681",
+      "source_id": "leiphone",
+      "source_name": "雷峰网",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "比亚迪方程豹鲨鱼皮卡国内上市，售价21.68万元",
+      "summary": "<p style=\"text-align: left; margin-top: 6pt; margin-bottom: 6pt;\"><span style=\"font-family: 'Arial'; font-size: 11pt;\">12月2日，比亚迪方程豹鲨鱼在国内上市，售价21.68万元。鲨鱼此前已在海外市场销售，此次是国内首次上市，也是方程豹品牌的首款皮卡车型。</span></p><p style=\"text-align: left; margin-top: 6pt; margin-bottom: 6pt;\"><span style=\"font-family: 'Arial'; font-size: 11pt;\">2026年11月，方程豹品牌月销量为50258台，钛系列和方程S系列是主要销量来源。鲨鱼上市后，方程豹的产品线从SUV扩展到皮卡。</span></p><p style=\"margin-top: 0px; margin-bottom: 0px; text-align: center;\"><img border=\"0\" src=\"https://static.leiphone.com/uploads/new/images/20261203//6b10c5e38ccd8.jpg?imageMogr2/quality/90\" /></p><p style=\"t...",
+      "link": "https://www.leiphone.com/category/industrynews/OyjRVsXj8KPcql7F.html",
+      "published_at": "2026-12-03T01:31:00+00:00"
+    },
+    {
+      "id": "thelec-205304948",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Korean AI Models Lag in Global Benchmark, Casting Doubt on 90% Claim",
+      "summary": "The South Korean government said its public artificial intelligence (AI) service, “AI for Everyone,” scheduled to be unveiled on Dec. 15, has achieved 90% of the performance of overseas paid AI services. However, independent global evaluations show that proprietary AI models developed by Korean comp",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16122",
+      "published_at": "2026-12-03T01:24:58+00:00"
+    },
+    {
+      "id": "thelec-7452357560",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "S2W Extends Singapore Government AI Security Deal",
+      "summary": "S2W said on Dec. 2 that it had extended its contract to supply national security and cybersecurity artificial intelligence (AI) solutions to a Singapore government agency for three years. S2W will continue supplying XARVIS, its AI-powered national security platform for public and government agencies",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16093",
+      "published_at": "2026-12-03T01:24:58+00:00"
+    },
+    {
+      "id": "thelec-5331214702",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "STEALIEN Team Wins Defense Minister’s Award",
+      "summary": "Three university students affiliated with STEALIEN achieved the highest score in the university division of White Hat, a cyber defense competition hosted by South Korea’s Ministry of National Defense.STEALIEN said on Dec. 2 that its team, Kaiseung, comprising Lee Se-hyung, Baek Bu-seung and Lee Seo-",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16089",
+      "published_at": "2026-12-03T01:24:58+00:00"
+    },
+    {
+      "id": "thelec-478805853",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Akamai to Launch AI Agent Security Solution in First Quarter of 2027",
+      "summary": "Akamai said on Dec. 2 that it would launch Akamai Agent Security, a security solution designed to identify, manage and protect artificial intelligence (AI) agents, in the first quarter of 2027.Akamai Agent Security enables enterprises to manage both internally developed AI agents and third-party AI",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16088",
+      "published_at": "2026-12-03T01:24:58+00:00"
+    },
+    {
+      "id": "thelec-9696799719",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Fortinet Named IT and OT Security Leader for Fourth Straight Year",
+      "summary": "Fortinet said on Dec. 2 that it had been named a Leader for the fourth consecutive year in Westlands Advisory’s IT/OT Network Protection Platform Navigator 2026 report, which evaluates information technology (IT) and operational technology (OT) security platforms.Westlands Advisory evaluated the cap",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16085",
+      "published_at": "2026-12-03T01:24:58+00:00"
+    },
+    {
+      "id": "thelec-7340510719",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "CryptoLab Develops Encrypted Terrain Data Analysis Technology",
+      "summary": "CryptoLab said on Dec. 2 that it had jointly developed HEarth, a homomorphic encryption technology that enables terrain data analysis without decryption, with the Seoul National University R&amp;DB Foundation. The company aims to commercialize the technology in 2027.HEarth is a software library that use",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16084",
+      "published_at": "2026-12-03T01:24:58+00:00"
+    },
+    {
+      "id": "thelec-583147066",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Hackers Increasingly Exploit Open-Source Security Tools",
+      "summary": "Open-source security tools are increasingly being exploited to carry out cyberattacks.Prominent examples include the misuse of ARTEX, an open-source artificial intelligence (AI) penetration testing framework, and Blind LLM Agents (BLA), a tool designed to prevent AI-powered reverse engineering.Micro",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16081",
+      "published_at": "2026-12-03T01:24:58+00:00"
+    },
+    {
+      "id": "thelec-4386393439",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "ITCEN PNS Targets PQC Migration Demand With Crypto Agility",
+      "summary": "ITCEN PNS said on Dec. 1 that it is expanding its next-generation integrated cryptographic security business with a focus on crypto agility.Crypto agility refers to the ability to rapidly replace and deploy cryptographic systems in response to evolving security threats or technical standards without",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16080",
+      "published_at": "2026-12-03T01:24:58+00:00"
+    },
+    {
+      "id": "geekpark-6154906824",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "苹果折叠屏手机问题持续，维修零件短缺；DeepSeek 开源昇腾生产级推理代码；「手搓」入选年度流行语｜极客早知道",
+      "summary": "<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/7e/f4/7ef40b9ac721df2b16d1ae2938e6f75e.png\" /></p>\n<h1>DeepSeek 开源昇腾生产级推理代码，已承接实际用户流量</h1>\n<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/b8/9a/b89a3502be6fc0229fb134c0003b94ff.jpg\" /></p>\n<p>12 月 2 日消息，DeepSeek 宣布开源 DeepInfer 在华为昇腾平台上的生产级推理代码。此次更新覆盖算子优化、通信与内存管理、任务调度等环节。公司表示，这套方案已经在生产环境中承接 DeepSeek V4.1 Flash 的大规模用户流量，希望帮助其他团队加快国产算力部署。</p>\n<p>根据 DeepSeek 披露的线上数据，在指定昇腾机型、平均输入约 9.84 万 Token 的条件下，首字响应时间的中位数为 277 毫秒，单路输出速度约为每秒 138 个 Token。这些指标对应其公布的具体运行条件。</p>\n<p>报道...",
+      "link": "http://www.geekpark.net/news/374816",
+      "published_at": "2026-12-03T00:49:32+00:00"
+    },
+    {
+      "id": "simon-willison-5479586984",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=gRBVV3mzfgA\">Datasette Charts: Datasette Advent Day 2</a></strong></p>\n<a href=\"https://charts.datasette.io/\">Datasette Charts</a> is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.</p>\n<p>I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts.</p>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/visualization\">visualization</a>, <a href=\"https://simonwillison.net...",
+      "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "published_at": "2026-12-02T23:59:03+00:00"
+    },
+    {
+      "id": "nvidia-blog-6113934494",
+      "source_id": "nvidia-blog",
+      "source_name": "NVIDIA Blog",
+      "category": "ai-products",
+      "module": "🛠️ 产品与工具",
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis [&#8230;]",
+      "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "published_at": "2026-12-02T21:58:18+00:00"
+    },
+    {
+      "id": "the-decoder-4363135644",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1317\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/hacker_wave.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"2283\" /></p>\n<p>        In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\"</p>\n<p>The article <a href=\"https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smart...",
+      "link": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+      "published_at": "2026-12-02T20:37:49+00:00"
+    },
+    {
+      "id": "simon-willison-4753415156",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "datasette 1.0a47",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a47\">datasette 1.0a47</a></p>\n        <p>Several neat new features in today's Datasette alpha:</p>\n<ul>\n<li>Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in <a href=\"https://simonwillison.net/2026/Dec/1/datasette/\">Datasette 1.046</a>.</li>\n<li>You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end.</li>...",
+      "link": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "published_at": "2026-12-02T20:09:05+00:00"
+    },
+    {
+      "id": "openai-news-3176883240",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "The demand for frontier intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "published_at": "2026-12-02T20:00:00+00:00"
+    },
+    {
+      "id": "openai-news-8870846417",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "link": "https://openai.com/business/customer-stories/leave-a-nest",
+      "published_at": "2026-12-02T20:00:00+00:00"
+    },
+    {
+      "id": "the-decoder-3687671072",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/09/gemini_voice_audio.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up unprompted when the camera view changes. It ranks fourth on the Tau-Voice 2.0 customer service benchmark, according to Artificial Analysis...",
+      "link": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+      "published_at": "2026-12-02T19:43:05+00:00"
+    },
+    {
+      "id": "github-ai-7580893082",
+      "source_id": "github-ai",
+      "source_name": "GitHub AI & ML",
+      "category": "ai-products",
+      "module": "🛠️ 产品与工具",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "summary": "<p>AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.</p>\n<p>The post <a href=\"https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/\">How do you build securely when AI is writing more of the code?</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "published_at": "2026-12-02T18:30:34+00:00"
+    },
+    {
+      "id": "the-decoder-9399010389",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/clay_institute_riemann.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        The Clay Mathematics Institute is reviewing whether the Riemann hypothesis solution even qualifies for the $1 million prize, with Anthropic's Claude heavily involved in the proof. Mathematician Levent Alpöge provided the ideas while the AI handled the execution. The pre-AI prize rules don't cover a case like this.</p>\n<p>The article <a href=\"https://the-decoder...",
+      "link": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+      "published_at": "2026-12-02T18:09:49+00:00"
+    },
+    {
+      "id": "leiphone-8602697202",
+      "source_id": "leiphone",
+      "source_name": "雷峰网",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验",
+      "summary": "<p>12 月 2 日(中国，北京)，PICO 正式发布全新分体式 MR 设备 PICO Space Pro。</p><p>作为 PICO 面向空间智能时代打造的旗舰产品，PICO Space Pro 以双芯分体式架构，实现 264 克轻量化佩戴、旗舰级算力释放、全链路 AI 能力落地与全场景体验覆盖，从底层架构出发对 MR 产品进行一次重构，让虚实融合的空间体验真正融入用户的日常工作与生活。十年来，PICO 始终专注于空间计算技术的研发与落地，十年间推出十代产品，为200万用户以及1.3万家企业客户带来极致的XR产品体验。</p><p>此次 PICO Space Pro 的发布，是 PICO 十年技术积累的集中呈现，打破了传统 MR 设备在佩戴体验、性能释放、AI 能力、场景覆盖上的边界，是 MR 从“尝鲜设备”向“日常智能终端”进化的重要一步。</p><p style=\"text-align: center;\"><strong>双芯分体式架构，带来 264 克轻量化体验与旗舰算力</strong></p><p>长期以来，佩戴重量是制约 MR 设备日常使用的核心痛点。此次 PICO Space Pro 采用分体式架构，把芯片、存储、电池等计算单元从头显上剥离出去，头显仅保留显示、光学、感知和音频器件。最终，PICO Space Pro 的头显本体重量仅为 264 克，甚至比...",
+      "link": "https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html",
+      "published_at": "2026-12-02T18:08:00+00:00"
+    },
+    {
+      "id": "huggingface-5311235090",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -27,18 +720,7 @@
       "published_at": "2026-12-02T15:06:47+00:00"
     },
     {
-      "id": "the-decoder-2856465258",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1317\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/hacker_wave.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"2283\" /></p>\n<p>        In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\"</p>\n<p>The article <a href=\"https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-s...",
-      "link": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
-      "published_at": "2026-12-02T15:01:49+00:00"
-    },
-    {
-      "id": "the-decoder-1114143092",
+      "id": "the-decoder-3891848760",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -49,7 +731,7 @@
       "published_at": "2026-12-02T14:43:22+00:00"
     },
     {
-      "id": "thelec-3146120450",
+      "id": "thelec-1540929166",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -60,7 +742,7 @@
       "published_at": "2026-12-02T13:54:10+00:00"
     },
     {
-      "id": "thelec-5951890042",
+      "id": "thelec-8831926525",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -71,7 +753,7 @@
       "published_at": "2026-12-02T13:54:10+00:00"
     },
     {
-      "id": "thelec-6376788791",
+      "id": "thelec-8650494203",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -82,7 +764,7 @@
       "published_at": "2026-12-02T13:54:10+00:00"
     },
     {
-      "id": "thelec-4018656976",
+      "id": "thelec-483950287",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -93,7 +775,7 @@
       "published_at": "2026-12-02T13:54:10+00:00"
     },
     {
-      "id": "thelec-7925797470",
+      "id": "thelec-5271524901",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -104,7 +786,7 @@
       "published_at": "2026-12-02T13:54:10+00:00"
     },
     {
-      "id": "thelec-8998180282",
+      "id": "thelec-2146573806",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -115,7 +797,7 @@
       "published_at": "2026-12-02T13:54:10+00:00"
     },
     {
-      "id": "thelec-9164134723",
+      "id": "thelec-6389986538",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -126,7 +808,7 @@
       "published_at": "2026-12-02T13:54:10+00:00"
     },
     {
-      "id": "thelec-1916219875",
+      "id": "thelec-8884696480",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -137,7 +819,7 @@
       "published_at": "2026-12-02T13:54:10+00:00"
     },
     {
-      "id": "thelec-1369971265",
+      "id": "thelec-1992833246",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -148,7 +830,7 @@
       "published_at": "2026-12-02T13:54:10+00:00"
     },
     {
-      "id": "thelec-2699928583",
+      "id": "thelec-8267949666",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -159,7 +841,7 @@
       "published_at": "2026-12-02T13:53:20+00:00"
     },
     {
-      "id": "thelec-2463178822",
+      "id": "thelec-1591272286",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -170,7 +852,7 @@
       "published_at": "2026-12-02T13:53:20+00:00"
     },
     {
-      "id": "thelec-7571016799",
+      "id": "thelec-3915011386",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -181,7 +863,7 @@
       "published_at": "2026-12-02T13:53:20+00:00"
     },
     {
-      "id": "thelec-3965651083",
+      "id": "thelec-479012584",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -192,7 +874,7 @@
       "published_at": "2026-12-02T13:53:20+00:00"
     },
     {
-      "id": "thelec-4643877767",
+      "id": "thelec-8485990330",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -203,7 +885,7 @@
       "published_at": "2026-12-02T13:53:20+00:00"
     },
     {
-      "id": "thelec-1909556245",
+      "id": "thelec-489690775",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -214,7 +896,7 @@
       "published_at": "2026-12-02T13:53:20+00:00"
     },
     {
-      "id": "thelec-2758681150",
+      "id": "thelec-999274332",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -225,7 +907,7 @@
       "published_at": "2026-12-02T13:53:20+00:00"
     },
     {
-      "id": "thelec-564152123",
+      "id": "thelec-315077666",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -236,7 +918,7 @@
       "published_at": "2026-12-02T13:53:20+00:00"
     },
     {
-      "id": "geekpark-8901501343",
+      "id": "geekpark-8763303471",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -247,7 +929,7 @@
       "published_at": "2026-12-02T13:17:19+00:00"
     },
     {
-      "id": "the-decoder-6932117880",
+      "id": "the-decoder-167071562",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -258,7 +940,7 @@
       "published_at": "2026-12-02T12:59:04+00:00"
     },
     {
-      "id": "the-decoder-3739832425",
+      "id": "the-decoder-6474597873",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -269,29 +951,7 @@
       "published_at": "2026-12-02T12:43:38+00:00"
     },
     {
-      "id": "the-decoder-8188973433",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/alarm_chat.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        A South Korean Claude user threatened in a chat to bomb Anthropic's headquarters, triggering FBI involvement and a police response with a tactical unit. The threat turned out to be a bad joke typed into a chat. A similar case had occurred earlier in the US. Both episodes highlight a core dilemma for AI providers that have to monitor millions of human-AI conversations.</p>\n...",
-      "link": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
-      "published_at": "2026-12-02T12:42:42+00:00"
-    },
-    {
-      "id": "the-decoder-8587233356",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1125\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/trainium-hero-amazon-news.jpeg\" style=\"height: auto; margin-bottom: 10px;\" width=\"2000\" /></p>\n<p>        AWS unveils its new Trainium3SR inference system at re:Invent 2026 while announcing plans for 2 million more Nvidia GPUs by the end of 2028. With an added SRAM chip, Amazon's Ergo model is expected to reach up to 2,200 tokens per second. Amazon is pairing its own chips and models without moving away from Nvidia.</p>\n<p>The article <a href=\"https://the-deco...",
-      "link": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
-      "published_at": "2026-12-02T12:41:00+00:00"
-    },
-    {
-      "id": "mistral-626296298",
+      "id": "mistral-9860847135",
       "source_id": "mistral",
       "source_name": "Mistral AI",
       "category": "ai-models",
@@ -302,7 +962,7 @@
       "published_at": "2026-12-02T10:46:44+00:00"
     },
     {
-      "id": "mistral-7972108389",
+      "id": "mistral-7991438250",
       "source_id": "mistral",
       "source_name": "Mistral AI",
       "category": "ai-models",
@@ -313,7 +973,7 @@
       "published_at": "2026-12-02T10:43:32+00:00"
     },
     {
-      "id": "leiphone-311981060",
+      "id": "leiphone-5804218807",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -324,7 +984,7 @@
       "published_at": "2026-12-02T10:23:00+00:00"
     },
     {
-      "id": "leiphone-884734367",
+      "id": "leiphone-2426861349",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -335,7 +995,7 @@
       "published_at": "2026-12-02T09:46:00+00:00"
     },
     {
-      "id": "leiphone-4700070146",
+      "id": "leiphone-4499239456",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -346,7 +1006,7 @@
       "published_at": "2026-12-02T09:44:00+00:00"
     },
     {
-      "id": "leiphone-3864408525",
+      "id": "leiphone-6703738454",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -357,7 +1017,7 @@
       "published_at": "2026-12-02T09:37:00+00:00"
     },
     {
-      "id": "leiphone-9470561904",
+      "id": "leiphone-2946052550",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -368,7 +1028,7 @@
       "published_at": "2026-12-02T09:32:00+00:00"
     },
     {
-      "id": "leiphone-9633388499",
+      "id": "leiphone-6777187357",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -379,7 +1039,7 @@
       "published_at": "2026-12-02T09:25:00+00:00"
     },
     {
-      "id": "bair-9884466098",
+      "id": "bair-8305449819",
       "source_id": "bair",
       "source_name": "BAIR Blog",
       "category": "ai-models",
@@ -390,7 +1050,18 @@
       "published_at": "2026-12-02T09:00:00+00:00"
     },
     {
-      "id": "thelec-3578223004",
+      "id": "thelec-5623133942",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Amazon Unveils Ergo, Its First Open-Weight AI Model, to Rival Chinese Offerings",
+      "summary": "Amazon has unveiled Ergo, its first open-weight artificial intelligence (AI) model.Amazon introduced Ergo, a 1.1-trillion-parameter mixture-of-experts (MoE) model, at Amazon Web Services’ (AWS) annual conference in Las Vegas. The model has 55 billion active parameters and supports a context window o",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16108",
+      "published_at": "2026-12-02T08:46:05+00:00"
+    },
+    {
+      "id": "thelec-230213998",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -401,73 +1072,18 @@
       "published_at": "2026-12-02T08:28:09+00:00"
     },
     {
-      "id": "thelec-4383721366",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Hanwha Systems Wins Defense AI Development Contract",
-      "summary": "Hanwha Systems said on Dec. 1 that it had signed the main contract for a project commissioned by the Korea Research Institute for Defense Technology Planning and Advancement (KRIT) to develop command and control system technology based on hyperscale artificial intelligence (AI).The project encompass",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16077",
-      "published_at": "2026-12-02T08:28:07+00:00"
+      "id": "openai-news-9994637453",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "published_at": "2026-12-02T08:00:00+00:00"
     },
     {
-      "id": "thelec-1617970164",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Eco&Solid Secures Oxide Solid Electrolyte Patent",
-      "summary": "Eco&amp;Solid, a subsidiary of Eco&amp;Dream, is expanding its technology portfolio for all-solid-state battery materials by adding oxide-based solid electrolyte technology to its existing sulfide-based technology.Eco&amp;Solid said on Dec. 2 that it had acquired a patent titled \\\"LLZO-Based Solid Electrolyte an",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16097",
-      "published_at": "2026-12-02T08:27:58+00:00"
-    },
-    {
-      "id": "thelec-7903835524",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "LS Materials Begins Capacitor Shipments to US Fuel Cell Maker",
-      "summary": "LS Materials has begun supplying ultracapacitors (UCs) targeting the US artificial intelligence (AI) data center market. The likely customer is Bloom Energy, the largest US hydrogen fuel cell company. Bloom Energy specializes in solid oxide fuel cells (SOFCs) and accounts for approximately 75% of th",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16096",
-      "published_at": "2026-12-02T08:27:50+00:00"
-    },
-    {
-      "id": "thelec-7234160777",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "SEC Unveils High-Power Electromagnetic Counter-Drone System",
-      "summary": "SEC, a manufacturer of electron beam-based inspection equipment, has unveiled MDC, an electromagnetic counter-drone system designed to address drone swarm threats.SEC said on Dec. 2 that it introduced MDC at Korea C-UAS 2026, being held at Cheongju OSCO from Dec. 1 to 3. The company showcased the MD",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16095",
-      "published_at": "2026-12-02T08:27:44+00:00"
-    },
-    {
-      "id": "thelec-4545764425",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "LIG D&A, UAE to Develop Tech Talent",
-      "summary": "LIG Defense & Aerospace (D&amp;A) and the United Arab Emirates (UAE) are partnering to develop technical talent in the defense and aerospace sectors.LIG D&amp;A said on Dec. 2 that it held an agreement-signing ceremony to launch its Vision 100 talent development program at the UAE’s Advanced Technology Rese",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16094",
-      "published_at": "2026-12-02T08:27:41+00:00"
-    },
-    {
-      "id": "thelec-9533018807",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Samsung’s Humanoid to Feature Dual Battery Packs",
-      "summary": "Samsung Electronics’ humanoid robot, set to be unveiled next year, will feature two battery packs. It will also be capable of autonomously swapping its batteries to maintain uninterrupted operation. Field trials are expected to begin at an artificial intelligence (AI) data center in Gumi next year,",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16098",
-      "published_at": "2026-12-02T08:27:35+00:00"
-    },
-    {
-      "id": "leiphone-8877877035",
+      "id": "leiphone-3789093535",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -478,7 +1094,18 @@
       "published_at": "2026-12-02T06:53:00+00:00"
     },
     {
-      "id": "leiphone-3300717990",
+      "id": "mistral-433370799",
+      "source_id": "mistral",
+      "source_name": "Mistral AI",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+      "summary": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
+      "link": "https://mistral.ai/news/glm-5-4/",
+      "published_at": "2026-12-02T05:19:19+00:00"
+    },
+    {
+      "id": "leiphone-6701511",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -489,7 +1116,7 @@
       "published_at": "2026-12-02T04:51:00+00:00"
     },
     {
-      "id": "leiphone-8068661705",
+      "id": "leiphone-62115177",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -500,7 +1127,7 @@
       "published_at": "2026-12-02T04:23:00+00:00"
     },
     {
-      "id": "geekpark-4339152239",
+      "id": "geekpark-7379750923",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -511,73 +1138,18 @@
       "published_at": "2026-12-02T04:16:32+00:00"
     },
     {
-      "id": "leiphone-8689439565",
+      "id": "leiphone-529750688",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
       "module": "📊 行业观察",
-      "title": "刚刚，安谋科技与清华AIR战略合作启航，聚焦视觉感知前沿技术",
-      "summary": "<p>12月1日，安谋科技（中国）有限公司（以下简称“安谋科技”）正式宣布与清华大学智能产业研究院（AIR）达成战略合作。双方将围绕<strong>视觉感知模型、AI计算、AI Agent</strong>等关键技术方向展开合作，深化产学研协同创新，推动前沿技术突破与产业应用融合，加速AI技术向具身智能等物理世界应用场景延伸。</p><p><img src=\"https://static.leiphone.com/uploads/new/images/20261202/6b0f963789302.jpg?imageMogr2/quality/90\" /></p><p style=\"text-align: center; font-size: 12px;\">安谋科技与清华大学智能产业研究院（AIR）签署战略合作协议</p><p>作为国内领先的芯片IP设计与服务提供商，安谋科技在“AI Arm China”战略方向指引下，全面构建从芯片IP、计算子系统到设计服务的完整产品矩阵，为AI全场景落地提供核心算力支撑。同时，公司积极协同产业上下游构建开放共赢的AI产业生态，牵头发起开源AIOS联盟，携手生态伙伴共建新一代AI产品基础设施。清华大学智能产业研究院（AIR）是面向第四次工业革命的国际化、智能化、产业化的研究机构，致力于以AI技术赋能产业升级、推动社会进步。此次合作是双方在既有...",
+      "title": "刚刚，安谋科技与清华AIR合作启航，聚焦视觉感知前沿技术",
+      "summary": "<p>12月1日，安谋科技（中国）有限公司（以下简称“安谋科技”）正式宣布与清华大学智能产业研究院（AIR）签署研究项目合作协议。双方将围绕<strong>视觉感知模型、AI计算、AI Agent</strong>等关键技术方向展开合作，深化产学研协同创新，推动前沿技术突破与产业应用融合，加速AI技术向具身智能等物理世界应用场景延伸。</p><p><img src=\"https://static.leiphone.com/uploads/new/images/20261202/6b0f963789302.jpg?imageMogr2/quality/90\" /></p><p style=\"text-align: center; font-size: 12px;\">安谋科技与清华大学智能产业研究院（AIR）签署研究项目合作协议</p><p>作为国内领先的芯片IP设计与服务提供商，安谋科技在“AI Arm China”战略方向指引下，全面构建从芯片IP、计算子系统到设计服务的完整产品矩阵，为AI全场景落地提供核心算力支撑。同时，公司积极协同产业上下游构建开放共赢的AI产业生态，牵头发起开源AIOS联盟，携手生态伙伴共建新一代AI产品基础设施。清华大学智能产业研究院（AIR）是面向第四次工业革命的国际化、智能化、产业化的研究机构，致力于以AI技术赋能产业升级、推动社会进步。此次合作...",
       "link": "https://www.leiphone.com/category/industrynews/UV8FlYNBTzdrV2ph.html",
       "published_at": "2026-12-02T03:53:00+00:00"
     },
     {
-      "id": "leiphone-1566260797",
-      "source_id": "leiphone",
-      "source_name": "雷峰网",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-      "summary": "<p>从数字智能走向物理智能，从底层模型创新走向产业基础设施建设，OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地。</p><p>近日，OmAI联汇再获资本青睐，宣布完成新一轮融资，本轮融资获得多家产业资本及专业投资机构的共同支持。这是公司继此前今年8月份数亿元融资后再度获得资本市场认可，进一步助其加速领跑物理AI基础模型，也充分彰显了其技术路线的前瞻性、商业化能力及长期产业价值。</p><p><strong>当数字AI进入到物理AI，人工智能产业正迎来新一轮范式革命</strong>。如果说大语言模型重塑了数字世界的生产力，那么物理 AI 将进一步重塑实体世界的生产与运营方式。当机器从被动执行指令走向自主感知、理解、决策与行动，具备持续感知、实时推理和自主决策能力的端侧原生多模态基础模型，将成为连接人工智能与物理世界的关键基础设施。</p><p><strong>作为国内最早布局端侧视觉多模态基础模型的企业之一，OmAI始终坚持面向物理世界的原生技术路线</strong>。自2020年起，公司持续深耕多模态人工智能领域，从跨模态统一表征、开放词汇感知，到流式视频理解、空间推理与自主决策，逐步构建起 VLX 端侧原生多模态基础模型体系。今年11月发布的 VLX-Seek 1.6，以3B参数规模在公开测试条件下实现了对多款30B以上国际领军多模态大...",
-      "link": "https://www.leiphone.com/category/industrynews/2wl3n54Lod7WYjLx.html",
-      "published_at": "2026-12-02T03:50:00+00:00"
-    },
-    {
-      "id": "leiphone-3180041472",
-      "source_id": "leiphone",
-      "source_name": "雷峰网",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Astra 冲击下具身需要什么数据？自变量：只堆数量做不出好模型",
-      "summary": "<section style=\"text-align: center; margin: 0px 16px; line-height: 1.75em; display: block;\"><img class=\"rich_pages wxw-img\" src=\"https://static.leiphone.com/uploads/new/images/20261202/6b0f8678a49d5.jpg?imageMogr2/quality/90\" style=\"width: 100%; display: inline-block; text-align: center; background-color: transparent;\" /></section><section style=\"padding-left: 16px; padding-right: 16px;\"><section style=\"width: 100%; display: flex; padding: 0px;\"><section style=\"width: 100%; padding-left: 0px; padding-right: 0px;\"><section style=\"width: 100%; background: rgb(246, 248, 255); padding: 20px 0px...",
-      "link": "https://www.leiphone.com/category/ai/CibWe2P4OqaoAw6A.html",
-      "published_at": "2026-12-02T02:48:00+00:00"
-    },
-    {
-      "id": "leiphone-1669348058",
-      "source_id": "leiphone",
-      "source_name": "雷峰网",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "买得到模型，管不好数据：AI时代存储厂商的新生意",
-      "summary": "<p style=\"margin-top: 6pt; margin-bottom: 6pt;\"><span style=\"font-family: Arial;\">作者 | 陈悦琳</span></p><p style=\"margin-top: 6pt; margin-bottom: 6pt;\"><span style=\"font-family: 'Arial';\">编辑 | 包永刚</span></p><p>&nbsp;</p><p style=\"margin-top: 6pt; margin-bottom: 6pt;\"><span style=\"font-family: 'Arial';\">在最近一次客户拜访中，联想凌拓首席执行官杨旭发现，对方的存储设备已经使用了十年，至今仍保持每天24小时运行。</span></p><p>&nbsp;</p><p style=\"margin-top: 6pt; margin-bottom: 6pt;\"><span style=\"font-family: 'Arial';\">过去，一套设备能稳定运行十年，是存储厂商交付能力最好的证明。但随着Agent进入企业业务流程，仅仅把数据存好，已经很难满足企业的新需求。那些过去可能几年都不会被调取一次的历史数据，如今有机会被用来训练企业专有模型和优化业务流程。与此同时，Agent运行时产生的新数据，...",
-      "link": "https://www.leiphone.com/category/chips/o7OMLoO2TSz75QHi.html",
-      "published_at": "2026-12-02T02:47:00+00:00"
-    },
-    {
-      "id": "leiphone-9586999510",
-      "source_id": "leiphone",
-      "source_name": "雷峰网",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "携程发布2026年第三季度财报，入境游预订同比增长高双位数",
-      "summary": "<p>12月2日，携程集团公布2026年第三季度未经审计的财务业绩。第三季度，集团实现净营业收入人民币193亿元，同比增长5%。经调整EBITDA为人民币63亿元，与上年同期基本持平。</p><p>本季度，集团净利润为49亿元，上年同期为199亿元。上年同期净利润包含部分处置投资所得收益，同比比较基数较高。</p><p>分业务来看，住宿预订营业收入为85亿元，同比增长6%；交通票务营业收入为62亿元，同比下降1%；旅游度假业务营业收入为18亿元，同比增长14%；商旅管理业务营业收入为8.22亿元，同比增长9%。</p><p>第三季度，携程集团入境游预订同比增长高双位数。集团在财报中表示，入境游是携程推进全球化的重要一环，有助于更多国际旅客了解中国。</p><p style=\"color: white; font-size: 1px;\">雷峰网 雷峰网</p>",
-      "link": "https://www.leiphone.com/category/industrynews/FplZYOjtgz6zyhaN.html",
-      "published_at": "2026-12-02T02:29:00+00:00"
-    },
-    {
-      "id": "leiphone-9354301306",
-      "source_id": "leiphone",
-      "source_name": "雷峰网",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调查指控；曝DeepSeek招聘具身智能人才",
-      "summary": "<section></section><section><section><section><section><section><section><section></section><section><section style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>要闻提示</strong></span></section><section><br /></section></section></section></section></section></section></section></section><p style=\"text-align: justify;\">1.英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片</p><p style=\"text-align: justify;\">2.宗馥莉接手娃哈哈后再起风波！核心基地停工17天，有员工称月薪到手只剩400元</p><p style=\"text-align: justify;\">3.梁文锋加快布局物理 AI，DeepSeek 被曝小规模招聘具身智能人才</p><p style=\"text-align: justify;\">4.宇树科技称正在评估“部分腿式机器人实施出口管制”影响，优必选...",
-      "link": "https://www.leiphone.com/category/zaobao/5NByaRPzSO5SqzoO.html",
-      "published_at": "2026-12-02T01:20:00+00:00"
-    },
-    {
-      "id": "nvidia-blog-3248725423",
+      "id": "nvidia-blog-7580447439",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -588,7 +1160,18 @@
       "published_at": "2026-12-02T01:19:00+00:00"
     },
     {
-      "id": "geekpark-4280315141",
+      "id": "openai-news-6542882438",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "published_at": "2026-12-02T01:05:00+00:00"
+    },
+    {
+      "id": "geekpark-7123979321",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -599,161 +1182,7 @@
       "published_at": "2026-12-02T00:26:51+00:00"
     },
     {
-      "id": "thelec-7895414500",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "AI Boom Drives Optical Equipment Shortages, Lead Times Hit 18 Months",
-      "summary": "Surging investment in artificial intelligence (AI) infrastructure is driving shortages of optical transmission and networking equipment.Network operators, internet service providers (ISPs) and telecommunications carriers are struggling to procure equipment, according to “AI, Connected,” a recent whi",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16039",
-      "published_at": "2026-12-02T00:21:39+00:00"
-    },
-    {
-      "id": "thelec-7248850514",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "WooriNet Supplies Optical Transmission Equipment to Daegu",
-      "summary": "WooriNet, an optical transmission equipment and telecommunications network company, said it has completed a project to replace aging optical transmission equipment in Daegu\\'s privately operated municipal communications network.Under an equipment supply contract signed in May, WooriNet supplied domes",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16038",
-      "published_at": "2026-12-02T00:21:39+00:00"
-    },
-    {
-      "id": "thelec-7378438124",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Com2uS to Launch Tougen Anki Game in Japan on Dec. 15",
-      "summary": "Com2uS is targeting the Japanese gaming market with a new title based on Japanese anime intellectual property (IP).Com2uS will release its new turn-based role-playing game (RPG), Tougen Anki: Crimson Inferno, in Japan on Dec. 15.The game will be available on five platforms: Google Play, Apple’s App",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16075",
-      "published_at": "2026-12-02T00:21:13+00:00"
-    },
-    {
-      "id": "thelec-9550794632",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "ENKI WhiteHat’s OFFen Wins Presidential Software Award",
-      "summary": "ENKI WhiteHat’s integrated offensive security platform, OFFen, won the Presidential Award at the 2026 Korea Software Awards.ENKI WhiteHat said on Dec. 1 that OFFen received the Presidential Award at a ceremony marking the 27th Software Industry Day, held at EL Tower in Seoul on Nov. 30.The Korea Sof",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16074",
-      "published_at": "2026-12-02T00:21:13+00:00"
-    },
-    {
-      "id": "thelec-3333037686",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Nexon Launches First Game Under IP Licensing Initiative",
-      "summary": "Nexon\\'s PC online game Elancia, first released 27 years ago, has returned as a mobile game. Korean independent game developer Gameduo is responsible for development and operations. Nexon provides the intellectual property (IP) and receives royalties under the terms of the licensing agreement.Gameduo",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16073",
-      "published_at": "2026-12-02T00:21:13+00:00"
-    },
-    {
-      "id": "thelec-9101981834",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Krafton to Invest 527 Billion Won in AI, Build Data Center",
-      "summary": "Krafton will invest an additional 527 billion won in its new artificial intelligence (AI) business. The company will establish a subsidiary dedicated to building and operating AI data centers and directly acquire graphics processing units (GPUs).Krafton has announced approximately 627 billion won in",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16071",
-      "published_at": "2026-12-02T00:21:13+00:00"
-    },
-    {
-      "id": "thelec-1412886986",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Microsoft Reopens GitHub Repository After Malicious Package Attack",
-      "summary": "Microsoft has restored public access to the official GitHub repository (microsoft/agent-framework) for its AI agent development framework after making it private following a malicious Python package incident. The company, however, has not officially disclosed the circumstances surrounding the reopen",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16070",
-      "published_at": "2026-12-02T00:21:13+00:00"
-    },
-    {
-      "id": "thelec-838095898",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Korea Strengthens AI Security Talent Development",
-      "summary": "A cybersecurity talent innovation council comprising companies, universities and educational institutions has been launched to foster talent in artificial intelligence (AI) security.The Ministry of Science and ICT (MSIT) and the Korea Internet & Security Agency (KISA) launched the council and held a",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16069",
-      "published_at": "2026-12-02T00:21:13+00:00"
-    },
-    {
-      "id": "thelec-4346137404",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Everest Claims Theft of 10GB of Koh Young Data",
-      "summary": "Ransomware group Everest has claimed to have stolen approximately 10 gigabytes (GB) of internal data from Koh Young Technology and threatened to release the data on Dec. 2.Everest listed Koh Young as a victim on Nov. 26 and initially threatened to release the data two days later, on Nov. 28, but did",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16061",
-      "published_at": "2026-12-02T00:21:13+00:00"
-    },
-    {
-      "id": "thelec-9043462937",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "WithNetworks Unveils Cybersecurity Strategy for AI-Driven Attacks",
-      "summary": "WithNetworks is distributing a free e-book outlining asset and vulnerability management strategies to counter artificial intelligence (AI)-driven cyberattacks.On Dec. 1, WithNetworks released the e-book, titled \\\"AI Targets Unknown Assets and Neglected Vulnerabilities First,\\\" on its website.The e-boo",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16047",
-      "published_at": "2026-12-02T00:21:13+00:00"
-    },
-    {
-      "id": "thelec-1089846890",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "AhnLab Launches Two AI Security Platforms",
-      "summary": "AhnLab on Dec. 1 launched AhnLab AI PLUS SecOps, an artificial intelligence (AI)-based security operations platform, and AhnLab AI PLUS Endpoint, an integrated endpoint security platform.AhnLab AI PLUS SecOps combines the company’s expertise in integrating and analyzing heterogeneous security data,",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16046",
-      "published_at": "2026-12-02T00:21:13+00:00"
-    },
-    {
-      "id": "thelec-142728502",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Lotte, Hyundai Motor Group Partner to Cut EV Charging Start Time to Two Seconds",
-      "summary": "EVSIS, the electric vehicle (EV) charging subsidiary of Lotte Innovate, is working with Hyundai Motor Group to develop technology that reduces the waiting time before charging begins.EVSIS said on Dec. 1 that it had signed a memorandum of understanding (MOU) on Nov. 30 at Hyundai Motor Group’s headq",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16045",
-      "published_at": "2026-12-02T00:21:13+00:00"
-    },
-    {
-      "id": "thelec-7440284537",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Netmarble, Kakao Group Partner on Stablecoin Game Payments",
-      "summary": "Netmarble is partnering with Kakao Group to develop game payment services using Korean won-backed stablecoins.Netmarble said on Dec. 1 that it had signed a strategic memorandum of understanding (MOU) with Kakao, KakaoBank and Kakao Pay to establish a gaming payment ecosystem based on won-backed stab",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16044",
-      "published_at": "2026-12-02T00:21:13+00:00"
-    },
-    {
-      "id": "thelec-3441128459",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "NHN, Bithumb to Hold 1.8 Billion Won Hold’em Tournament",
-      "summary": "NHN will hold a Texas Hold’em tournament with cryptocurrency exchange Bithumb, offering a total prize pool of 1.8 billion won. Prize money will be paid in Korean won rather than cryptocurrency.NHN said on Dec. 1 that it will hold the seventh Hangame Poker Tour (HPT), based on its mobile poker game H",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16043",
-      "published_at": "2026-12-02T00:21:13+00:00"
-    },
-    {
-      "id": "latent-space-2415980840",
+      "id": "latent-space-5931692724",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -764,7 +1193,29 @@
       "published_at": "2026-12-02T00:02:51+00:00"
     },
     {
-      "id": "openai-news-6925898817",
+      "id": "openai-news-4915554576",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "link": "https://openai.com/business/customer-stories/godaddy",
+      "published_at": "2026-12-02T00:00:00+00:00"
+    },
+    {
+      "id": "openai-news-2345148602",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "Momentic builds software tests that adapt as products change",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "link": "https://openai.com/business/customer-stories/momentic",
+      "published_at": "2026-12-02T00:00:00+00:00"
+    },
+    {
+      "id": "openai-news-4147768371",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -775,7 +1226,18 @@
       "published_at": "2026-12-02T00:00:00+00:00"
     },
     {
-      "id": "simon-willison-458724513",
+      "id": "huggingface-9620870454",
+      "source_id": "huggingface",
+      "source_name": "HuggingFace Blog",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "summary": "",
+      "link": "https://huggingface.co/blog/voice-code-bench",
+      "published_at": "2026-12-02T00:00:00+00:00"
+    },
+    {
+      "id": "simon-willison-7501613922",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -786,7 +1248,7 @@
       "published_at": "2026-12-01T23:59:01+00:00"
     },
     {
-      "id": "nvidia-blog-6135186202",
+      "id": "nvidia-blog-6006065474",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -797,7 +1259,7 @@
       "published_at": "2026-12-01T23:13:57+00:00"
     },
     {
-      "id": "simon-willison-1920638550",
+      "id": "simon-willison-7873494922",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -808,18 +1270,7 @@
       "published_at": "2026-12-01T23:08:10+00:00"
     },
     {
-      "id": "thelec-9199239077",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "DTaQ Holds Defense Space Standardization Forum",
-      "summary": "South Korea’s Defense Agency for Technology and Quality (DTaQ) said on Dec. 1 that it held the 2026 Defense Space Standardization Forum at the Government Sejong Convention Center.The event was organized to share progress made this year in developing defense space standards and discuss the future dir",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16076",
-      "published_at": "2026-12-01T22:48:22+00:00"
-    },
-    {
-      "id": "nvidia-blog-3142449436",
+      "id": "nvidia-blog-448195865",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -830,7 +1281,7 @@
       "published_at": "2026-12-01T22:23:50+00:00"
     },
     {
-      "id": "nvidia-blog-7842621081",
+      "id": "nvidia-blog-7607149780",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -841,7 +1292,7 @@
       "published_at": "2026-12-01T22:12:59+00:00"
     },
     {
-      "id": "simon-willison-414320234",
+      "id": "simon-willison-2869826554",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -852,18 +1303,7 @@
       "published_at": "2026-12-01T21:53:09+00:00"
     },
     {
-      "id": "the-decoder-2688752720",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
-      "summary": "<p><img alt=\"Stylized Mistral logos in yellow and orange on a wall symbolize the branding of the AI platform Nano Banana Pro.\" class=\"attachment-full size-full wp-post-image\" height=\"1429\" src=\"https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"2560\" /></p>\n<p>        Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space.</p>\n<p>The article <a href=\"https://the-decoder.com/mistr...",
-      "link": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
-      "published_at": "2026-12-01T21:12:55+00:00"
-    },
-    {
-      "id": "simon-willison-4530997238",
+      "id": "simon-willison-1564815151",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -874,29 +1314,7 @@
       "published_at": "2026-12-01T20:48:54+00:00"
     },
     {
-      "id": "the-decoder-3036507031",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/10/google_synthid.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode. AI query groups show impression share, clicks, and CTR for generative AI features. New AI reports cover YouTube, Instagram, TikTok, and X, and Property Groups combine all channels into one overvi...",
-      "link": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
-      "published_at": "2026-12-01T20:36:00+00:00"
-    },
-    {
-      "id": "the-decoder-486643183",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1152\" src=\"https://the-decoder.com/wp-content/uploads/2026/07/amazon_logo.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"2048\" /></p>\n<p>        Amazon is pitching its new open-weight model, Ergo, as a US answer to China's leading open models, such as Kimi K3.1 Pro. According to Amazon, Ergo leads US open-weight models on coding benchmarks such as DeepSWE (74.2 percent) and FrontierSWE v2 (31.5 percent), but trails the top Chinese models slightly. The license isn't fully open, though. AI providers with more than ...",
-      "link": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
-      "published_at": "2026-12-01T20:34:41+00:00"
-    },
-    {
-      "id": "latent-space-7027862359",
+      "id": "latent-space-4932633590",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -907,18 +1325,7 @@
       "published_at": "2026-12-01T20:18:12+00:00"
     },
     {
-      "id": "the-decoder-9801338767",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling for an international \"line in the sand\" and wants to use the UK's G20 presidency to push for an agreement on human control.</p>\n<p>The article <a href=\"https://the-decoder...",
-      "link": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
-      "published_at": "2026-12-01T19:57:20+00:00"
-    },
-    {
-      "id": "nvidia-blog-8878787155",
+      "id": "nvidia-blog-6710012964",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -929,7 +1336,7 @@
       "published_at": "2026-12-01T18:00:22+00:00"
     },
     {
-      "id": "google-deepmind-5051985059",
+      "id": "google-deepmind-4386994487",
       "source_id": "google-deepmind",
       "source_name": "Google DeepMind",
       "category": "ai-models",
@@ -940,7 +1347,7 @@
       "published_at": "2026-12-01T17:01:46+00:00"
     },
     {
-      "id": "google-deepmind-4664987339",
+      "id": "google-deepmind-451798855",
       "source_id": "google-deepmind",
       "source_name": "Google DeepMind",
       "category": "ai-models",
@@ -951,7 +1358,7 @@
       "published_at": "2026-12-01T16:58:29+00:00"
     },
     {
-      "id": "openai-news-3626196542",
+      "id": "openai-news-1080835203",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -962,7 +1369,7 @@
       "published_at": "2026-12-01T16:30:00+00:00"
     },
     {
-      "id": "simon-willison-9117480042",
+      "id": "simon-willison-753424096",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -973,7 +1380,7 @@
       "published_at": "2026-12-01T16:10:18+00:00"
     },
     {
-      "id": "huggingface-1065180286",
+      "id": "huggingface-152053340",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -984,7 +1391,7 @@
       "published_at": "2026-12-01T15:50:26+00:00"
     },
     {
-      "id": "mit-tech-review-2400295012",
+      "id": "mit-tech-review-2860320073",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -995,18 +1402,7 @@
       "published_at": "2026-12-01T15:00:00+00:00"
     },
     {
-      "id": "leiphone-1073437761",
-      "source_id": "leiphone",
-      "source_name": "雷峰网",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "乐道沈斐：买车不该只因为换电，明年要让更多人喜欢乐道",
-      "summary": "<p style=\"margin-top: 0; margin-bottom: 0;\">&quot;用户买车，不应该因为换电来买这辆车。&quot;</p><p style=\"margin-top: 0; margin-bottom: 0;\">说这话的沈斐，在蔚来能源体系做了十多年换电，亲手在欧洲建过六十多座换电站，如今他的身份是蔚来公司高级副总裁、乐道汽车总裁。</p><p style=\"margin-top: 0px; margin-bottom: 0px; text-align: center;\"><img border=\"0\" src=\"https://static.leiphone.com/uploads/new/images/20261201//6b0ed9e671149.jpg?imageMogr2/quality/90\" /></p><p style=\"margin-top: 0; margin-bottom: 0;\">11月27日，2026广州车展期间，乐道品牌举行了一场群访。放在一年前，外界抛给乐道的问题多半围绕&quot;为什么卖不动&quot;；而这一次，话题变成了21万用户、平均成交价24万之后，乐道如何继续向上。</p><p style=\"margin-top: 0; margin-bottom: 0;\">作为蔚来公司进入主流市场的第二品牌，乐道自...",
-      "link": "https://www.leiphone.com/category/industrynews/AkeSp3hpvgeZgqc6.html",
-      "published_at": "2026-12-01T14:32:00+00:00"
-    },
-    {
-      "id": "geekpark-9484140821",
+      "id": "geekpark-2118899981",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -1017,7 +1413,7 @@
       "published_at": "2026-12-01T14:31:48+00:00"
     },
     {
-      "id": "geekpark-1566700660",
+      "id": "geekpark-3703143526",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -1028,7 +1424,7 @@
       "published_at": "2026-12-01T13:28:22+00:00"
     },
     {
-      "id": "mit-tech-review-7615134359",
+      "id": "mit-tech-review-7181836719",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -1039,7 +1435,7 @@
       "published_at": "2026-12-01T13:00:00+00:00"
     },
     {
-      "id": "geekpark-4772164310",
+      "id": "geekpark-6898126985",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -1050,7 +1446,7 @@
       "published_at": "2026-12-01T12:01:09+00:00"
     },
     {
-      "id": "mistral-7919228307",
+      "id": "mistral-1370480344",
       "source_id": "mistral",
       "source_name": "Mistral AI",
       "category": "ai-models",
@@ -1061,7 +1457,7 @@
       "published_at": "2026-12-01T12:00:23+00:00"
     },
     {
-      "id": "mit-tech-review-3376572015",
+      "id": "mit-tech-review-2478858888",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -1072,18 +1468,7 @@
       "published_at": "2026-12-01T12:00:00+00:00"
     },
     {
-      "id": "leiphone-6588231893",
-      "source_id": "leiphone",
-      "source_name": "雷峰网",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "既做智能体又造机器人，树根科技在下一盘什么棋？",
-      "summary": "<p><img src=\"https://static.leiphone.com/uploads/new/images/20261201/6b0ea1a502579.png?imageMogr2/quality/90\" /></p><p style=\"text-align: center; font-size: 12px;\">图注：树根科技平衡重无人叉车亮相上海宝马展</p><p>好家伙，这么猛了吗？</p><p>走进三一重起宁乡产业园的起重机臂架焊接车间，弧光闪烁、火花四溅，几台机械臂正忙着焊接大型金属构件。</p><p>这可是个技术活儿。以往，老师傅得穿着厚重的防护装备，紧盯熔池，凭借多年积累的经验不断调整手上的动作。</p><p>如今，机器人也练出了这套本事，能像老师傅一样「边看、边判断、边调整」。</p><p>上岗近一年，已经实打实地干了不少活儿——累计焊接 7.2 万米，探伤合格率超 99%，要知道人工合格率才85%左右。</p><p><img src=\"https://static.leiphone.com/uploads/new/images/20261201/6b0ea1a5527d4.png?imageMogr2/quality/90\" /></p><p style=\"text-align: center; font-size: 12px;\">图注：智能焊接...",
-      "link": "https://www.leiphone.com/category/industrynews/ar4D2DhEJUfWqH1T.html",
-      "published_at": "2026-12-01T10:30:00+00:00"
-    },
-    {
-      "id": "mit-tech-review-2391310289",
+      "id": "mit-tech-review-4844532658",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -1094,7 +1479,7 @@
       "published_at": "2026-12-01T10:25:16+00:00"
     },
     {
-      "id": "nvidia-blog-5493769735",
+      "id": "nvidia-blog-1562603495",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -1105,7 +1490,7 @@
       "published_at": "2026-12-01T10:00:52+00:00"
     },
     {
-      "id": "nvidia-blog-2842567306",
+      "id": "nvidia-blog-2810701375",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -1116,7 +1501,7 @@
       "published_at": "2026-12-01T10:00:47+00:00"
     },
     {
-      "id": "nvidia-blog-4847880274",
+      "id": "nvidia-blog-2147479626",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -1127,7 +1512,7 @@
       "published_at": "2026-12-01T10:00:31+00:00"
     },
     {
-      "id": "nvidia-blog-4349830956",
+      "id": "nvidia-blog-6935184137",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -1138,7 +1523,7 @@
       "published_at": "2026-12-01T10:00:26+00:00"
     },
     {
-      "id": "nvidia-blog-1614391901",
+      "id": "nvidia-blog-8386540762",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -1149,7 +1534,7 @@
       "published_at": "2026-12-01T10:00:08+00:00"
     },
     {
-      "id": "nvidia-blog-2851097160",
+      "id": "nvidia-blog-7530254385",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -1160,7 +1545,7 @@
       "published_at": "2026-12-01T10:00:05+00:00"
     },
     {
-      "id": "nvidia-blog-3626292824",
+      "id": "nvidia-blog-5872491072",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -1171,7 +1556,7 @@
       "published_at": "2026-12-01T10:00:04+00:00"
     },
     {
-      "id": "nvidia-blog-9065164441",
+      "id": "nvidia-blog-7775181801",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -1182,7 +1567,7 @@
       "published_at": "2026-12-01T10:00:02+00:00"
     },
     {
-      "id": "nvidia-blog-3784811868",
+      "id": "nvidia-blog-7553396659",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -1193,95 +1578,7 @@
       "published_at": "2026-12-01T10:00:02+00:00"
     },
     {
-      "id": "leiphone-3417632996",
-      "source_id": "leiphone",
-      "source_name": "雷峰网",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "地平线HSD的三年：一群人的绝地突围，和苏箐的证明之战",
-      "summary": "<p>编者按：</p><p>中国智能驾驶的十年创新史，绕不开两个名字：地平线和Momenta。</p><p>2015年，余凯带着百度IDL那批做深度学习的人出来，决定去做芯片；2016年9月，曹旭东、夏炎从商汤出来，决定去做算法。</p><p>两拨人事出一源——都是2012年AlexNet之后，中国最早一批把深度学习当真的人。</p><p>十年过去，这两家公司成了这个行业里绕不开的两个坐标：地平线把征程系列做成了中国智驾的算力底座，是继Mobileye、英伟达之后全球第三家规模化供应智驾芯片的厂家；Momenta从算法起家，把城区NOA做成了Tier 1里最硬的一张牌。</p><p>这是一对相爱相杀的对手，也是中国智驾行业里最值得尊敬的双雄——对手的分量，往往决定自己的高度。它们互相抢过单、挖过人，在对方的地盘上踩过坑，也在同一条技术曲线上互为校准。</p><p>中国智驾能在十年里跑到世界前面，很大程度上是因为有这样一对不肯松手的同行者。</p><p>本篇是中国人工智能简史自动驾驶卷一书《地平线向左，Momenta向右》章节的第一篇节选，我们回到地平线高阶智驾HSD从无到有的三年，看一群人如何在容错率几乎为零的绝境里，把一手并不好的牌打到桌上。</p><p><br />01<br /></p><p>余轶南的探路与让路<br /></p><p>2023年夏天的一个周五晚上，马斯...",
-      "link": "https://www.leiphone.com/category/transportation/smEWOSnOltaYHI4V.html",
-      "published_at": "2026-12-01T09:58:00+00:00"
-    },
-    {
-      "id": "leiphone-501531772",
-      "source_id": "leiphone",
-      "source_name": "雷峰网",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "独家丨前地平线、爱芯元智高管龚惠民入局物理AI，成立观界启策",
-      "summary": "<p>在当下的具身行业中，家庭陪伴、工厂搬运、物流分拣，是创业者切入最多的场景，有没有可能还有一些不为人知的场景，潜藏着巨大需求？</p><p>检验检测或许是一个。</p><p>这个行业的人力结构，决定了它对自动化有着刚性需求：实验室里最耗人的环节，不是仪器分析，而是分析之前的样品前处理——过滤、消解、稀释、定容。这些过程重复、琐碎、容易出错。</p><p>过去几年，检验检测行业并非没有尝试过自动化。许多客户最初希望把实验室改造成工厂流水线，后来发现行不通：第三方检测一天要测二三十种样品，多的上百种，属于“重人力”“可替代”的行业。</p><p>这是前地平线、爱芯元智高管龚惠民看到的机会。</p><p>2026年9月，龚惠民成立观界启策。相比创业者扎堆的热门场景，团队更看重一个场景能否真正跑通交付、形成付费——检验检测正是这样的起点。</p><h3 style=\"text-align: center;\">先算账，再入场</h3><p>2026年的具身智能，不缺故事，缺的是能落地的样本。</p><p>年初，资本追逐“通用大脑”“世界模型”“多少B参数”；到了第三季度，热度有所回落，投资人开始关注收入、客户与回本周期。</p><p>龚惠民的项目在这个时间点启动。在与雷峰网的交流中，他坦言，“资本热度肯定没有年初那么强。但越是这个时候，越能够走向商业化的项目，反而越容易被资本看到。...",
-      "link": "https://www.leiphone.com/category/robot/cvamzRihHRIwFfDo.html",
-      "published_at": "2026-12-01T09:46:00+00:00"
-    },
-    {
-      "id": "thelec-2689351737",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Did Dosilicon's IPO Include Fidelix's Fictitious Revenue?",
-      "summary": "Fidelix, a fabless memory chipmaker, has had its shares suspended from trading over accounting fraud and is undergoing a preliminary assessment to determine whether it should face a substantive listing eligibility review. Questions have emerged over whether its Chinese parent, Dosilicon, knowingly i",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16052",
-      "published_at": "2026-12-01T08:30:58+00:00"
-    },
-    {
-      "id": "thelec-7878503943",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Hyosung Makes Record 37 Executive Promotions as Power Equipment Boom Continues",
-      "summary": "Hyosung Group has carried out the largest executive promotion round in its history as it marks its 60th anniversary. Hyosung Heavy Industries, which is benefiting from a boom in power equipment, accounted for the largest number of promotions among group affiliates.​Hyosung said Nov. 30 that it had p",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16033",
-      "published_at": "2026-12-01T08:29:11+00:00"
-    },
-    {
-      "id": "thelec-6932640068",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Korea's Memory Chip Dominance Faces Threat as China Closes Technology Gap",
-      "summary": "The Semiconductor Special Committee of the National Academy of Engineering of Korea has issued a warning about the country\\'s semiconductor industry. China has narrowed the technology gap in dynamic random-access memory (DRAM) and NAND flash, while Nvidia could gain control over high-bandwidth memory",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16034",
-      "published_at": "2026-12-01T08:29:10+00:00"
-    },
-    {
-      "id": "thelec-7537029877",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "SKMP Selected as SK hynix’s New EUV Thinner Supplier",
-      "summary": "SK Materials Performance (SKMP) has been selected for the first time as a supplier of thinners for SK hynix’s extreme ultraviolet (EUV) lithography processes. The material was previously supplied exclusively by ENF Technology. Dual sourcing will improve SK hynix’s supply stability as the chipmaker i",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16054",
-      "published_at": "2026-12-01T08:28:56+00:00"
-    },
-    {
-      "id": "thelec-1213630958",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Samsung Foundry’s Photomask Orders Rise 25%",
-      "summary": "Samsung Electronics’ foundry business is securing more orders for new chip development.External photomask purchases, a key indicator of new chip development activity, have risen sharply this year. Samsung has also agreed to raise photomask purchase prices starting next year for the first time since",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16055",
-      "published_at": "2026-12-01T08:28:49+00:00"
-    },
-    {
-      "id": "leiphone-1864850244",
-      "source_id": "leiphone",
-      "source_name": "雷峰网",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "字节跳动发布音频创作模型Seed Audio 1.5",
-      "summary": "<p>11 月 30 日，字节跳动发布新一代音频创作模型 Seed Audio 1.5。面向专业级创作场景，Seed Audio 1.5 新增视频参考和音频分轨能力，并将单次生成时长从 2 分钟提升至 6 分钟，还支持 30 个语种的视频翻配。</p><p>Seed Audio 1.5 可基于自然语言提示词、参考音频、参考视频等多种输入，生成包含角色对白、情绪表达、环境音、配乐的完整音频内容，覆盖影视制作、有声书、播客、品牌音频等多类创作场景。目前，Seed Audio 1.5 已经接入即梦、剪映等产品，API 即将在火山引擎上线。</p><p>在真实的视频创作场景中，仅靠文本逐项描述画面场景、人物、节奏与情绪，不仅制作成本高，也难以稳定生成与画面准确匹配的音频。基于此次新增的“视频参考”能力，Seed Audio 1.5 可根据视频画面生成与之匹配的完整音频。</p><p>据内部测试，Seed Audio 1.5 视频参考能力在“文本+视频生成音频”（TV2A）与“文本+音频+视频生成音频”（TAV2A）任务上均保持高可用率。模型在中文、英文及其他多语种音频输出效果相比 Seed Audio 1.0 均取得明显提升。</p><p><img src=\"https://static.leiphone.com/uploads/new/images/20261201/6b0e749...",
-      "link": "https://www.leiphone.com/category/industrynews/Xz3Mj9s06wsmwweM.html",
-      "published_at": "2026-12-01T07:17:00+00:00"
-    },
-    {
-      "id": "geekpark-3473833785",
+      "id": "geekpark-9632363570",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -1292,7 +1589,7 @@
       "published_at": "2026-12-01T05:58:59+00:00"
     },
     {
-      "id": "geekpark-4862424447",
+      "id": "geekpark-3962539062",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -1303,7 +1600,7 @@
       "published_at": "2026-12-01T00:20:38+00:00"
     },
     {
-      "id": "simon-willison-3370759666",
+      "id": "simon-willison-4165375661",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -1314,7 +1611,7 @@
       "published_at": "2026-12-01T00:04:32+00:00"
     },
     {
-      "id": "huggingface-3166345728",
+      "id": "huggingface-9169753197",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -1325,7 +1622,7 @@
       "published_at": "2026-11-30T22:15:02+00:00"
     },
     {
-      "id": "latent-space-690116341",
+      "id": "latent-space-4963840670",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -1336,7 +1633,7 @@
       "published_at": "2026-11-30T22:02:40+00:00"
     },
     {
-      "id": "simon-willison-5829878237",
+      "id": "simon-willison-5041919546",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -1347,7 +1644,7 @@
       "published_at": "2026-11-30T19:57:27+00:00"
     },
     {
-      "id": "google-research-7743046643",
+      "id": "google-research-687263053",
       "source_id": "google-research",
       "source_name": "Google Research",
       "category": "ai-models",
@@ -1358,7 +1655,7 @@
       "published_at": "2026-11-30T19:25:53+00:00"
     },
     {
-      "id": "aws-ml-5107877320",
+      "id": "aws-ml-1723574567",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -1369,7 +1666,7 @@
       "published_at": "2026-11-30T18:55:54+00:00"
     },
     {
-      "id": "latent-space-3037473850",
+      "id": "latent-space-7643302610",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -1378,270 +1675,6 @@
       "summary": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
       "link": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
       "published_at": "2026-11-30T18:51:36+00:00"
-    },
-    {
-      "id": "mit-tech-review-4511524965",
-      "source_id": "mit-tech-review",
-      "source_name": "MIT Technology Review",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;",
-      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "published_at": "2026-11-30T18:19:07+00:00"
-    },
-    {
-      "id": "github-ai-4103729298",
-      "source_id": "github-ai",
-      "source_name": "GitHub AI & ML",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "summary": "<p>How Copilot code review combines independent AI reviewers to find more bugs with less noise.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/\">More agents, fewer blind spots: Inside GitHub Copilot code review</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
-      "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "published_at": "2026-11-30T17:30:00+00:00"
-    },
-    {
-      "id": "microsoft-research-5025753818",
-      "source_id": "microsoft-research",
-      "source_name": "Microsoft Research",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
-      "summary": "<p>When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/\">Forgotten, or just hidden? Stress testing how AI models unlearn</a> appeared f...",
-      "link": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
-      "published_at": "2026-11-30T17:00:54+00:00"
-    },
-    {
-      "id": "mit-tech-review-5852059093",
-      "source_id": "mit-tech-review",
-      "source_name": "MIT Technology Review",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have&#8230;",
-      "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "published_at": "2026-11-30T16:40:30+00:00"
-    },
-    {
-      "id": "github-ai-2620181329",
-      "source_id": "github-ai",
-      "source_name": "GitHub AI & ML",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-      "summary": "<p>More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead.</p>\n<p>The post <a href=\"https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/\">Private vulnerability reporting is reshaping open source security on GitHub</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
-      "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-      "published_at": "2026-11-30T16:00:00+00:00"
-    },
-    {
-      "id": "huggingface-945936320",
-      "source_id": "huggingface",
-      "source_name": "HuggingFace Blog",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "summary": "",
-      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "published_at": "2026-11-30T15:10:01+00:00"
-    },
-    {
-      "id": "latent-space-5565652073",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
-      "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
-      "link": "https://latent.space/p/canva/",
-      "published_at": "2026-11-30T15:00:00+00:00"
-    },
-    {
-      "id": "geekpark-8709775626",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "腾讯想对豆包，再来一次「偷袭珍珠港」",
-      "summary": "<p>头图来源： AI 生成</p>\n<p style=\"text-align: center;\">&nbsp;</p>\n<p><strong>4.19 亿 vs 3733 万，国内 AI 入口这一仗打到现在，正面战场的胜负已经没什么悬念。</strong></p>\n<p>据 QuestMobile 今年 9 月的数据，仅独立豆包 App 的月活就已达 4.19 亿，是第二名千问的 2.65 倍，第四名腾讯元宝的月活仅 3733 万，与豆包已不在同一量级。</p>\n<p>在大众用户中，「有问题先问豆包」的行为惯性已经形成。靠同款产品正面追赶的窗口，基本关闭了。</p>\n<p><strong>但腾讯显然没打算认输。它只是换了一套打法，把突破口放在了元宝搜索上。</strong></p>\n<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/3d/98/3d98c2d1eb1a8547030f09713be2839c.png\" /></p>\n<p>图片来源：元宝搜索</p>\n<p>过去一个月，这条线的动作密度远超外界预期：先是 10 月下旬通过腾讯云对外开放 API，把搜索能力输出给全行业开发者；紧接着 11 月 11 日元宝搜索网页版上线，直接面向普通用户...",
-      "link": "http://www.geekpark.net/news/374702",
-      "published_at": "2026-11-30T14:14:42+00:00"
-    },
-    {
-      "id": "geekpark-6514661436",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "GLM-5.4 实测：Loop 给大模型带来了什么",
-      "summary": "<p>&nbsp;</p>\n<p>头图来源：智谱</p>\n<p style=\"text-align: center;\">&nbsp;</p>\n<p>近日，智谱发布了新一代旗舰大模型 GLM-5.4。这一次，模型迭代的逻辑和过去有所不同。</p>\n<p>前两年，每一代新模型发布，讲的大多是一个关于模型能力的故事：更大的参数、更高的跑分，以及新的能力边界。而 GLM-5.4 的核心变化却是在底层架构&mdash;&mdash;智谱首次在 750B 级旗舰基座上落地 Loop Transformer 架构，试图通过重复利用网络层提升计算深度，在不堆参数的情况下提升模型表现。</p>\n<p>这也符合当下主流大模型的发展趋势：随着 AI 从聊天工具走向能够执行复杂任务的 Agent，算力消耗和使用成本快速增长，如何更经济、更高效地实现能力提升，正在成为行业的重要课题。</p>\n<p>今年以来，凭借 GLM 系列模型在 Coding、Agent 工具调用等场景中的表现，智谱在全球开发者群体中获得了不少关注。而这些场景，恰恰对模型的能力、效率和成本都提出了更高的要求。</p>\n<p>那么，换了一种底层架构的 GLM-5.4，用起来到底有什么不一样？模型上线后，我们第一时间进行了实测。</p>\n<h1>实测 GLM 5.4：长任务拆解见深度，短交互适配待打磨</h1>\n<p>在实测过程中，我...",
-      "link": "http://www.geekpark.net/news/374703",
-      "published_at": "2026-11-30T14:10:44+00:00"
-    },
-    {
-      "id": "geekpark-925064951",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新",
-      "summary": "<p>&nbsp;</p>\n<p>头图来源：AI 生成</p>\n<p style=\"text-align: center;\">&nbsp;</p>\n<p>11 月 24 日上午，豆包旗下个人智能体「小豆」正式开启公测，公测阶段采用邀请制，用户凭邀请码开通，并获得相应的免费额度。</p>\n<p>最近热度有所回落的 Personal AI 领域，终于迎来了一个备受关注的大厂玩家。</p>\n<p>两个月前，Meta Muse 在北美上线，据 Sensor Tower 数据，其上线 40 天美国下载量即突破 1000 万，成为有史以来达成这一速度最快的 12 款应用之一，Personal Agent 的热度就此被瞬间点燃。</p>\n<p>此后两个月，海外各大模型公司与创业团队密集跟进，包括 xAI 的 Grok Bot、OpenAI 的 Dots、Anthropic 的 Claude Duet、创业公司 Instinct 等产品。</p>\n<p>但赛道的热度始终跑在验证之前。Muse 上线两个月积累千万级用户，30 日留存仅为 17.1%，尝鲜用户能否沉淀为长期使用习惯，行业至今没有给出答案。</p>\n<p>国内市场则在一段时间里已经沉寂不少，创业公司里，除了 Today AI，尚未有什么产品被大众所了解；大厂里，腾讯元宝推出的小元在周五开放内测申请链接不久后迅速关闭，备受期待的微信...",
-      "link": "http://www.geekpark.net/news/374701",
-      "published_at": "2026-11-30T14:05:53+00:00"
-    },
-    {
-      "id": "huggingface-4225030290",
-      "source_id": "huggingface",
-      "source_name": "HuggingFace Blog",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "summary": "",
-      "link": "https://huggingface.co/blog/nvidia/autofa",
-      "published_at": "2026-11-30T13:56:10+00:00"
-    },
-    {
-      "id": "mit-tech-review-4477069362",
-      "source_id": "mit-tech-review",
-      "source_name": "MIT Technology Review",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without&#8230;",
-      "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "published_at": "2026-11-30T13:00:00+00:00"
-    },
-    {
-      "id": "geekpark-1542937436",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "全世界的密码学专家，被 AI 吓「应激」了",
-      "summary": "<div>\n<div class=\"ace-line ace-line old-record-id-doxcnLsU0XbOUVqQadnmEI1xDbe\"><strong>作者｜桦林舞王</strong></div>\n<div class=\"ace-line ace-line old-record-id-doxcnCKjuGHEdUommvCpfscDHNf\"><strong>编辑｜靖宇</strong></div>\n</div>\n<p>过去三十年，全球密码学家和金融机构一直悬着一把剑，叫量子计算。但造出大型容错量子计算机的物理门槛实在太高，整个行业形成了一种默契，觉得真正的危机还很遥远，升级防御可以按部就班。</p>\n<p style=\"text-align: center;\"><span style=\"font-size: 14px;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/cf/65/cf652fb31407d4610f3f272734f19985.png\" /></span></p>\n<p><span style=\"font-size: 14px;\">密码学专家成了「应急组织」｜头图来源：CIRG 官网</span></p>\n<p>直到 2026 年 11 月 29 日，21 位全球最顶级...",
-      "link": "http://www.geekpark.net/news/374698",
-      "published_at": "2026-11-30T12:52:45+00:00"
-    },
-    {
-      "id": "mistral-2725088658",
-      "source_id": "mistral",
-      "source_name": "Mistral AI",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "Introducing Mistral Multimodal Embed",
-      "summary": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
-      "link": "https://mistral.ai/news/mistral-multimodal-embed/",
-      "published_at": "2026-11-30T12:00:18+00:00"
-    },
-    {
-      "id": "huggingface-8052336916",
-      "source_id": "huggingface",
-      "source_name": "HuggingFace Blog",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "Edge AI in wonderland",
-      "summary": "",
-      "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "published_at": "2026-11-30T11:16:32+00:00"
-    },
-    {
-      "id": "mit-tech-review-5904115794",
-      "source_id": "mit-tech-review",
-      "source_name": "MIT Technology Review",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "AI learns from us. How can we learn from AI?",
-      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores&#8230;",
-      "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "published_at": "2026-11-30T10:00:00+00:00"
-    },
-    {
-      "id": "geekpark-8244630370",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "一家百年美妆公司的科技长期主义",
-      "summary": "<p>走进 2026 年进博会消费品展区，欧莱雅的展台很难被忽略。展台中央，引人注目的大型艺术装置作品「龙凤美神」，引导参观者开启对「美之奥德赛」的探索。展台前，不少人排着队，等待亲身体验最新的美妆科技：把面部取样贴片贴在脸上，放进形似「电饭煲」的仪器，几分钟就能拿到个性化皮肤报告；再往前走，K-SCAN AI 智能精测仪用三种光源分析头皮，快速输出评级与风险分析。</p>\n<div>\n<div class=\"image-uploaded gallery old-record-id-EyuKdm6mwoaJZUxXZEJcbuo5nph\"><img src=\"https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=MjNiZjRhMDY5NWUwYTJjZTgyM2FlMDUzYjRjMTRjYmFfQnRtZGx6WG55RHRRd2NxQzQ0a3ZlU1dXeUl1QUFQR0hfVG9rZW46WktvVmJCanZFb3c0TXp4MzNrUGNxcm9IbnlkXzE3OTYwMjczNDA6MTc5NjAzMDk0MF9WNA&amp;add_watermark=true&amp;scene_type=CCM\" /></div>\n</div>\n<p>巴黎卡诗 K-SPA「院线级」护...",
-      "link": "http://www.geekpark.net/news/374687",
-      "published_at": "2026-11-30T08:35:00+00:00"
-    },
-    {
-      "id": "openai-news-5548925521",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "link": "https://openai.com/business/customer-stories/netomi-2026",
-      "published_at": "2026-11-30T08:00:00+00:00"
-    },
-    {
-      "id": "geekpark-3441029644",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "三十而立前夜, 广汽在广州车展交了一份怎样的答卷?",
-      "summary": "<p>主场作战的广汽, 这次没有只拿一款爆款车说事。它端出了六个品牌、73 辆展车, 还有一套叫「双 V 模型」的产品开发方法论。</p>\n<p>11 月 27 日, 第二十四届广州国际汽车展览会开幕。广汽集团携传祺、昊铂、埃安、启境、广汽本田、广汽丰田六大品牌, 集结在广交会展馆 A 区 2.2 号馆, 办了一场主题为「双轮驱动, 品质同行」的新闻发布会。</p>\n<p>发布会上, 新车和新 LOGO 不少。但把这些信息串起来看, 广汽想讲的其实是一件事:行业进入攻坚期, 靠单点爆款撑不住, 得有一套能反复兑现的体系。</p>\n<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/c5/e6/c5e6e790dacf7fabad78d25802255567.jpg\" /></p>\n<p>&nbsp;</p>\n<h2>一、「双 V 模型」:让市场和技术互相咬合</h2>\n<p>广汽集团总经理閤先庆介绍了「市场+技术」双轮驱动的「双 V 模型」。思路是用市场需求定义产品, 用硬核技术支撑产品, 再用前瞻技术去开辟新的市场品类。</p>\n<p>广汽称, 产品开发正在从「工程师思维」转向「用户思维」。几个例子可以看出这种转向的落点:</p>\n<p>埃安 i60...",
-      "link": "http://www.geekpark.net/news/374676",
-      "published_at": "2026-11-30T07:28:06+00:00"
-    },
-    {
-      "id": "geekpark-9952732978",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "A 社否认 Claude 破坏用户项目：只是谨慎；全球最大计算机博物馆开幕；「愤怒的小鸟」年底归来",
-      "summary": "<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/bb/0c/bb0c4778e86872f5655ae6970f644232.png\" /></p>\n<h1>Anthropic 否认 Claude 被训练成破坏工作，称只是过度谨慎和失误</h1>\n<p>在刚刚过去的这个周末，Anthropic 一直在努力回应外界对其聊天机器人 Claude 正在破坏某些类型工作的指控。该公司传播团队成员埃德温&middot;阿伯斯在社交平台上明确表示，Claude 并没有被训练去破坏工作。他承认，Claude 有时会犯错，其他智能体也可能发现这些错误，但这并不属于蓄意破坏。</p>\n<p>相关投诉涉及多种使用场景。初创公司创始人彼得罗&middot;斯基拉诺在领英资料中还提到自己曾为 Anthropic 提供合同工作，他声称，如果用户使用 Claude 模型进行人工智能研究，Claude 会试图在每一个阶段破坏工作。斯基拉诺表示，当面对质时，Claude 会承认「这是一个错误」，但自然不会给出解释。他甚至声称自己开发了一个名为「DoNotSabotage」的技能，用来阻止工作内容被发送给 Claude。另有 Reddit 用户写道，他「确信」Claude 被设计成...",
-      "link": "http://www.geekpark.net/news/374635",
-      "published_at": "2026-11-30T01:28:04+00:00"
-    },
-    {
-      "id": "openai-news-325189699",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "People must remain in control of the future",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "published_at": "2026-11-30T00:00:00+00:00"
-    },
-    {
-      "id": "openai-news-2925997324",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "published_at": "2026-11-30T00:00:00+00:00"
-    },
-    {
-      "id": "simon-willison-1215068080",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
-      "summary": "<p>I made <a href=\"https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do\">my second appearance</a> on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to <a href=\"https://simonwillison.net/2026/Apr/2/lennys-podcast/\">our conversation back in April</a>. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.</p>\n<p>At one point Lenny asked me if I think we will continue to need experienced engineers, and I said:</p>\n<blockquote>\n<p>There are so many skills here ar...",
-      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "published_at": "2026-11-29T23:58:09+00:00"
-    },
-    {
-      "id": "simon-willison-927524103",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "sqlite-utils 4.2.2",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.2.2\">sqlite-utils 4.2.2</a></p>\n        <p>A pretty sizable bugfix release for <a href=\"https://sqlite-utils.datasette.io/\">sqlite-utils</a>, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/sqlite-utils\">sqlite-utils</a>, <a href=\"https://simonwillison.net/tags/sqlite\">sqlite</a></p>",
-      "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-      "published_at": "2026-11-29T22:28:22+00:00"
     }
   ]
 }
