@@ -1,11 +1,55 @@
 {
-  "generated_at": "2026-12-05T18:51:40.426959+00:00",
+  "generated_at": "2026-12-06T00:47:56.994855+00:00",
   "window_hours": 72,
   "source_count": 21,
-  "count": 126,
+  "count": 113,
   "items": [
     {
-      "id": "simon-willison-4282748731",
+      "id": "simon-willison-5770045719",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=K3cf-0cBg9A\">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</a></strong></p>\nA video introduction to <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.</p>\n<p>This demo also shows Datasette Agent's integration with <a href=\"https://charts.datasette.io/\">Datasette Charts</a>, including asking the agent to add annotations to a chart to explain a gap in the visualized data.</p>\n<p>I recorded the vid...",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "published_at": "2026-12-05T23:57:34+00:00"
+    },
+    {
+      "id": "simon-willison-769113147",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "datasette-llm 0.2a0",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.2a0\">datasette-llm 0.2a0</a></p>\n        <p>Installing Datasette Agent always pulls in the <code>datasette-llm</code> dependency, which itself pulls in <a href=\"https://llm.datasette.io/\">LLM</a>.</p>\n<p><code>datasette-llm</code> now adds a <code>datasette llm</code> sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:</p>\n<pre><code>datasette llm keys set openai\n# Paste key here\n</code></pre>\n<p>Previously you n...",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "published_at": "2026-12-05T23:12:52+00:00"
+    },
+    {
+      "id": "the-decoder-3948012238",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/openai_anthropic-2.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which algorithms are affected remains secret.</p>\n<p>The article <a href=\"...",
+      "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+      "published_at": "2026-12-05T20:04:56+00:00"
+    },
+    {
+      "id": "the-decoder-5884530397",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1024\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/harness-bitter-lesson-generated-image-gpt-image-2-6-sunburst.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1536\" /></p>\n<p>        Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with fixed instructions.</p>\n<p>The article <a hre...",
+      "link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+      "published_at": "2026-12-05T20:00:14+00:00"
+    },
+    {
+      "id": "simon-willison-8960820221",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -16,7 +60,7 @@
       "published_at": "2026-12-05T18:13:53+00:00"
     },
     {
-      "id": "the-decoder-7820814180",
+      "id": "the-decoder-1084829627",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -27,7 +71,7 @@
       "published_at": "2026-12-05T16:07:52+00:00"
     },
     {
-      "id": "the-decoder-363936087",
+      "id": "the-decoder-8012708206",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -38,18 +82,7 @@
       "published_at": "2026-12-05T15:36:48+00:00"
     },
     {
-      "id": "geekpark-7529164933",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27",
-      "summary": "<p style=\"text-align: left;\"><span style=\"color: #000000;\"><span style=\"font-weight: bold;\">作者｜Moonshot </span></span></p>\n<p style=\"text-align: left;\"><span style=\"font-weight: bold; color: #000000;\">编辑｜ 靖宇</span></p>\n<p style=\"text-align: left;\">当 AI 可以在几分钟内生成一段以假乱真的视频，相机还需要解决什么问题？</p>\n<p style=\"text-align: left;\">当拍摄、剪辑乃至内容创意的门槛都在下降，专业创作者又该如何建立自己的竞争力？</p>\n<p style=\"text-align: left;\">过去十几年，消费级影像设备的技术演进，大多围绕着如何让人拍得更好展开。从手机的计算摄影，到运动相机的防抖技术，再到全景相机对取景方式的改变，影像厂商不断降低专业摄影的技术门槛。</p>\n<p style=\"text-align: left;\">但 AI 的出现，让影像行业开始重新审视一个更基础的问题： <span style=\"font-weight: bold;\">人为什么需要记录，以及记录下来的东西，还能产...",
-      "link": "http://www.geekpark.net/news/374938",
-      "published_at": "2026-12-05T14:16:46+00:00"
-    },
-    {
-      "id": "the-decoder-4675462418",
+      "id": "the-decoder-7212607874",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -60,7 +93,7 @@
       "published_at": "2026-12-05T14:01:59+00:00"
     },
     {
-      "id": "the-decoder-6980017504",
+      "id": "the-decoder-7009759878",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -71,7 +104,7 @@
       "published_at": "2026-12-05T13:32:45+00:00"
     },
     {
-      "id": "thelec-5170373080",
+      "id": "thelec-8571177778",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -82,7 +115,7 @@
       "published_at": "2026-12-05T13:17:15+00:00"
     },
     {
-      "id": "thelec-3175020819",
+      "id": "thelec-8472310077",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -93,7 +126,7 @@
       "published_at": "2026-12-05T13:17:15+00:00"
     },
     {
-      "id": "thelec-1917340773",
+      "id": "thelec-9710702316",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -104,7 +137,7 @@
       "published_at": "2026-12-05T13:17:15+00:00"
     },
     {
-      "id": "thelec-6484266923",
+      "id": "thelec-6931232406",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -115,7 +148,7 @@
       "published_at": "2026-12-05T13:17:15+00:00"
     },
     {
-      "id": "thelec-7762453738",
+      "id": "thelec-3938179879",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -126,7 +159,7 @@
       "published_at": "2026-12-05T13:17:15+00:00"
     },
     {
-      "id": "the-decoder-3688348214",
+      "id": "the-decoder-2585115395",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -137,7 +170,7 @@
       "published_at": "2026-12-05T13:10:04+00:00"
     },
     {
-      "id": "the-decoder-795127173",
+      "id": "the-decoder-8959233236",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -148,7 +181,7 @@
       "published_at": "2026-12-05T10:50:03+00:00"
     },
     {
-      "id": "the-decoder-3842310482",
+      "id": "the-decoder-4625962602",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -159,7 +192,7 @@
       "published_at": "2026-12-05T10:29:04+00:00"
     },
     {
-      "id": "the-decoder-8562345632",
+      "id": "the-decoder-6350032012",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -170,7 +203,7 @@
       "published_at": "2026-12-05T10:12:38+00:00"
     },
     {
-      "id": "openai-news-2876344267",
+      "id": "openai-news-7406534220",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -181,7 +214,7 @@
       "published_at": "2026-12-05T09:00:00+00:00"
     },
     {
-      "id": "bair-4047143113",
+      "id": "bair-8677262239",
       "source_id": "bair",
       "source_name": "BAIR Blog",
       "category": "ai-models",
@@ -192,40 +225,7 @@
       "published_at": "2026-12-05T09:00:00+00:00"
     },
     {
-      "id": "geekpark-9685517539",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
-      "summary": "<div>\n<div class=\"ace-line ace-line old-record-id-doxcnMJDYKwdgTgBl9IlJEmZEwf\"><strong>作者｜Cynthia</strong></div>\n<div class=\"ace-line ace-line old-record-id-doxcnCS2NgiJ3LVuVWE9z8nAa3b\"><strong>编辑｜郑玄</strong></div>\n</div>\n<p>围绕 Agent 重构一切。</p>\n<p>20 年前，2006 年的春天。在那个还以自建机房为主流的年代里，亚马逊云科技推出了 Amazon S3，几个月后，Amazon EC2 也正式上线。</p>\n<p>在当时看来，这两项服务做了一项突破性的尝试：把存储和计算从企业自己的数据中心里抽离出来，变成任何开发者都可以通过 API 调用的基础设施。开发者不再需要先购买服务器、建设机房、配置存储，就能获得过去只有大型企业才有能力建设的 IT 资源。</p>\n<p><strong>也是自此，人类的软件开发，正式迈入了云服务的时代。</strong></p>\n<p>到了 20 年后的 2026 年，一手开创了云服务的亚马逊云科技，决定再次改变软件开发的范式。</p>\n<p>在今年的亚马逊云科技 re:Invent 上，亚马逊云科技几乎重新审视...",
-      "link": "http://www.geekpark.net/news/374937",
-      "published_at": "2026-12-05T08:44:58+00:00"
-    },
-    {
-      "id": "geekpark-5530100856",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "用创新重估价值｜极客公园 2026 年度「InnoForce 50」发布",
-      "summary": "<p style=\"text-align: center;\"><img height=\"3497\" src=\"https://imgslim.geekpark.net/uploads/image/file/b9/31/b9317fd90c91ed8c82f733a79b44755c.png\" /></p>\n<p style=\"text-align: right;\"><span style=\"color: #bbbfc4;\">排序按照拼音/英文首字母顺序</span></p>\n<p style=\"text-align: left;\">过去几年，科技圈最大的变化，不是某个产品或某项技术，而是大家创新的方式变了。</p>\n<p style=\"text-align: left;\">到 2026 年，AI 早就不只是一项技术。一个产品最后长成什么样，一家公司怎么分工、协作，甚至怎么拍板，都得先问问 AI。</p>\n<p style=\"text-align: left;\">AI 进了写字楼，也进了车间、驾驶舱和手术室。它被装进机器人的身体里，也闯进了许多过去从不在科技叙事中心的行业。软件被它改写，硬件被它催着加速。一个人怎么干活在变，一家公司怎么运转也在变。</p>\n<p style=\"text-align: left;\">不过，AI 不是这个故事的全部。真正值得被记录的，是它来了之后，...",
-      "link": "http://www.geekpark.net/news/374936",
-      "published_at": "2026-12-05T08:42:48+00:00"
-    },
-    {
-      "id": "geekpark-1207803229",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式",
-      "summary": "<div>\n<div class=\"ace-line ace-line old-record-id-doxcn3agoE3AhKsmtBMlbnhG9Hb\"><strong>作者｜万户</strong></div>\n</div>\n<p>12 月 3 日，豆包工作在飞书上把「AI 同事」功能正式开放给所有飞书企业客户。9 月 15 日小范围发布的时候，这款产品还叫「豆包工作伙伴」，过去两个多月里已有千余家企业参与试用，并陆续入职元气森林、韵达、名创优品、博世中国等企业。</p>\n<p>这也是在 Anthropic 推出团队智能体 Claude Tag、微软加码企业共用 Agent 之后，国内首个拥有独立身份的团队智能体。</p>\n<p>和今年流行的各类个人助理类 Agent、bot 不同，这次上线的 AI 同事，是一个有自己工牌、部门和直属上级的独立员工，入职需要企业管理员审批。在国内企业办公协作里，AI Agent 第一次有了自己的独立身份。</p>\n<p>为什么要费这么大周折，在公司里给 Agent 办一张「员工工牌」？</p>\n<p>过去两年，几乎所有用上 AI 的团队都卡在了类似的环节：给员工配上了各类个人 AI 工具（Codex、Workbuddy 等），单个员工写代码、出方案的速度确实快了一大截，可是团队整体的产出并没有相应地变快，或者说，提效得不够快。</p>\n<...",
-      "link": "http://www.geekpark.net/news/374935",
-      "published_at": "2026-12-05T08:38:28+00:00"
-    },
-    {
-      "id": "simon-willison-181117837",
+      "id": "simon-willison-5367853039",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -236,7 +236,7 @@
       "published_at": "2026-12-05T06:14:18+00:00"
     },
     {
-      "id": "latent-space-1742200588",
+      "id": "latent-space-4131550891",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -247,18 +247,7 @@
       "published_at": "2026-12-05T02:53:58+00:00"
     },
     {
-      "id": "geekpark-24510053",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道",
-      "summary": "<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/ab/0b/ab0bb090c4068bb24244e90444e37852.png\" /></p>\n<div class=\"general-article\" id=\"content\">\n<h2>特斯拉公布中国辅助驾驶套件适用车型，涉及 10 个版本</h2>\n<p>12 月 4 日，特斯拉中国官网更新「特斯拉辅助驾驶套件」适用车型名单，覆盖部分 Model 3、Model Y、Model S 和 Model X，共 10 个车型版本。符合条件且已交付、已购买套件的车辆，预计需要 2 至 6 周完成开通准备，具体时间可能延长；车主可通过特斯拉 App 查询自己的车辆是否适用。</p>\n<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/df/a1/dfa15734f757934e99ff7bb4838fe695.jpeg\" /></p>\n<p>据报道，套件售价维持 6.4 万元。该功能可在驾驶员监管下辅助完成变道、通过路口、进出匝道等任务。特斯拉强调，使用时驾驶员仍须负责行车安...",
-      "link": "http://www.geekpark.net/news/374930",
-      "published_at": "2026-12-05T00:10:10+00:00"
-    },
-    {
-      "id": "simon-willison-1340806232",
+      "id": "simon-willison-2133282373",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -269,7 +258,7 @@
       "published_at": "2026-12-04T23:54:46+00:00"
     },
     {
-      "id": "simon-willison-9629757727",
+      "id": "simon-willison-9530120176",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -280,7 +269,7 @@
       "published_at": "2026-12-04T23:34:10+00:00"
     },
     {
-      "id": "latent-space-6200683482",
+      "id": "latent-space-9189001765",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -291,18 +280,7 @@
       "published_at": "2026-12-04T19:48:56+00:00"
     },
     {
-      "id": "the-decoder-4667062349",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/wireframe_robot_dollar.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their wealth is growing twice as fast as that of billionaires overall, and nearly three-quarters plan to put even more into risky future proj...",
-      "link": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
-      "published_at": "2026-12-04T19:11:44+00:00"
-    },
-    {
-      "id": "simon-willison-6152637751",
+      "id": "simon-willison-5959505054",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -313,7 +291,7 @@
       "published_at": "2026-12-04T18:48:52+00:00"
     },
     {
-      "id": "latent-space-426125329",
+      "id": "latent-space-1141356160",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -324,18 +302,7 @@
       "published_at": "2026-12-04T18:24:42+00:00"
     },
     {
-      "id": "the-decoder-3359281305",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
-      "summary": "<p>Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consistent across images.</p>\n<p>The article <a href=\"https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/\">Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015</a> appeared first on <a href=\"https://the-decod...",
-      "link": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
-      "published_at": "2026-12-04T17:56:52+00:00"
-    },
-    {
-      "id": "google-research-5204713648",
+      "id": "google-research-3655203147",
       "source_id": "google-research",
       "source_name": "Google Research",
       "category": "ai-models",
@@ -346,7 +313,7 @@
       "published_at": "2026-12-04T16:05:12+00:00"
     },
     {
-      "id": "openai-news-4530734082",
+      "id": "openai-news-408223254",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -357,7 +324,7 @@
       "published_at": "2026-12-04T16:00:00+00:00"
     },
     {
-      "id": "aws-ml-6408885836",
+      "id": "aws-ml-543267979",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -368,7 +335,7 @@
       "published_at": "2026-12-04T15:47:36+00:00"
     },
     {
-      "id": "huggingface-1783739620",
+      "id": "huggingface-3790944038",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -379,7 +346,7 @@
       "published_at": "2026-12-04T15:30:06+00:00"
     },
     {
-      "id": "leiphone-5308023669",
+      "id": "leiphone-9887368367",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -390,7 +357,7 @@
       "published_at": "2026-12-04T15:08:00+00:00"
     },
     {
-      "id": "thelec-701189100",
+      "id": "thelec-368727545",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -401,7 +368,7 @@
       "published_at": "2026-12-04T13:42:39+00:00"
     },
     {
-      "id": "thelec-3017018465",
+      "id": "thelec-5521596995",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -412,7 +379,7 @@
       "published_at": "2026-12-04T13:42:39+00:00"
     },
     {
-      "id": "thelec-7079503241",
+      "id": "thelec-2027310755",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -423,7 +390,7 @@
       "published_at": "2026-12-04T13:42:39+00:00"
     },
     {
-      "id": "thelec-8039287358",
+      "id": "thelec-2253794792",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -434,7 +401,7 @@
       "published_at": "2026-12-04T13:42:39+00:00"
     },
     {
-      "id": "thelec-2734072651",
+      "id": "thelec-7066496272",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -445,7 +412,7 @@
       "published_at": "2026-12-04T13:42:39+00:00"
     },
     {
-      "id": "thelec-2570796359",
+      "id": "thelec-6023852481",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -456,7 +423,7 @@
       "published_at": "2026-12-04T13:42:39+00:00"
     },
     {
-      "id": "thelec-345875076",
+      "id": "thelec-7228357070",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -467,7 +434,7 @@
       "published_at": "2026-12-04T13:42:39+00:00"
     },
     {
-      "id": "thelec-7639219041",
+      "id": "thelec-1221538845",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -478,7 +445,7 @@
       "published_at": "2026-12-04T13:42:39+00:00"
     },
     {
-      "id": "thelec-5057017603",
+      "id": "thelec-3021291275",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -489,7 +456,7 @@
       "published_at": "2026-12-04T13:42:39+00:00"
     },
     {
-      "id": "thelec-328937820",
+      "id": "thelec-617894601",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -500,7 +467,7 @@
       "published_at": "2026-12-04T13:42:39+00:00"
     },
     {
-      "id": "leiphone-6660766330",
+      "id": "leiphone-8713602051",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -511,7 +478,7 @@
       "published_at": "2026-12-04T10:43:00+00:00"
     },
     {
-      "id": "leiphone-319626924",
+      "id": "leiphone-2864026843",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -522,7 +489,7 @@
       "published_at": "2026-12-04T09:35:00+00:00"
     },
     {
-      "id": "leiphone-7659448761",
+      "id": "leiphone-9135487219",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -533,7 +500,7 @@
       "published_at": "2026-12-04T09:07:00+00:00"
     },
     {
-      "id": "bair-4459500526",
+      "id": "bair-9985817191",
       "source_id": "bair",
       "source_name": "BAIR Blog",
       "category": "ai-models",
@@ -544,7 +511,7 @@
       "published_at": "2026-12-04T09:00:00+00:00"
     },
     {
-      "id": "leiphone-3476168207",
+      "id": "leiphone-9030190183",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -555,7 +522,7 @@
       "published_at": "2026-12-04T08:47:00+00:00"
     },
     {
-      "id": "leiphone-6490329846",
+      "id": "leiphone-1363256095",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -566,7 +533,7 @@
       "published_at": "2026-12-04T08:45:00+00:00"
     },
     {
-      "id": "leiphone-7352890795",
+      "id": "leiphone-7204808415",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -577,7 +544,7 @@
       "published_at": "2026-12-04T07:57:00+00:00"
     },
     {
-      "id": "leiphone-3671129773",
+      "id": "leiphone-4846605234",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -588,7 +555,7 @@
       "published_at": "2026-12-04T07:49:00+00:00"
     },
     {
-      "id": "leiphone-5559928430",
+      "id": "leiphone-5683659310",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -599,7 +566,7 @@
       "published_at": "2026-12-04T07:43:00+00:00"
     },
     {
-      "id": "leiphone-2392762856",
+      "id": "leiphone-788979439",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -610,7 +577,7 @@
       "published_at": "2026-12-04T07:40:00+00:00"
     },
     {
-      "id": "leiphone-1652635377",
+      "id": "leiphone-4453319055",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -621,7 +588,7 @@
       "published_at": "2026-12-04T07:37:00+00:00"
     },
     {
-      "id": "leiphone-5596147906",
+      "id": "leiphone-8740091461",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -632,7 +599,7 @@
       "published_at": "2026-12-04T07:19:00+00:00"
     },
     {
-      "id": "leiphone-1996317114",
+      "id": "leiphone-5465352341",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -643,7 +610,7 @@
       "published_at": "2026-12-04T06:23:00+00:00"
     },
     {
-      "id": "leiphone-8481835311",
+      "id": "leiphone-1103319825",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -654,7 +621,7 @@
       "published_at": "2026-12-04T06:17:00+00:00"
     },
     {
-      "id": "latent-space-2123701302",
+      "id": "latent-space-4729059109",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -665,7 +632,7 @@
       "published_at": "2026-12-04T04:47:10+00:00"
     },
     {
-      "id": "latent-space-5915796097",
+      "id": "latent-space-7360950240",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -676,7 +643,7 @@
       "published_at": "2026-12-04T04:16:07+00:00"
     },
     {
-      "id": "leiphone-5849742322",
+      "id": "leiphone-7648571846",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -687,7 +654,7 @@
       "published_at": "2026-12-04T03:30:00+00:00"
     },
     {
-      "id": "leiphone-8601387885",
+      "id": "leiphone-3780151883",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -698,7 +665,7 @@
       "published_at": "2026-12-04T02:38:00+00:00"
     },
     {
-      "id": "leiphone-3284299294",
+      "id": "leiphone-6011669326",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -709,7 +676,7 @@
       "published_at": "2026-12-04T02:20:00+00:00"
     },
     {
-      "id": "leiphone-8804583839",
+      "id": "leiphone-6829587127",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -720,7 +687,7 @@
       "published_at": "2026-12-04T02:12:00+00:00"
     },
     {
-      "id": "leiphone-8159263660",
+      "id": "leiphone-4540015773",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -731,7 +698,7 @@
       "published_at": "2026-12-04T02:11:00+00:00"
     },
     {
-      "id": "leiphone-5608165041",
+      "id": "leiphone-2141737329",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -742,7 +709,7 @@
       "published_at": "2026-12-04T02:03:00+00:00"
     },
     {
-      "id": "thelec-1521654566",
+      "id": "thelec-6067475141",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -753,7 +720,7 @@
       "published_at": "2026-12-04T01:20:13+00:00"
     },
     {
-      "id": "thelec-8893303749",
+      "id": "thelec-8487416703",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -764,7 +731,7 @@
       "published_at": "2026-12-04T01:20:13+00:00"
     },
     {
-      "id": "thelec-387285487",
+      "id": "thelec-3818595235",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -775,7 +742,7 @@
       "published_at": "2026-12-04T01:20:13+00:00"
     },
     {
-      "id": "thelec-6024444765",
+      "id": "thelec-1284397616",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -786,7 +753,7 @@
       "published_at": "2026-12-04T01:20:13+00:00"
     },
     {
-      "id": "thelec-312944102",
+      "id": "thelec-8905971442",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -797,7 +764,7 @@
       "published_at": "2026-12-04T01:20:13+00:00"
     },
     {
-      "id": "thelec-47711033",
+      "id": "thelec-2433076305",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -808,7 +775,7 @@
       "published_at": "2026-12-04T01:20:13+00:00"
     },
     {
-      "id": "thelec-4821847217",
+      "id": "thelec-8671953871",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -819,18 +786,7 @@
       "published_at": "2026-12-04T01:20:13+00:00"
     },
     {
-      "id": "geekpark-4388261438",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
-      "summary": "<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/07/00/0700be0336165dd23ed6965ea67c0022.png\" /></p>\n<h1><strong>MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片</strong></h1>\n<p>12 月 3 日消息，MiniMax 今日正式发布其新一代原生多模态大模型 M4，并首发上线 MiniMax Code。MiniMax 承诺将在完成内部及第三方安全评测后继续开放模型权重。该模型总参数达 2.74 万亿，单 Token 激活 660 亿参数，支持百万 Token 上下文，是其迄今训练过的最智能模型。</p>\n<p>据介绍，M4 现已经过大规模强化学习，M4 在长程编码任务上的表现得到提升，同时在专业知识、芯片设计、金融商业、3D 建模与视频制作以及电脑操作等任务上展现出国内模型与开源模型的前沿水平。</p>\n<p>据官方介绍，M4 能够在大型代码库中连续数小时稳定推进复杂的工程任务。基于其编码能力底座，M4 展现了被称为「Coding to Everything」的拓展能力。</p>\n<p>这意味代码不再局限于编...",
-      "link": "http://www.geekpark.net/news/374873",
-      "published_at": "2026-12-04T00:48:00+00:00"
-    },
-    {
-      "id": "openai-news-1511870016",
+      "id": "openai-news-3347620235",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -841,7 +797,7 @@
       "published_at": "2026-12-04T00:00:00+00:00"
     },
     {
-      "id": "huggingface-3835853730",
+      "id": "huggingface-3088852805",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -852,7 +808,7 @@
       "published_at": "2026-12-04T00:00:00+00:00"
     },
     {
-      "id": "simon-willison-6319500573",
+      "id": "simon-willison-3847637843",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -863,7 +819,7 @@
       "published_at": "2026-12-03T23:59:21+00:00"
     },
     {
-      "id": "nvidia-blog-7051412326",
+      "id": "nvidia-blog-7563093972",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -874,7 +830,7 @@
       "published_at": "2026-12-03T23:53:06+00:00"
     },
     {
-      "id": "nvidia-blog-6940621117",
+      "id": "nvidia-blog-1965265992",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -885,7 +841,7 @@
       "published_at": "2026-12-03T23:41:53+00:00"
     },
     {
-      "id": "thelec-9077872501",
+      "id": "thelec-482134969",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -896,7 +852,7 @@
       "published_at": "2026-12-03T22:44:55+00:00"
     },
     {
-      "id": "thelec-5362603829",
+      "id": "thelec-4276139817",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -907,7 +863,7 @@
       "published_at": "2026-12-03T22:44:53+00:00"
     },
     {
-      "id": "thelec-6775469327",
+      "id": "thelec-4058675625",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -918,7 +874,7 @@
       "published_at": "2026-12-03T22:44:35+00:00"
     },
     {
-      "id": "thelec-5757040829",
+      "id": "thelec-837463555",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -929,7 +885,7 @@
       "published_at": "2026-12-03T22:44:27+00:00"
     },
     {
-      "id": "thelec-6108523274",
+      "id": "thelec-3473428726",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -940,7 +896,7 @@
       "published_at": "2026-12-03T22:44:24+00:00"
     },
     {
-      "id": "thelec-2699226899",
+      "id": "thelec-5164066611",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -951,7 +907,7 @@
       "published_at": "2026-12-03T22:44:22+00:00"
     },
     {
-      "id": "thelec-6256795067",
+      "id": "thelec-6660123313",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -962,7 +918,7 @@
       "published_at": "2026-12-03T22:44:13+00:00"
     },
     {
-      "id": "simon-willison-8949899366",
+      "id": "simon-willison-5228656322",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -973,7 +929,7 @@
       "published_at": "2026-12-03T19:04:57+00:00"
     },
     {
-      "id": "nvidia-blog-6952993734",
+      "id": "nvidia-blog-9740146418",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -984,7 +940,7 @@
       "published_at": "2026-12-03T17:43:50+00:00"
     },
     {
-      "id": "google-research-1692391919",
+      "id": "google-research-1763902752",
       "source_id": "google-research",
       "source_name": "Google Research",
       "category": "ai-models",
@@ -995,7 +951,7 @@
       "published_at": "2026-12-03T17:11:00+00:00"
     },
     {
-      "id": "nvidia-blog-4375670645",
+      "id": "nvidia-blog-7688223867",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -1006,7 +962,7 @@
       "published_at": "2026-12-03T16:00:33+00:00"
     },
     {
-      "id": "huggingface-5110604415",
+      "id": "huggingface-5596334090",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -1017,7 +973,7 @@
       "published_at": "2026-12-03T15:55:32+00:00"
     },
     {
-      "id": "openai-news-5363564335",
+      "id": "openai-news-9991676716",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -1028,7 +984,7 @@
       "published_at": "2026-12-03T14:00:00+00:00"
     },
     {
-      "id": "mit-tech-review-1849648442",
+      "id": "mit-tech-review-6507417268",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -1039,7 +995,7 @@
       "published_at": "2026-12-03T14:00:00+00:00"
     },
     {
-      "id": "mit-tech-review-3240325641",
+      "id": "mit-tech-review-8879729933",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -1050,7 +1006,7 @@
       "published_at": "2026-12-03T14:00:00+00:00"
     },
     {
-      "id": "mistral-6477526159",
+      "id": "mistral-3562600876",
       "source_id": "mistral",
       "source_name": "Mistral AI",
       "category": "ai-models",
@@ -1061,7 +1017,7 @@
       "published_at": "2026-12-03T12:00:09+00:00"
     },
     {
-      "id": "openai-news-5939200129",
+      "id": "openai-news-2834101084",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -1072,29 +1028,7 @@
       "published_at": "2026-12-03T12:00:00+00:00"
     },
     {
-      "id": "geekpark-3510076599",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场",
-      "summary": "<p>点开这篇文章的朋友，先给自己鼓个掌！</p>\n<p>手速在线、运气加持，今年极客公园创新大会为数不多的入场券，被你稳稳收入囊中。</p>\n<p>这份期待，我们不敢怠慢：两天议程里，主舞台和小场深谈双线并行，内容密、选择多。为了让你不迷路、不错过真正想听的那场，我们整理好了这份参会指南。</p>\n<p>建议先收藏，到场前再翻一遍。👇</p>\n<h1 style=\"text-align: center;\">&nbsp;</h1>\n<h1 style=\"text-align: center;\"><strong><em>01</em></strong></h1>\n<p style=\"text-align: center;\"><strong>活动场地</strong></p>\n<p style=\"text-align: center;\">&nbsp;</p>\n<p>今年我们根据内容板块，将活动分布在四个不同空间。</p>\n<p><strong>为了确保大家在大会两天时间里，不蜻蜓点水，而是真有收获。提醒大家 IF 大会每日的 主舞台 门票和每日单独主题的「小场深谈」门票，是相互独立的，不同的门票只能进入对应会场哦。（ P.S. 设置在会场 A 的一层展区，凭 任意场次 门票均可参观体验~ ）</strong></p>\n<p style=\"text-align: center;\">...",
-      "link": "http://www.geekpark.net/news/374871",
-      "published_at": "2026-12-03T11:55:38+00:00"
-    },
-    {
-      "id": "geekpark-5000679059",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "拼多多「免费送货入村」满一年 乡村市场投入初见成效",
-      "summary": "<div>\n<div class=\"ace-line ace-line old-record-id-doxcnMufo4ntpuWkcCEw8D6cRGe\"><strong>作者｜李苏</strong></div>\n<div class=\"ace-line ace-line old-record-id-doxcneaChmK8w1q6EzALTCj6Lye\"><strong>编辑｜郑玄</strong></div>\n</div>\n<p>拼多多的长期主义，在乡村物流上的投入还在持续。</p>\n<p>11 月中旬，江西省婺源县甲路村的伞艺基地接待了四百多名前来研学的学生。这个村子制作纸伞的历史相传始于南宋咸淳年间，甲路纸伞制作技艺于 2021 年入选第五批国家级非物质文化遗产代表性项目名录。</p>\n<p>如今每天下午，一辆快递车把村民网购的包裹送进村，返程时带走游客购买的甲路伞。这是拼多多自 2025 年四季度开始试点的免费送货入村项目，目前已覆盖江西、河南等 10 多个省级行政区。</p>\n<p>11 月 19 日，拼多多发布 2026 年第三季度财报，当季营收同比基本持平，公司在免费送货入村等长期项目上的投入仍在继续。</p>\n<h1 style=\"text-align: center;\">&nbsp;</h1>\n<h1 style=\"text-align: center;...",
-      "link": "http://www.geekpark.net/news/374869",
-      "published_at": "2026-12-03T09:58:58+00:00"
-    },
-    {
-      "id": "thelec-3817079266",
+      "id": "thelec-3983881046",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1105,7 +1039,7 @@
       "published_at": "2026-12-03T09:41:02+00:00"
     },
     {
-      "id": "thelec-1193750859",
+      "id": "thelec-9320881097",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1116,7 +1050,7 @@
       "published_at": "2026-12-03T09:41:01+00:00"
     },
     {
-      "id": "thelec-7667305819",
+      "id": "thelec-8051849030",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1127,7 +1061,7 @@
       "published_at": "2026-12-03T09:40:46+00:00"
     },
     {
-      "id": "thelec-7391321769",
+      "id": "thelec-3642091056",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1138,7 +1072,7 @@
       "published_at": "2026-12-03T09:40:44+00:00"
     },
     {
-      "id": "thelec-2012357887",
+      "id": "thelec-4153056319",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1149,7 +1083,7 @@
       "published_at": "2026-12-03T09:40:40+00:00"
     },
     {
-      "id": "thelec-4429662166",
+      "id": "thelec-528553280",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1160,7 +1094,7 @@
       "published_at": "2026-12-03T09:40:37+00:00"
     },
     {
-      "id": "thelec-5642378485",
+      "id": "thelec-3502018470",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1171,7 +1105,7 @@
       "published_at": "2026-12-03T09:40:34+00:00"
     },
     {
-      "id": "thelec-3108954787",
+      "id": "thelec-3756605698",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1182,7 +1116,7 @@
       "published_at": "2026-12-03T09:40:27+00:00"
     },
     {
-      "id": "thelec-559971200",
+      "id": "thelec-9056685277",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1193,7 +1127,7 @@
       "published_at": "2026-12-03T09:40:24+00:00"
     },
     {
-      "id": "thelec-833139120",
+      "id": "thelec-5081849779",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1204,7 +1138,7 @@
       "published_at": "2026-12-03T09:40:23+00:00"
     },
     {
-      "id": "thelec-1809273879",
+      "id": "thelec-4855406007",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1215,7 +1149,7 @@
       "published_at": "2026-12-03T09:40:10+00:00"
     },
     {
-      "id": "thelec-8281055225",
+      "id": "thelec-2352731528",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1226,7 +1160,7 @@
       "published_at": "2026-12-03T09:40:01+00:00"
     },
     {
-      "id": "thelec-7479083760",
+      "id": "thelec-3300332786",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1237,7 +1171,7 @@
       "published_at": "2026-12-03T09:39:49+00:00"
     },
     {
-      "id": "thelec-1133625944",
+      "id": "thelec-4143043294",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1248,7 +1182,7 @@
       "published_at": "2026-12-03T09:39:47+00:00"
     },
     {
-      "id": "bair-1804880861",
+      "id": "bair-5673416698",
       "source_id": "bair",
       "source_name": "BAIR Blog",
       "category": "ai-models",
@@ -1259,7 +1193,7 @@
       "published_at": "2026-12-03T09:00:00+00:00"
     },
     {
-      "id": "openai-news-3764214825",
+      "id": "openai-news-594954219",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -1270,18 +1204,7 @@
       "published_at": "2026-12-03T08:00:00+00:00"
     },
     {
-      "id": "geekpark-2073195705",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "有多少企业，其实根本没学会怎么用好 AI Coding？",
-      "summary": "<div>\n<div class=\"ace-line ace-line old-record-id-doxcnDTm5Uqle5JqAfTXcDPQQMe\"><strong>作者｜Cynthia</strong></div>\n<div class=\"ace-line ace-line old-record-id-doxcn5mOjTR8FJLtCd9D4CV25Cc\"><strong>编辑｜靖宇</strong></div>\n</div>\n<p>如果要列一份最了解中国企业 AI 落地进展的人物榜单，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光，肯定算其中一个。</p>\n<p>过去一年，他拜访了近 200 家企业。企业类型各不相同，但把 AI Coding 用进日常开发却是共同的默契。与此同时，他发现，几乎每家企业都困惑于相同的问题：工具买了，代码生成速度提上去了，为什么真实的业务交付效率没涨多少？AI Coding 真的为企业创造了价值了吗？什么是好的 AI Coding 实践？</p>\n<p>对阿里云来说，这也是他们当下最关心的核心命题。过去一年，在 AI 带动下，云服务市场几乎回到了 2018 年以前的增长速度。其中，AI Coding 已是阿里云新增市场中增长最快的板块之一，它既是当下业绩的增长锚点，也是阿里云全栈 Agent 化升级中，最先走进真实生产环境、接受业...",
-      "link": "http://www.geekpark.net/news/374844",
-      "published_at": "2026-12-03T06:08:50+00:00"
-    },
-    {
-      "id": "latent-space-9564885359",
+      "id": "latent-space-2429752399",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -1292,7 +1215,7 @@
       "published_at": "2026-12-03T06:03:43+00:00"
     },
     {
-      "id": "simon-willison-8965439884",
+      "id": "simon-willison-9722704093",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -1303,7 +1226,7 @@
       "published_at": "2026-12-03T05:06:41+00:00"
     },
     {
-      "id": "huggingface-3128374197",
+      "id": "huggingface-5262824321",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -1314,7 +1237,7 @@
       "published_at": "2026-12-03T05:01:31+00:00"
     },
     {
-      "id": "latent-space-6800897115",
+      "id": "latent-space-8895962948",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -1323,72 +1246,6 @@
       "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
       "link": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
       "published_at": "2026-12-03T02:15:24+00:00"
-    },
-    {
-      "id": "geekpark-834337364",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "苹果折叠屏手机问题持续，维修零件短缺；DeepSeek 开源昇腾生产级推理代码；「手搓」入选年度流行语｜极客早知道",
-      "summary": "<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/7e/f4/7ef40b9ac721df2b16d1ae2938e6f75e.png\" /></p>\n<h1>DeepSeek 开源昇腾生产级推理代码，已承接实际用户流量</h1>\n<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/b8/9a/b89a3502be6fc0229fb134c0003b94ff.jpg\" /></p>\n<p>12 月 2 日消息，DeepSeek 宣布开源 DeepInfer 在华为昇腾平台上的生产级推理代码。此次更新覆盖算子优化、通信与内存管理、任务调度等环节。公司表示，这套方案已经在生产环境中承接 DeepSeek V4.1 Flash 的大规模用户流量，希望帮助其他团队加快国产算力部署。</p>\n<p>根据 DeepSeek 披露的线上数据，在指定昇腾机型、平均输入约 9.84 万 Token 的条件下，首字响应时间的中位数为 277 毫秒，单路输出速度约为每秒 138 个 Token。这些指标对应其公布的具体运行条件。</p>\n<p>报道...",
-      "link": "http://www.geekpark.net/news/374816",
-      "published_at": "2026-12-03T00:49:32+00:00"
-    },
-    {
-      "id": "simon-willison-3581373382",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Datasette Charts: Datasette Advent Day 2",
-      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=gRBVV3mzfgA\">Datasette Charts: Datasette Advent Day 2</a></strong></p>\n<a href=\"https://charts.datasette.io/\">Datasette Charts</a> is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.</p>\n<p>I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts.</p>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/visualization\">visualization</a>, <a href=\"https://simonwillison.net...",
-      "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-      "published_at": "2026-12-02T23:59:03+00:00"
-    },
-    {
-      "id": "nvidia-blog-4373415771",
-      "source_id": "nvidia-blog",
-      "source_name": "NVIDIA Blog",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-      "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis [&#8230;]",
-      "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-      "published_at": "2026-12-02T21:58:18+00:00"
-    },
-    {
-      "id": "simon-willison-7469708643",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "datasette 1.0a47",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a47\">datasette 1.0a47</a></p>\n        <p>Several neat new features in today's Datasette alpha:</p>\n<ul>\n<li>Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in <a href=\"https://simonwillison.net/2026/Dec/1/datasette/\">Datasette 1.046</a>.</li>\n<li>You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end.</li>...",
-      "link": "https://simonwillison.net/2026/Dec/2/datasette/",
-      "published_at": "2026-12-02T20:09:05+00:00"
-    },
-    {
-      "id": "openai-news-7821641798",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "The demand for frontier intelligence",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "published_at": "2026-12-02T20:00:00+00:00"
-    },
-    {
-      "id": "openai-news-3831748742",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "link": "https://openai.com/business/customer-stories/leave-a-nest",
-      "published_at": "2026-12-02T20:00:00+00:00"
     }
   ]
 }
