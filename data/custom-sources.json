@@ -1,11 +1,154 @@
 {
-  "generated_at": "2026-12-11T17:43:50.982050+00:00",
+  "generated_at": "2026-12-12T09:12:58.010417+00:00",
   "window_hours": 72,
   "source_count": 21,
-  "count": 153,
+  "count": 143,
   "items": [
     {
-      "id": "google-research-4191334716",
+      "id": "leiphone-4949589648",
+      "source_id": "leiphone",
+      "source_name": "雷峰网",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”",
+      "summary": "<p>香港麦理浩径起点附近，一条约1公里的山地环线成为机器人的考场。越野行进、垃圾拾取与分类投放、复杂地形越障，三项任务连续完成，限时60分钟。</p><p>12月12日，2026年度ATEC科技精英赛（以下简称“ATEC2026”）线下决赛在中国香港开幕。本届大赛以“AI and Robotics Real-World Extreme Challenge”为主题，经过线上赛和线下预选赛选拔，共有来自全球的20支赛队、131位选手入围，分别来自清华大学、北京大学、中国科学技术大学、香港大学、加州大学伯克利分校、伽利略等高校及具身企业。</p><p>开幕式上，香港中文大学副校长金国庆，香港特别行政区政府创新科技及工业局局长孙东教授，蚂蚁集团董事长井贤栋出席并发表致辞，ATEC2026大赛主席、香港中文大学机械与自动化工程学卓敏教授刘云辉宣布决赛开幕。</p><p><img src=\"https://static.leiphone.com/uploads/new/images/20261212/6b1ce373a8b8a.jpg?imageMogr2/quality/90\" /></p><p style=\"text-align: center; font-size: 12px;\">（图：ATEC2026开幕仪式）</p><p>蚂蚁集团CEO韩歆毅，香港中文大学机械与自动化工程学系...",
+      "link": "https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html",
+      "published_at": "2026-12-12T06:02:00+00:00"
+    },
+    {
+      "id": "latent-space-9719409172",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+      "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "published_at": "2026-12-12T04:30:34+00:00"
+    },
+    {
+      "id": "latent-space-4802466320",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+      "link": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "published_at": "2026-12-12T01:57:00+00:00"
+    },
+    {
+      "id": "geekpark-3436763150",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "GPT-6.3 Astra发布，解锁音频理解；央视曝光 AI 短剧课程骗局；《GTA 6》获 TGA 2026 年度游戏｜极客早知道",
+      "summary": "<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/59/87/5987adc61d1a9c026193ff38542704c6.png\" /></p>\n<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/fe/86/fe866a251726db174eaaa029cb9068c5.png\" /></p>\n<h1><strong>OpenAI 最强 AI 模型：GPT-6.3 Astra 速度飙升 25%，首次解锁原生音视频理解</strong></h1>\n<p>12 月 12 日消息，OpenAI 发布全新旗舰 AI 模型 GPT-6.3 Astra，<strong>官方称其更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作领域全面拓展能力边界。</strong></p>\n<p>GPT‑6.3 Astra 即日起在 ChatGPT 和 Codex 中向所有 Plus、Pro、Business、Edu 和 Enterprise 用户逐步推出，同时在 API 中以 gpt-6.3-astra 的名称提供。</p>\n<p>AP...",
+      "link": "http://www.geekpark.net/news/375291",
+      "published_at": "2026-12-12T00:44:27+00:00"
+    },
+    {
+      "id": "simon-willison-547530089",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=3t8vW4eu6eM\">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</a></strong></p>\nThe <a href=\"https://github.com/simonw/datasette-graphql\">datasette-graphql</a> plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.</p>\n<p>The <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.2a0\">latest release</a> of that plugin adds support for <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, so you can get AI assistance constructi...",
+      "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "published_at": "2026-12-11T23:52:35+00:00"
+    },
+    {
+      "id": "simon-willison-6417757977",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "GPT-6.3 Astra",
+      "summary": "<p><strong><a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">GPT-6.3 Astra</a></strong></p>\nPresumably OpenAI's last flagship model of 2026? It looks like it's a really good one.</p>\n<p>OpenAI's self-reported benchmarks are strong:</p>\n<blockquote>\n<p>On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.</p>\n</blockquote>\n<p>Artificial Analysis still <a href=\"https://x.com/ArtificialAnlys/status/2131467789378683090\">rate Fable 5.2 Max a point ahead of GPT 6. Astra Max</a>, but with this note about ...",
+      "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "published_at": "2026-12-11T22:30:41+00:00"
+    },
+    {
+      "id": "simon-willison-7367401649",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "datasette-graphql 3.2a0",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.2a0\">datasette-graphql 3.2a0</a></p>\n        <blockquote>\n<ul>\n<li>Optional integration with <a href=\"https://agent.datasette.io/\">Datasette Agent</a>. If you install <code>datasette-graphql</code> alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. <a href=\"https://github.com/simonw/datasette-graphql/pull/110\">#110</a></li>\n</ul>\n</blockquote>\n<p>Demonstrated in <a href=\"https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/\">my latest ...",
+      "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "published_at": "2026-12-11T21:16:05+00:00"
+    },
+    {
+      "id": "the-decoder-3931783418",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1246\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/gpt_astra_63.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"2116\" /></p>\n<p>        OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persistent mode lets it work on its own for more than a day. According to Artificial Analysis, Astra has an edge on cost per task but still narrowly trails Anthropic's Claude Fable 5.2 overall.</p>\n<p>The article <a h...",
+      "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+      "published_at": "2026-12-11T20:45:53+00:00"
+    },
+    {
+      "id": "the-decoder-1360712677",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Midjourney is back with a major V9 update to its AI image generator",
+      "summary": "<p><img alt=\"AI illustration of a sailing boat on the water, based on the Midjourney logo.\" class=\"attachment-full size-full wp-post-image\" height=\"816\" src=\"https://the-decoder.com/wp-content/uploads/2024/09/midjourney_logo_of_a_sailing_boat_wireframes_with_blue_lines-Midjourney.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1456\" /></p>\n<p>        Midjourney is moving all users to V9, an image model that handles longer prompts, generates typography and diagrams, and offers a Thinking mode for complex tasks. The update also includes a new 4K upscaler and an editing model that keeps...",
+      "link": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+      "published_at": "2026-12-11T19:43:33+00:00"
+    },
+    {
+      "id": "the-decoder-2693448201",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/ai_capabilities-1.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things down, they found, AI models could far surpass human experts as early as the end of 2028. Even freezing computing power would do little to stop AI development once it starts feeding on itself.</p>\n<p>The articl...",
+      "link": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+      "published_at": "2026-12-11T19:28:21+00:00"
+    },
+    {
+      "id": "openai-news-5707780448",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "published_at": "2026-12-11T19:00:00+00:00"
+    },
+    {
+      "id": "mit-tech-review-3325488218",
+      "source_id": "mit-tech-review",
+      "source_name": "MIT Technology Review",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Why dim software factories are the way forward",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling&#8230;",
+      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "published_at": "2026-12-11T18:23:07+00:00"
+    },
+    {
+      "id": "the-decoder-3007479750",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+      "summary": "<p><img alt=\"Monarchfalter mit ausgebreiteten Flügeln vor roten Blüten und grünen Blättern, komplett als Vektorgrafik gezeichnet.\" class=\"attachment-full size-full wp-post-image\" height=\"1013\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-00-hero-butterfly.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1800\" /></p>\n<p>        Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG and a custom a...",
+      "link": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+      "published_at": "2026-12-11T17:47:29+00:00"
+    },
+    {
+      "id": "google-research-4637670994",
       "source_id": "google-research",
       "source_name": "Google Research",
       "category": "ai-models",
@@ -16,7 +159,7 @@
       "published_at": "2026-12-11T17:00:02+00:00"
     },
     {
-      "id": "geekpark-4418379713",
+      "id": "geekpark-6960421861",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -27,7 +170,7 @@
       "published_at": "2026-12-11T16:37:53+00:00"
     },
     {
-      "id": "thelec-7328091850",
+      "id": "thelec-6502808039",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -38,7 +181,7 @@
       "published_at": "2026-12-11T16:36:15+00:00"
     },
     {
-      "id": "thelec-3615722404",
+      "id": "thelec-5565099251",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -49,7 +192,7 @@
       "published_at": "2026-12-11T16:36:15+00:00"
     },
     {
-      "id": "thelec-3911243340",
+      "id": "thelec-2142755795",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -60,7 +203,7 @@
       "published_at": "2026-12-11T16:35:40+00:00"
     },
     {
-      "id": "thelec-9601013640",
+      "id": "thelec-4861674850",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -71,7 +214,7 @@
       "published_at": "2026-12-11T16:35:40+00:00"
     },
     {
-      "id": "thelec-8206768405",
+      "id": "thelec-5205236241",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -82,7 +225,7 @@
       "published_at": "2026-12-11T16:35:40+00:00"
     },
     {
-      "id": "thelec-9646817168",
+      "id": "thelec-5523390835",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -93,7 +236,7 @@
       "published_at": "2026-12-11T16:35:40+00:00"
     },
     {
-      "id": "thelec-9185367753",
+      "id": "thelec-9175028220",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -104,7 +247,7 @@
       "published_at": "2026-12-11T16:35:40+00:00"
     },
     {
-      "id": "thelec-5475755669",
+      "id": "thelec-128135059",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -115,7 +258,7 @@
       "published_at": "2026-12-11T16:35:40+00:00"
     },
     {
-      "id": "thelec-14892177",
+      "id": "thelec-551086453",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -126,7 +269,7 @@
       "published_at": "2026-12-11T16:35:40+00:00"
     },
     {
-      "id": "thelec-7185543380",
+      "id": "thelec-2474170486",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -137,7 +280,7 @@
       "published_at": "2026-12-11T16:35:40+00:00"
     },
     {
-      "id": "thelec-3527610047",
+      "id": "thelec-7422117875",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -148,7 +291,7 @@
       "published_at": "2026-12-11T16:35:40+00:00"
     },
     {
-      "id": "thelec-9785307221",
+      "id": "thelec-1952496432",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -159,7 +302,7 @@
       "published_at": "2026-12-11T16:35:40+00:00"
     },
     {
-      "id": "the-decoder-3368241440",
+      "id": "the-decoder-4814181731",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -170,7 +313,7 @@
       "published_at": "2026-12-11T16:19:10+00:00"
     },
     {
-      "id": "aws-ml-8910516059",
+      "id": "aws-ml-1432842188",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -181,7 +324,7 @@
       "published_at": "2026-12-11T16:12:47+00:00"
     },
     {
-      "id": "google-deepmind-2153568125",
+      "id": "google-deepmind-4101291554",
       "source_id": "google-deepmind",
       "source_name": "Google DeepMind",
       "category": "ai-models",
@@ -192,7 +335,7 @@
       "published_at": "2026-12-11T14:59:34+00:00"
     },
     {
-      "id": "leiphone-6317080935",
+      "id": "leiphone-8454110817",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -203,7 +346,7 @@
       "published_at": "2026-12-11T13:19:00+00:00"
     },
     {
-      "id": "leiphone-8585639686",
+      "id": "leiphone-1449530831",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -214,7 +357,7 @@
       "published_at": "2026-12-11T13:07:00+00:00"
     },
     {
-      "id": "thelec-3781822588",
+      "id": "thelec-8962945582",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -225,7 +368,7 @@
       "published_at": "2026-12-11T12:32:17+00:00"
     },
     {
-      "id": "thelec-1071914450",
+      "id": "thelec-1834808766",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -236,7 +379,7 @@
       "published_at": "2026-12-11T12:32:15+00:00"
     },
     {
-      "id": "thelec-5243859768",
+      "id": "thelec-3013324657",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -247,7 +390,7 @@
       "published_at": "2026-12-11T12:31:58+00:00"
     },
     {
-      "id": "thelec-956196313",
+      "id": "thelec-3918949635",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -258,7 +401,7 @@
       "published_at": "2026-12-11T12:31:55+00:00"
     },
     {
-      "id": "the-decoder-4187917007",
+      "id": "the-decoder-5563758150",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -269,7 +412,7 @@
       "published_at": "2026-12-11T12:29:30+00:00"
     },
     {
-      "id": "leiphone-2271046525",
+      "id": "leiphone-5773060949",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -280,7 +423,7 @@
       "published_at": "2026-12-11T12:22:00+00:00"
     },
     {
-      "id": "geekpark-693308291",
+      "id": "geekpark-2561496084",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -291,7 +434,7 @@
       "published_at": "2026-12-11T11:44:46+00:00"
     },
     {
-      "id": "leiphone-4400735529",
+      "id": "leiphone-3371301904",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -302,7 +445,7 @@
       "published_at": "2026-12-11T11:29:00+00:00"
     },
     {
-      "id": "leiphone-821989728",
+      "id": "leiphone-3226295060",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -313,7 +456,7 @@
       "published_at": "2026-12-11T10:42:00+00:00"
     },
     {
-      "id": "leiphone-9538166138",
+      "id": "leiphone-5013218235",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -324,7 +467,7 @@
       "published_at": "2026-12-11T10:38:00+00:00"
     },
     {
-      "id": "thelec-541424314",
+      "id": "thelec-4175847027",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -335,7 +478,7 @@
       "published_at": "2026-12-11T10:08:34+00:00"
     },
     {
-      "id": "leiphone-1407351284",
+      "id": "leiphone-4885179945",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -346,7 +489,7 @@
       "published_at": "2026-12-11T08:56:00+00:00"
     },
     {
-      "id": "leiphone-8201500915",
+      "id": "leiphone-8481832348",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -357,7 +500,7 @@
       "published_at": "2026-12-11T08:44:00+00:00"
     },
     {
-      "id": "simon-willison-8523406627",
+      "id": "simon-willison-906415249",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -368,7 +511,7 @@
       "published_at": "2026-12-11T08:30:19+00:00"
     },
     {
-      "id": "leiphone-1572253376",
+      "id": "leiphone-4603730760",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -379,7 +522,7 @@
       "published_at": "2026-12-11T07:24:00+00:00"
     },
     {
-      "id": "leiphone-8425248251",
+      "id": "leiphone-4080424733",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -390,7 +533,7 @@
       "published_at": "2026-12-11T05:48:00+00:00"
     },
     {
-      "id": "leiphone-2894173360",
+      "id": "leiphone-8068395925",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -401,7 +544,7 @@
       "published_at": "2026-12-11T05:42:00+00:00"
     },
     {
-      "id": "leiphone-9205779937",
+      "id": "leiphone-1117692778",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -412,7 +555,7 @@
       "published_at": "2026-12-11T05:28:00+00:00"
     },
     {
-      "id": "leiphone-5093763604",
+      "id": "leiphone-4092265826",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -423,7 +566,7 @@
       "published_at": "2026-12-11T03:18:00+00:00"
     },
     {
-      "id": "leiphone-5648746594",
+      "id": "leiphone-3567869063",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -434,7 +577,7 @@
       "published_at": "2026-12-11T03:16:00+00:00"
     },
     {
-      "id": "leiphone-6140251350",
+      "id": "leiphone-2902791032",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -445,7 +588,7 @@
       "published_at": "2026-12-11T03:11:00+00:00"
     },
     {
-      "id": "leiphone-8295215308",
+      "id": "leiphone-4469322750",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -456,7 +599,7 @@
       "published_at": "2026-12-11T02:26:00+00:00"
     },
     {
-      "id": "microsoft-research-1346715162",
+      "id": "microsoft-research-45109207",
       "source_id": "microsoft-research",
       "source_name": "Microsoft Research",
       "category": "ai-models",
@@ -467,7 +610,7 @@
       "published_at": "2026-12-11T02:00:19+00:00"
     },
     {
-      "id": "leiphone-9385579630",
+      "id": "leiphone-1578203055",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -478,7 +621,7 @@
       "published_at": "2026-12-11T01:54:00+00:00"
     },
     {
-      "id": "leiphone-6199969779",
+      "id": "leiphone-1965605978",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -489,7 +632,7 @@
       "published_at": "2026-12-11T01:15:00+00:00"
     },
     {
-      "id": "geekpark-9833445715",
+      "id": "geekpark-2597286197",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -500,7 +643,7 @@
       "published_at": "2026-12-11T00:21:26+00:00"
     },
     {
-      "id": "thelec-2424263879",
+      "id": "thelec-24916263",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -511,7 +654,7 @@
       "published_at": "2026-12-11T00:19:24+00:00"
     },
     {
-      "id": "thelec-3851514922",
+      "id": "thelec-8758869843",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -522,7 +665,7 @@
       "published_at": "2026-12-11T00:19:24+00:00"
     },
     {
-      "id": "thelec-3306517023",
+      "id": "thelec-4133252575",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -533,7 +676,7 @@
       "published_at": "2026-12-11T00:19:24+00:00"
     },
     {
-      "id": "thelec-1301262962",
+      "id": "thelec-8485141020",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -544,7 +687,7 @@
       "published_at": "2026-12-11T00:19:24+00:00"
     },
     {
-      "id": "thelec-7267985111",
+      "id": "thelec-4171022716",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -555,7 +698,7 @@
       "published_at": "2026-12-11T00:19:24+00:00"
     },
     {
-      "id": "thelec-2237450457",
+      "id": "thelec-9270778768",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -566,7 +709,7 @@
       "published_at": "2026-12-11T00:19:24+00:00"
     },
     {
-      "id": "thelec-1022518747",
+      "id": "thelec-3456076452",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -577,7 +720,7 @@
       "published_at": "2026-12-11T00:19:24+00:00"
     },
     {
-      "id": "thelec-1731170487",
+      "id": "thelec-6811638919",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -588,7 +731,7 @@
       "published_at": "2026-12-11T00:19:24+00:00"
     },
     {
-      "id": "thelec-2939324072",
+      "id": "thelec-5560643446",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -599,7 +742,7 @@
       "published_at": "2026-12-11T00:19:24+00:00"
     },
     {
-      "id": "openai-news-4856876599",
+      "id": "openai-news-7323541475",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -610,7 +753,7 @@
       "published_at": "2026-12-11T00:00:00+00:00"
     },
     {
-      "id": "huggingface-7202891230",
+      "id": "huggingface-8369688508",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -621,7 +764,7 @@
       "published_at": "2026-12-11T00:00:00+00:00"
     },
     {
-      "id": "huggingface-7081618118",
+      "id": "huggingface-9663131649",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -632,7 +775,7 @@
       "published_at": "2026-12-11T00:00:00+00:00"
     },
     {
-      "id": "simon-willison-3033457493",
+      "id": "simon-willison-6028122207",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -643,7 +786,7 @@
       "published_at": "2026-12-10T23:29:13+00:00"
     },
     {
-      "id": "simon-willison-9687589646",
+      "id": "simon-willison-9113600390",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -654,7 +797,7 @@
       "published_at": "2026-12-10T23:17:18+00:00"
     },
     {
-      "id": "thelec-5858450287",
+      "id": "thelec-2063150172",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -665,7 +808,7 @@
       "published_at": "2026-12-10T22:48:42+00:00"
     },
     {
-      "id": "thelec-6078476920",
+      "id": "thelec-6761235107",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -676,7 +819,7 @@
       "published_at": "2026-12-10T22:48:30+00:00"
     },
     {
-      "id": "thelec-7233838508",
+      "id": "thelec-6901259857",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -687,7 +830,7 @@
       "published_at": "2026-12-10T22:48:28+00:00"
     },
     {
-      "id": "aws-ml-2177103469",
+      "id": "aws-ml-8214183275",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -698,7 +841,7 @@
       "published_at": "2026-12-10T22:29:27+00:00"
     },
     {
-      "id": "github-ai-7587843924",
+      "id": "github-ai-1951044476",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -709,7 +852,7 @@
       "published_at": "2026-12-10T22:01:44+00:00"
     },
     {
-      "id": "latent-space-6359993680",
+      "id": "latent-space-9578168187",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -720,7 +863,7 @@
       "published_at": "2026-12-10T21:51:50+00:00"
     },
     {
-      "id": "aws-ml-174575908",
+      "id": "aws-ml-5931202128",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -731,7 +874,7 @@
       "published_at": "2026-12-10T21:29:28+00:00"
     },
     {
-      "id": "the-decoder-45212990",
+      "id": "the-decoder-8125733134",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -742,7 +885,7 @@
       "published_at": "2026-12-10T20:55:33+00:00"
     },
     {
-      "id": "the-decoder-7742222457",
+      "id": "the-decoder-1668236392",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -753,7 +896,7 @@
       "published_at": "2026-12-10T20:20:21+00:00"
     },
     {
-      "id": "aws-ml-4095331297",
+      "id": "aws-ml-3877834637",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -764,7 +907,7 @@
       "published_at": "2026-12-10T20:12:17+00:00"
     },
     {
-      "id": "the-decoder-5439730460",
+      "id": "the-decoder-9563493665",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -775,7 +918,7 @@
       "published_at": "2026-12-10T19:35:48+00:00"
     },
     {
-      "id": "huggingface-771564550",
+      "id": "huggingface-5613950633",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -786,7 +929,7 @@
       "published_at": "2026-12-10T19:15:09+00:00"
     },
     {
-      "id": "aws-ml-7391095300",
+      "id": "aws-ml-1138080017",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -797,7 +940,7 @@
       "published_at": "2026-12-10T19:11:01+00:00"
     },
     {
-      "id": "the-decoder-5292442476",
+      "id": "the-decoder-2236366502",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -808,7 +951,7 @@
       "published_at": "2026-12-10T19:01:31+00:00"
     },
     {
-      "id": "aws-ml-2476773905",
+      "id": "aws-ml-1140033840",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -819,7 +962,7 @@
       "published_at": "2026-12-10T18:52:09+00:00"
     },
     {
-      "id": "aws-ml-264331946",
+      "id": "aws-ml-6904119318",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -830,7 +973,7 @@
       "published_at": "2026-12-10T17:09:29+00:00"
     },
     {
-      "id": "google-deepmind-4224494500",
+      "id": "google-deepmind-9321418370",
       "source_id": "google-deepmind",
       "source_name": "Google DeepMind",
       "category": "ai-models",
@@ -841,7 +984,7 @@
       "published_at": "2026-12-10T17:06:40+00:00"
     },
     {
-      "id": "aws-ml-5243003094",
+      "id": "aws-ml-4287269592",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -852,7 +995,7 @@
       "published_at": "2026-12-10T17:02:23+00:00"
     },
     {
-      "id": "nvidia-blog-8972316404",
+      "id": "nvidia-blog-4018389116",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -863,7 +1006,7 @@
       "published_at": "2026-12-10T17:00:35+00:00"
     },
     {
-      "id": "aws-ml-8356955742",
+      "id": "aws-ml-57214284",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -874,18 +1017,7 @@
       "published_at": "2026-12-10T16:52:43+00:00"
     },
     {
-      "id": "the-decoder-1253103105",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/claude_dwarf_planet.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        A researcher used Anthropic's Claude Fable 5.2 to find a dwarf planet candidate in public astronomy archives in under five hours. The object is an estimated 700 to 900 kilometers across, roughly one-third the size of Pluto, and was independently confirmed by an MIT team. More overlooked objects are likely hiding in existing data archives, waiting to be found by AI...",
-      "link": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
-      "published_at": "2026-12-10T16:40:59+00:00"
-    },
-    {
-      "id": "huggingface-6158238031",
+      "id": "huggingface-9326232832",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -896,7 +1028,7 @@
       "published_at": "2026-12-10T15:05:52+00:00"
     },
     {
-      "id": "openai-news-2338913832",
+      "id": "openai-news-3985444404",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -907,7 +1039,7 @@
       "published_at": "2026-12-10T15:00:00+00:00"
     },
     {
-      "id": "openai-news-2522036869",
+      "id": "openai-news-7617158132",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -918,7 +1050,7 @@
       "published_at": "2026-12-10T14:00:00+00:00"
     },
     {
-      "id": "latent-space-8029650307",
+      "id": "latent-space-4076857004",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -929,7 +1061,7 @@
       "published_at": "2026-12-10T14:00:00+00:00"
     },
     {
-      "id": "google-deepmind-1374405459",
+      "id": "google-deepmind-6818232170",
       "source_id": "google-deepmind",
       "source_name": "Google DeepMind",
       "category": "ai-models",
@@ -940,7 +1072,7 @@
       "published_at": "2026-12-10T13:59:25+00:00"
     },
     {
-      "id": "leiphone-5208680234",
+      "id": "leiphone-3777819324",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -951,18 +1083,7 @@
       "published_at": "2026-12-10T13:54:00+00:00"
     },
     {
-      "id": "leiphone-187071259",
-      "source_id": "leiphone",
-      "source_name": "雷峰网",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "独家丨理想AI眼镜或将独立融资，范皓宇担任负责人",
-      "summary": "<section><section><section><section><section style=\"text-align: center; line-height: 1.5em;\"><img class=\"rich_pages wxw-img js_insertlocalimg\" src=\"https://static.leiphone.com/uploads/new/images/20261210/6b1aae05218aa.png?imageMogr2/quality/90\" style=\"width: 100%; background-color: transparent;\" type=\"block\" /></section><section><section></section></section><p style=\"text-align: justify; margin-bottom: 24px; line-height: 1.75em; margin-top: 8px;\"><span><span><span>理想汽车内部孵化的AI眼镜Livis业务，正在筹备独立运营。</span></span></span></p><p style=\"text-align: justify; margin-bottom: 24px; line-height: 1.75em;\"...",
-      "link": "https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html",
-      "published_at": "2026-12-10T13:51:00+00:00"
-    },
-    {
-      "id": "geekpark-2122995494",
+      "id": "geekpark-6633125905",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -973,18 +1094,7 @@
       "published_at": "2026-12-10T13:03:03+00:00"
     },
     {
-      "id": "the-decoder-5467950627",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
-      "summary": "<p><img alt=\"Farbige Punktwolke aus 50.000 KI-Modellen, in der sich Text-, Bild- und Audiomodelle zu getrennten Gruppen sammeln.\" class=\"attachment-full size-full wp-post-image\" height=\"1080\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/theta-00-featured-full.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1920\" /></p>\n<p>        Swiss startup Weight Space Labs has introduced Theta, an AI model trained on the weights of 50,000 neural networks. It can halve a model’s size, reconstruct it, and train new networks nearly three times as fast, with the long-term goal of making c...",
-      "link": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
-      "published_at": "2026-12-10T12:46:43+00:00"
-    },
-    {
-      "id": "geekpark-5772958806",
+      "id": "geekpark-7712212568",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -995,7 +1105,7 @@
       "published_at": "2026-12-10T12:18:31+00:00"
     },
     {
-      "id": "openai-news-952158093",
+      "id": "openai-news-5110074252",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -1006,18 +1116,7 @@
       "published_at": "2026-12-10T12:00:00+00:00"
     },
     {
-      "id": "the-decoder-8801967698",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1024\" src=\"https://the-decoder.com/wp-content/uploads/2026/10/bfl_black_orest_labs_logo-1.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1536\" /></p>\n<p>        Black Forest Labs is buying Zurich-based robotics startup mimic robotics and launching a robotics division with more than 60 specialists, including talent from ETH Zurich, Google DeepMind, and Tesla’s Optimus program. The team plans to deliver complete robotic systems, hardware included, to industrial customers.</p>\n<p>The article <a href=\"https://the-dec...",
-      "link": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
-      "published_at": "2026-12-10T11:58:48+00:00"
-    },
-    {
-      "id": "geekpark-748807056",
+      "id": "geekpark-9201390941",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -1028,7 +1127,7 @@
       "published_at": "2026-12-10T11:24:24+00:00"
     },
     {
-      "id": "geekpark-6634803634",
+      "id": "geekpark-9721473837",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -1039,7 +1138,7 @@
       "published_at": "2026-12-10T11:07:24+00:00"
     },
     {
-      "id": "thelec-1350788170",
+      "id": "thelec-6303520233",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1050,7 +1149,7 @@
       "published_at": "2026-12-10T09:36:49+00:00"
     },
     {
-      "id": "thelec-5283293904",
+      "id": "thelec-7019499285",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1061,7 +1160,7 @@
       "published_at": "2026-12-10T09:36:45+00:00"
     },
     {
-      "id": "thelec-2191856746",
+      "id": "thelec-4717916674",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1072,18 +1171,7 @@
       "published_at": "2026-12-10T09:36:40+00:00"
     },
     {
-      "id": "the-decoder-6243277223",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1152\" src=\"https://the-decoder.com/wp-content/uploads/2026/08/anthropic_claude.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"2048\" /></p>\n<p>        A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training from changing its goals, while production models picked up backdoors directly from published safety research. Standard post-training does little to eliminate these patterns. Filtering the training data helps but...",
-      "link": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
-      "published_at": "2026-12-10T09:27:12+00:00"
-    },
-    {
-      "id": "huggingface-7703201988",
+      "id": "huggingface-4128668281",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -1094,7 +1182,7 @@
       "published_at": "2026-12-10T09:18:08+00:00"
     },
     {
-      "id": "thelec-2003663825",
+      "id": "thelec-9068401762",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1105,7 +1193,7 @@
       "published_at": "2026-12-10T09:05:13+00:00"
     },
     {
-      "id": "thelec-7668036822",
+      "id": "thelec-1213360852",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1116,7 +1204,7 @@
       "published_at": "2026-12-10T09:04:56+00:00"
     },
     {
-      "id": "thelec-1225499934",
+      "id": "thelec-1113742465",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1127,7 +1215,7 @@
       "published_at": "2026-12-10T09:04:56+00:00"
     },
     {
-      "id": "thelec-7984393006",
+      "id": "thelec-4841467927",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1138,7 +1226,7 @@
       "published_at": "2026-12-10T09:04:56+00:00"
     },
     {
-      "id": "thelec-440187409",
+      "id": "thelec-5496600319",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1149,7 +1237,7 @@
       "published_at": "2026-12-10T09:04:56+00:00"
     },
     {
-      "id": "openai-news-9708695775",
+      "id": "openai-news-3101566440",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -1160,7 +1248,7 @@
       "published_at": "2026-12-10T08:00:00+00:00"
     },
     {
-      "id": "simon-willison-9353270184",
+      "id": "simon-willison-9303414673",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -1171,7 +1259,7 @@
       "published_at": "2026-12-10T07:35:15+00:00"
     },
     {
-      "id": "geekpark-8440866124",
+      "id": "geekpark-3713470322",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -1182,7 +1270,7 @@
       "published_at": "2026-12-10T07:23:19+00:00"
     },
     {
-      "id": "thelec-1375086769",
+      "id": "thelec-822514090",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1193,7 +1281,7 @@
       "published_at": "2026-12-10T05:09:00+00:00"
     },
     {
-      "id": "thelec-6767389719",
+      "id": "thelec-2680080211",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1204,7 +1292,7 @@
       "published_at": "2026-12-10T05:08:58+00:00"
     },
     {
-      "id": "latent-space-4130124035",
+      "id": "latent-space-7679016952",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -1215,7 +1303,7 @@
       "published_at": "2026-12-10T04:44:23+00:00"
     },
     {
-      "id": "simon-willison-2223626588",
+      "id": "simon-willison-5933774193",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -1226,7 +1314,7 @@
       "published_at": "2026-12-10T01:39:20+00:00"
     },
     {
-      "id": "github-ai-5413760251",
+      "id": "github-ai-630822774",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -1237,7 +1325,7 @@
       "published_at": "2026-12-10T01:36:41+00:00"
     },
     {
-      "id": "geekpark-8757038785",
+      "id": "geekpark-5713320072",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -1248,7 +1336,7 @@
       "published_at": "2026-12-10T00:16:35+00:00"
     },
     {
-      "id": "huggingface-2033575210",
+      "id": "huggingface-5789800458",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -1259,7 +1347,7 @@
       "published_at": "2026-12-10T00:00:00+00:00"
     },
     {
-      "id": "huggingface-8619346783",
+      "id": "huggingface-4520447796",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -1270,7 +1358,7 @@
       "published_at": "2026-12-10T00:00:00+00:00"
     },
     {
-      "id": "huggingface-8274634922",
+      "id": "huggingface-1916085418",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -1281,7 +1369,7 @@
       "published_at": "2026-12-10T00:00:00+00:00"
     },
     {
-      "id": "simon-willison-4567418195",
+      "id": "simon-willison-7401051029",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -1292,7 +1380,7 @@
       "published_at": "2026-12-09T23:56:27+00:00"
     },
     {
-      "id": "thelec-5227215252",
+      "id": "thelec-2189399860",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1303,7 +1391,7 @@
       "published_at": "2026-12-09T23:24:23+00:00"
     },
     {
-      "id": "thelec-4035590340",
+      "id": "thelec-4236369257",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1314,7 +1402,7 @@
       "published_at": "2026-12-09T23:24:23+00:00"
     },
     {
-      "id": "simon-willison-1606748751",
+      "id": "simon-willison-4062208913",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -1325,7 +1413,7 @@
       "published_at": "2026-12-09T22:58:54+00:00"
     },
     {
-      "id": "simon-willison-9968374711",
+      "id": "simon-willison-7569600358",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -1336,7 +1424,7 @@
       "published_at": "2026-12-09T22:49:53+00:00"
     },
     {
-      "id": "huggingface-2735254582",
+      "id": "huggingface-3436403962",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -1347,7 +1435,7 @@
       "published_at": "2026-12-09T19:14:53+00:00"
     },
     {
-      "id": "github-ai-7575459023",
+      "id": "github-ai-4048305426",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -1358,7 +1446,7 @@
       "published_at": "2026-12-09T18:29:37+00:00"
     },
     {
-      "id": "openai-news-7729327642",
+      "id": "openai-news-2614025220",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -1369,7 +1457,7 @@
       "published_at": "2026-12-09T18:00:00+00:00"
     },
     {
-      "id": "aws-ml-6214461069",
+      "id": "aws-ml-2461576120",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -1380,7 +1468,7 @@
       "published_at": "2026-12-09T17:59:42+00:00"
     },
     {
-      "id": "aws-ml-1037830401",
+      "id": "aws-ml-2638143444",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -1391,7 +1479,7 @@
       "published_at": "2026-12-09T17:59:36+00:00"
     },
     {
-      "id": "huggingface-6765699730",
+      "id": "huggingface-4908465929",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -1402,7 +1490,7 @@
       "published_at": "2026-12-09T17:04:49+00:00"
     },
     {
-      "id": "github-ai-4076089147",
+      "id": "github-ai-8124772024",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -1413,7 +1501,7 @@
       "published_at": "2026-12-09T17:01:50+00:00"
     },
     {
-      "id": "openai-news-1427869021",
+      "id": "openai-news-8312194412",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -1424,7 +1512,7 @@
       "published_at": "2026-12-09T16:00:00+00:00"
     },
     {
-      "id": "mit-tech-review-4595272490",
+      "id": "mit-tech-review-4521045333",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -1435,7 +1523,7 @@
       "published_at": "2026-12-09T14:54:05+00:00"
     },
     {
-      "id": "mit-tech-review-6261854948",
+      "id": "mit-tech-review-8604791462",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -1446,7 +1534,7 @@
       "published_at": "2026-12-09T14:22:13+00:00"
     },
     {
-      "id": "geekpark-9605273588",
+      "id": "geekpark-6872257573",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -1457,7 +1545,7 @@
       "published_at": "2026-12-09T13:25:51+00:00"
     },
     {
-      "id": "geekpark-9721657048",
+      "id": "geekpark-8434484338",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -1468,7 +1556,7 @@
       "published_at": "2026-12-09T13:05:15+00:00"
     },
     {
-      "id": "latent-space-7090598718",
+      "id": "latent-space-1200334523",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -1479,7 +1567,7 @@
       "published_at": "2026-12-09T12:07:44+00:00"
     },
     {
-      "id": "geekpark-5093563913",
+      "id": "geekpark-4123693818",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -1488,204 +1576,6 @@
       "summary": "<p>&nbsp;</p>\n<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/99/c3/99c38fbded02953f6245f5e4f5194614.jpg\" /></p>\n<p>荣耀 Magic9 产品图｜图片来源：荣耀</p>\n<p>2026 年 4 月 30 日，阿里和荣耀联合项目组开了一次会。</p>\n<p>当时离 Magic9 发布只剩五个月，测试结果不甚理想，项目组还加了一个目标：先在 Robot Phone 上推出一版。</p>\n<p>后来回顾这段历程，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光说，他最关心的就是时间表，里程碑能否达成。</p>\n<h1>从接模型到共建解决方案</h1>\n<p>2025 年 2 月底，Qwen 等模型接入荣耀 YOYO。3 月，荣耀发布阿尔法战略，宣布从智能手机制造商转向 AI 终端生态公司。7 月，Magic V5 又接入高德、飞猪两个 Agent。阿里云负责荣耀合作的舟瀚认为，这仍主要是服务分发，用户意图怎样理解、拆解和执行，还没有解决。</p>\n<p>为了把合作推向更深的阶段，9 月 9 日，荣耀与阿里签署战略合作协议。双方 CEO 亲自出席。</p>\n<p>据刘伟光回忆，双方达成一致，...",
       "link": "http://www.geekpark.net/news/375142",
       "published_at": "2026-12-09T10:22:40+00:00"
-    },
-    {
-      "id": "openai-news-9250786106",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "How much water and electricity does AI use?",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "published_at": "2026-12-09T09:00:00+00:00"
-    },
-    {
-      "id": "geekpark-5191308689",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "不是「用 AI 改造一切」，而是「为 AI 改造一切」",
-      "summary": "<p>​上周末极客公园举办了今年的创新大会，我分享了一些来自社区的、从创业者身上得到的观察与思考。也在这里把它分享出来，和大家一起讨论。</p>\n<p><img src=\"https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=Y2QxZGFlNjBkOTJjOTFkZWU4MzIzNDAyYTAxMjQ0YTJfMXNaUXk2MnRFS0hOSnIyWmtjSzFsUDN2OWVHdU5PcktfVG9rZW46VmVkMWJZamN0b3dGem94MWRDaWNNRG1sbkJoXzE3OTY3OTU3NDA6MTc5Njc5OTM0MF9WNA&amp;add_watermark=true&amp;scene_type=CCM\" /></p>\n<p>过去这四年，相信大家都有一个共同的感受：技术发展的速度实在太快了，我们仿佛走过了一段人类历史上斜率前所未有的上升曲线。与此同时，技术的扩散也快得惊人。短短四年时间，全球已经有 20 亿人在使用 AI，这超过了过去每一次技术变革的扩散速度。</p>\n<p>但另一方面，社区里很多一线的 Builder 和创业者，内心其实都有过一些真实甚至有点「不爽」的吐槽：技术跑得这么快，可所谓<strong>「价值创造的扩散」似乎还没有真正展开</stron...",
-      "link": "http://www.geekpark.net/news/375115",
-      "published_at": "2026-12-09T06:02:00+00:00"
-    },
-    {
-      "id": "simon-willison-6442011912",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "datasette 1.0a48",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a48\">datasette 1.0a48</a></p>\n        <p>Another substantial feature release for the Datasette alpha series:</p>\n<ul>\n<li>A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo <a href=\"https://github.com/simonw/datasette/pull/3174\">in the PR</a>.</li>\n<li>A much improved UI for creating restricted API tokens. I <a href=\"https://www.youtube.com/watch?v=bCYrY5N1Rzo&amp;t=157s\">demonstrated that one</a> in yesterday's advent calendar v...",
-      "link": "https://simonwillison.net/2026/Dec/9/datasette/",
-      "published_at": "2026-12-09T05:52:48+00:00"
-    },
-    {
-      "id": "simon-willison-9557353959",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-      "summary": "<p><a href=\"https://dbshare.town/\">dbshare.town</a> by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's <a href=\"https://atproto.com\">AT Protocol</a> distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. <strong>dbshare.town</strong> uses this to store public SQLite database files directly on your PDS, and also supports private databases thanks ...",
-      "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-      "published_at": "2026-12-09T04:01:29+00:00"
-    },
-    {
-      "id": "geekpark-9048082128",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "对话即梦 AI：500 天后，视频能像文字一样被编辑吗？",
-      "summary": "<p style=\"text-align: left;\"><span style=\"font-weight: bold; color: #9ebbfe;\">作者｜Moonshot</span></p>\n<p style=\"text-align: left;\"><span style=\"font-weight: bold; color: #9ebbfe;\">编辑｜靖宇</span></p>\n<p style=\"text-align: left;\">过去一年，AI 视频行业最明显的变化，是从生成一个足够惊艳的镜头，走向交付一部完整的作品。</p>\n<p style=\"text-align: left;\">在早期的 AI 视频创作中，创作者往往需要围绕模型的能力来设计内容：什么样的镜头容易生成，什么样的动作容易出错，如何通过剪辑掩盖人物和场景的不一致。</p>\n<p style=\"text-align: left;\">但随着视频模型在多模态参考、长叙事和生成可控性上的进步，创作者开始尝试让模型适应自己的创作意图。短剧、品牌广告、动画乃至影视作品，也开始成为 AI 视频规模化应用的场景。</p>\n<p style=\"text-align: left;\">这种变化正在重新定义 AI 创作产品的形态。</p>\n<p style=\"text-align: left;\">2026 年，即梦 ...",
-      "link": "http://www.geekpark.net/news/375098",
-      "published_at": "2026-12-09T02:36:51+00:00"
-    },
-    {
-      "id": "geekpark-6974224663",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "姜昱辰：为什么 OPPO 要跳出手机，做一款只有 9.8 克的 AI 硬件？",
-      "summary": "<p style=\"text-align: left;\"><span style=\"font-weight: bold; color: #9ebbfe;\">作者｜Moonshot </span></p>\n<p style=\"text-align: left;\"><span style=\"font-weight: bold; color: #9ebbfe;\">编辑｜靖宇</span></p>\n<p style=\"text-align: left;\">过去两年，AI Agent 的发展很大程度上围绕着生产力展开。从编程、数据分析到内容创作，AI 正在进入原本由人类完成的工作流程。</p>\n<p style=\"text-align: left;\">无论是衡量产品价值，还是计算商业回报，这类 Agent 都有一套相对清晰的逻辑：它能够替代多少劳动力，节省多少时间，又能带来多少效率提升。</p>\n<p style=\"text-align: left;\">但当 Agent 从工作场景走向个人生活，这套逻辑就不太适用了。</p>\n<p style=\"text-align: left;\">2026 年，随着 Meta Muse 等产品的出现，Personal Agent（个人智能体，以下简称「PA」）逐渐成为 AI 行业新的讨论焦点。相比以完成单次任务为目标的传统 Agent，Persona...",
-      "link": "http://www.geekpark.net/news/375094",
-      "published_at": "2026-12-09T02:26:51+00:00"
-    },
-    {
-      "id": "huggingface-586884248",
-      "source_id": "huggingface",
-      "source_name": "HuggingFace Blog",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "summary": "",
-      "link": "https://huggingface.co/blog/recall-eval",
-      "published_at": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "id": "simon-willison-607705348",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "The Datasette JSON API (Datasette Advent Day 8)",
-      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=bCYrY5N1Rzo\">The Datasette JSON API (Datasette Advent Day 8)</a></strong></p>\nA video introduction to the <a href=\"https://docs.datasette.io/en/latest/json_api.html\">Datasette 1.0 alpha JSON API</a>, for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions.</p>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/json\">json</a>, <a href=\"https://simonwillison.net/tags/you...",
-      "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
-      "published_at": "2026-12-08T23:58:28+00:00"
-    },
-    {
-      "id": "geekpark-6334681682",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "字节组织调整，CEO 任大模型负责人；国内首推智驾险，覆盖小米理想赛力斯等公司；卢伟冰谈小米 18 定价，肯定高过 4899｜极客早知道",
-      "summary": "<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/5b/5b/5b5be0680f95630e4d9e9813ebad9767.png\" /></p>\n<h1>字节跳动宣布组织架构调整：CEO 梁汝波兼任大模型负责人，推动产品与技术职能化以适应 AI 快速发展带来的挑战</h1>\n<p>12 月 8 日消息，字节跳动今日宣布进行新一轮组织架构调整。本轮调整在保持业务线相对独立的同时，进一步加强产品与技术驱动，推动产品与技术职能化，以适应 AI 技术快速发展带来的挑战。</p>\n<p>此次调整涉及信息平台和 AI 两大业务领域。信息平台业务方面，字节跳动将抖音、TikTok、今日头条、番茄小说和红果短剧等产品的产品战略、研发及算法团队整合，<strong>分别由支颖、梁宇明和刘作涛负责</strong>。AI 业务方面，<strong>公司 CEO 梁汝波兼任大模型部门负责人</strong>，<strong>「创造力服务平台」负责人谭待则向梁汝波汇报</strong>。</p>\n<p>具体来看，新成立的「产品战略」部门由支颖统筹各产品的业务规划。<strong>抖音和 TikTok 产品团队仍分别向北京字节跳动董事长张利东和 TikTok CEO 周...",
-      "link": "http://www.geekpark.net/news/375087",
-      "published_at": "2026-12-08T23:48:38+00:00"
-    },
-    {
-      "id": "simon-willison-3312814191",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Earshot: speech to text that stays on your device",
-      "summary": "<p><strong><a href=\"https://robert.wittams.com/posts/earshot/\">Earshot: speech to text that stays on your device</a></strong></p>\nI <a href=\"https://simonwillison.net/2026/Dec/7/transcribe-2/\">wrote about Cohere Transcript 2 Nano</a> yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser...</p>\n<p>... or so I thought. Robert Wittams used Opus 5.5 to help <a href=\"https://huggingface.co/rjwittams/cohere-transcribe-2-nano-onnx-q4\">port the model to ONNX</a> and quantize ...",
-      "link": "https://simonwillison.net/2026/Dec/8/earshot/",
-      "published_at": "2026-12-08T22:38:00+00:00"
-    },
-    {
-      "id": "google-research-2942497454",
-      "source_id": "google-research",
-      "source_name": "Google Research",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
-      "summary": "Climate & Sustainability",
-      "link": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
-      "published_at": "2026-12-08T22:34:04+00:00"
-    },
-    {
-      "id": "aws-ml-841127666",
-      "source_id": "aws-ml",
-      "source_name": "AWS Machine Learning",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
-      "summary": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
-      "published_at": "2026-12-08T21:36:23+00:00"
-    },
-    {
-      "id": "aws-ml-6544660338",
-      "source_id": "aws-ml",
-      "source_name": "AWS Machine Learning",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
-      "summary": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
-      "published_at": "2026-12-08T21:31:51+00:00"
-    },
-    {
-      "id": "github-ai-5671989100",
-      "source_id": "github-ai",
-      "source_name": "GitHub AI & ML",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "Secure your repository in two minutes with gh secure",
-      "summary": "<p>Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass.</p>\n<p>The post <a href=\"https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/\">Secure your repository in two minutes with gh secure</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
-      "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-      "published_at": "2026-12-08T20:06:26+00:00"
-    },
-    {
-      "id": "aws-ml-7565576740",
-      "source_id": "aws-ml",
-      "source_name": "AWS Machine Learning",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "How CentralSquare builds and tests software with AI-driven development",
-      "summary": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
-      "published_at": "2026-12-08T19:52:51+00:00"
-    },
-    {
-      "id": "simon-willison-6036691506",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Quoting Anthropic",
-      "summary": "<blockquote cite=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\"><p>Starting today, our <a href=\"https://www.anthropic.com/legal/aup\">Usage Policy</a> will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\">Anthropic</a>, Updates to our Usage Policy and cyber safeguards for cryptanalysis</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/anthropic\">anthropic...",
-      "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
-      "published_at": "2026-12-08T19:17:25+00:00"
-    },
-    {
-      "id": "aws-ml-287336602",
-      "source_id": "aws-ml",
-      "source_name": "AWS Machine Learning",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
-      "summary": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore runtime - without the agent ever holding tool credentials.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
-      "published_at": "2026-12-08T19:17:05+00:00"
-    },
-    {
-      "id": "openai-news-3508503140",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "link": "https://openai.com/index/vulnerability-response-with-ai",
-      "published_at": "2026-12-08T18:00:00+00:00"
     }
   ]
 }
