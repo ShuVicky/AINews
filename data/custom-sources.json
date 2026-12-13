@@ -1,11 +1,132 @@
 {
-  "generated_at": "2026-12-12T09:12:58.010417+00:00",
+  "generated_at": "2026-12-13T01:25:38.598793+00:00",
   "window_hours": 72,
   "source_count": 21,
-  "count": 143,
+  "count": 123,
   "items": [
     {
-      "id": "leiphone-4949589648",
+      "id": "geekpark-5388314355",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "华为：2026 营收望超万亿，昇腾发货破百万；比尔·盖茨：黄仁勋并非无可替代；国际汽联：F1 需要中国车队，已有多家意向",
+      "summary": "<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/b9/d4/b9d4b6493ce3445cc557f9f6375998ac.png\" /></p>\n<h2>华为徐直军：今年营收有望超过万亿元，昇腾发货量突破百万</h2>\n<p>12 月 12 日，华为「心声社区」公布了华为轮值董事长徐直军在「2026 全球核心供应伙伴大会」上的致辞，徐直军表示，华为经受住了最严峻的考验，今年公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。</p>\n<p>徐直军提到，2026 年昇腾发货量突破百万，发货大幅增长，超出年初预期，未来 5 年昇腾有望取得 10 倍增长。昇腾芯片将以几乎一年一代算力翻倍的速度持续演进。（来源：澎湃新闻）</p>\n<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/9c/ac/9cac509ec70bb2dc1265efc91ea8c841.png\" /></p>\n<h2>OpenAI 将不会按计划于 2026 年发布硬件设备</h2>\n<p>据报道，OpenAI 神秘的消费级硬件产品，将推迟至...",
+      "link": "http://www.geekpark.net/news/375295",
+      "published_at": "2026-12-13T00:21:04+00:00"
+    },
+    {
+      "id": "simon-willison-5318347496",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=f6HoRQdFVXw\">Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</a></strong></p>\nThis video introduces the brand new <a href=\"https://github.com/datasette/datasette-auth-atproto\">datasette-auth-atproto</a> plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance.</p>\n<p>Unlike <a href=\"https://github.com/simonw/datasette-auth-github\">datasette-auth-github</a>, this plugin does not require you to first configure an OAu...",
+      "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "published_at": "2026-12-12T23:54:53+00:00"
+    },
+    {
+      "id": "simon-willison-4038643356",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "datasette-auth-atproto 0.1",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1\">datasette-auth-atproto 0.1</a></p>\n        <p>A new authentication plugin for Datasette, and the subject of <a href=\"https://github.com/datasette/datasette-auth-atproto\">today's advent video</a>. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.</p>\n<p>The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is <code>simonwillison.net</code>) as the identity t...",
+      "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "published_at": "2026-12-12T23:35:39+00:00"
+    },
+    {
+      "id": "the-decoder-493154341",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks.</p>\n<p>The article <a href=\"https://the-decode...",
+      "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "published_at": "2026-12-12T18:41:18+00:00"
+    },
+    {
+      "id": "the-decoder-2202143334",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe.</p>\n...",
+      "link": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+      "published_at": "2026-12-12T17:18:55+00:00"
+    },
+    {
+      "id": "leiphone-7745863509",
+      "source_id": "leiphone",
+      "source_name": "雷峰网",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "AI办公进企业，WPS Comate的To B生意怎么做？",
+      "summary": "<p style=\"text-align: justify;\">过去半年，AI办公赛道持续升温。雷峰网与多位业内人士交流市场竞争态势时，有一个玩家常被视为有力竞争者——金山办公。</p><p style=\"text-align: justify;\">今年7月，金山办公正式推出面向组织级场景的AI办公智能体WPS Comate。金山办公何以被视为有力竞争者？</p><p style=\"text-align: justify;\">一方面，金山办公在办公领域已积累了政企与民企的客户基本盘；另一方面，在AI办公竞争逐渐转向企业上下文的过程中，WPS 365也有自己的优势：几乎每家企业都离不开文字处理、电子表格和演示文稿。</p><p style=\"text-align: justify;\">但从整个赛道看，热度之下，AI办公落地仍是难题。</p><p style=\"text-align: justify;\">企业AI和上一代SaaS、信息化、数字化建设有着明显不同：企业不再只是采购一套标准化软件，而是希望AI进入具体业务场景，帮助员工提效，甚至把原本依赖个人经验的工作沉淀下来。</p><p style=\"text-align: justify;\">在12月9日WPS Comate先锋先行年终峰会上，金山办公CEO章庆元也谈到AI落地时指出，企业真正关心的不是AI会写多少PPT、文档，...",
+      "link": "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html",
+      "published_at": "2026-12-12T13:49:00+00:00"
+    },
+    {
+      "id": "the-decoder-3715138150",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+      "summary": "<p><img alt=\"Drei weiße Würfel als Strichzeichnung auf dunkelgrünem Hintergrund, verbunden durch eine pinke gepunktete Linie, die einen Punkt über alle drei Würfel verfolgt. Darunter steht der Schriftzug Molmo 3.\" class=\"attachment-full size-full wp-post-image\" height=\"1286\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/molmo-3-01-hero.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1800\" /></p>\n<p>        The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- a...",
+      "link": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+      "published_at": "2026-12-12T12:41:15+00:00"
+    },
+    {
+      "id": "the-decoder-5140179182",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"756\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/ai_data_delivery.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1344\" /></p>\n<p>        OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers analyzed 1,950 supplier relationships and found that an outage or data tampering at a company like Scale AI could affect several competing developers at once. The supply network also splits along national lines i...",
+      "link": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+      "published_at": "2026-12-12T12:20:45+00:00"
+    },
+    {
+      "id": "the-decoder-8131287826",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+      "summary": "<p><img alt=\"Comicartige Illustration von drei Robotern, die GPT, Claude und Gemini als Unternehmer mit unterschiedlichen Geschäftsstrategien darstellen.\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/ki-agenten-andon-labs-mmm-bench.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a ...",
+      "link": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+      "published_at": "2026-12-12T11:58:53+00:00"
+    },
+    {
+      "id": "the-decoder-959122577",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra. Still, the company is sticking to plans for an IPO in the first half of 2027. It has to if it doesn't want Anthropic to leave it behind.</p>\n<p>The article <a href=\"https://...",
+      "link": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+      "published_at": "2026-12-12T11:01:38+00:00"
+    },
+    {
+      "id": "leiphone-57933053",
+      "source_id": "leiphone",
+      "source_name": "雷峰网",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "清华 北大 港大 加州伯克利等名校选手亮相，ATEC2026香港山地拼真机",
+      "summary": "<p>香港麦理浩径起点附近，一条约1公里的山地环线成为机器人的考场。越野行进、垃圾拾取与分类投放、复杂地形越障，三项任务连续完成，限时60分钟。</p><p>&nbsp;</p><p>12月12日，2026年度ATEC科技精英赛（以下简称“ATEC2026”）线下决赛在中国香港开幕。本届大赛以“AI and Robotics Real-World Extreme Challenge”为主题，经过线上赛和线下预选赛选拔，共有来自全球的20支赛队、131位选手入围，分别来自清华大学、北京大学、中国科学技术大学、香港大学、加州大学伯克利分校、伽利略等高校及具身企业。</p><p>&nbsp;</p><p>开幕式上，香港中文大学副校长金国庆，香港特别行政区政府创新科技及工业局局长孙东教授，蚂蚁集团董事长井贤栋出席并发表致辞，ATEC2026大赛主席、香港中文大学机械与自动化工程学卓敏教授刘云辉宣布决赛开幕。</p><p>&nbsp;</p><p style=\"text-align: center;\"><img src=\"https://static.leiphone.com/uploads/new/images/20261212/6b1d2055cc61e.jpeg?imageView2/2/w/740\" /></p><p style=\"text-align: center;\">（图...",
+      "link": "https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html",
+      "published_at": "2026-12-12T10:25:00+00:00"
+    },
+    {
+      "id": "leiphone-9038440315",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -16,7 +137,7 @@
       "published_at": "2026-12-12T06:02:00+00:00"
     },
     {
-      "id": "latent-space-9719409172",
+      "id": "latent-space-3978807403",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -27,7 +148,7 @@
       "published_at": "2026-12-12T04:30:34+00:00"
     },
     {
-      "id": "latent-space-4802466320",
+      "id": "latent-space-9224970168",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -38,7 +159,7 @@
       "published_at": "2026-12-12T01:57:00+00:00"
     },
     {
-      "id": "geekpark-3436763150",
+      "id": "geekpark-108510873",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -49,7 +170,7 @@
       "published_at": "2026-12-12T00:44:27+00:00"
     },
     {
-      "id": "simon-willison-547530089",
+      "id": "simon-willison-5368955311",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -60,7 +181,7 @@
       "published_at": "2026-12-11T23:52:35+00:00"
     },
     {
-      "id": "simon-willison-6417757977",
+      "id": "simon-willison-3317209299",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -71,7 +192,7 @@
       "published_at": "2026-12-11T22:30:41+00:00"
     },
     {
-      "id": "simon-willison-7367401649",
+      "id": "simon-willison-887067546",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -82,7 +203,7 @@
       "published_at": "2026-12-11T21:16:05+00:00"
     },
     {
-      "id": "the-decoder-3931783418",
+      "id": "the-decoder-3877482611",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -93,7 +214,7 @@
       "published_at": "2026-12-11T20:45:53+00:00"
     },
     {
-      "id": "the-decoder-1360712677",
+      "id": "the-decoder-4251510563",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -104,7 +225,7 @@
       "published_at": "2026-12-11T19:43:33+00:00"
     },
     {
-      "id": "the-decoder-2693448201",
+      "id": "the-decoder-7068144922",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -115,7 +236,7 @@
       "published_at": "2026-12-11T19:28:21+00:00"
     },
     {
-      "id": "openai-news-5707780448",
+      "id": "openai-news-1018757511",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -126,7 +247,7 @@
       "published_at": "2026-12-11T19:00:00+00:00"
     },
     {
-      "id": "mit-tech-review-3325488218",
+      "id": "mit-tech-review-1783704332",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -137,7 +258,7 @@
       "published_at": "2026-12-11T18:23:07+00:00"
     },
     {
-      "id": "the-decoder-3007479750",
+      "id": "the-decoder-2406020461",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -148,7 +269,7 @@
       "published_at": "2026-12-11T17:47:29+00:00"
     },
     {
-      "id": "google-research-4637670994",
+      "id": "google-research-9737136339",
       "source_id": "google-research",
       "source_name": "Google Research",
       "category": "ai-models",
@@ -159,7 +280,7 @@
       "published_at": "2026-12-11T17:00:02+00:00"
     },
     {
-      "id": "geekpark-6960421861",
+      "id": "geekpark-4453598173",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -170,7 +291,7 @@
       "published_at": "2026-12-11T16:37:53+00:00"
     },
     {
-      "id": "thelec-6502808039",
+      "id": "thelec-8255131733",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -181,7 +302,7 @@
       "published_at": "2026-12-11T16:36:15+00:00"
     },
     {
-      "id": "thelec-5565099251",
+      "id": "thelec-2237996213",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -192,7 +313,7 @@
       "published_at": "2026-12-11T16:36:15+00:00"
     },
     {
-      "id": "thelec-2142755795",
+      "id": "thelec-169075270",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -203,7 +324,7 @@
       "published_at": "2026-12-11T16:35:40+00:00"
     },
     {
-      "id": "thelec-4861674850",
+      "id": "thelec-7703011739",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -214,7 +335,7 @@
       "published_at": "2026-12-11T16:35:40+00:00"
     },
     {
-      "id": "thelec-5205236241",
+      "id": "thelec-575629039",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -225,7 +346,7 @@
       "published_at": "2026-12-11T16:35:40+00:00"
     },
     {
-      "id": "thelec-5523390835",
+      "id": "thelec-7983691395",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -236,7 +357,7 @@
       "published_at": "2026-12-11T16:35:40+00:00"
     },
     {
-      "id": "thelec-9175028220",
+      "id": "thelec-3292779880",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -247,7 +368,7 @@
       "published_at": "2026-12-11T16:35:40+00:00"
     },
     {
-      "id": "thelec-128135059",
+      "id": "thelec-4085440966",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -258,7 +379,7 @@
       "published_at": "2026-12-11T16:35:40+00:00"
     },
     {
-      "id": "thelec-551086453",
+      "id": "thelec-5401425434",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -269,7 +390,7 @@
       "published_at": "2026-12-11T16:35:40+00:00"
     },
     {
-      "id": "thelec-2474170486",
+      "id": "thelec-9446028353",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -280,7 +401,7 @@
       "published_at": "2026-12-11T16:35:40+00:00"
     },
     {
-      "id": "thelec-7422117875",
+      "id": "thelec-3961538677",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -291,7 +412,7 @@
       "published_at": "2026-12-11T16:35:40+00:00"
     },
     {
-      "id": "thelec-1952496432",
+      "id": "thelec-5735485530",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -302,18 +423,7 @@
       "published_at": "2026-12-11T16:35:40+00:00"
     },
     {
-      "id": "the-decoder-4814181731",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"941\" src=\"https://the-decoder.com/wp-content/uploads/2026/10/openai_safety.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1672\" /></p>\n<p>        OpenAI's first detailed consumption figures show a wide gap: a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity, but the most demanding 10 percent push the average to 2.9 watt-hours. The figures exclude API traffic and pretraining, and OpenAI still hasn't published company-wide totals.</p>\n<p>The article <a href=\"https://the-decoder.com/openais-first...",
-      "link": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
-      "published_at": "2026-12-11T16:19:10+00:00"
-    },
-    {
-      "id": "aws-ml-1432842188",
+      "id": "aws-ml-680951965",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -324,7 +434,7 @@
       "published_at": "2026-12-11T16:12:47+00:00"
     },
     {
-      "id": "google-deepmind-4101291554",
+      "id": "google-deepmind-4414634194",
       "source_id": "google-deepmind",
       "source_name": "Google DeepMind",
       "category": "ai-models",
@@ -335,7 +445,7 @@
       "published_at": "2026-12-11T14:59:34+00:00"
     },
     {
-      "id": "leiphone-8454110817",
+      "id": "leiphone-404894040",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -346,7 +456,7 @@
       "published_at": "2026-12-11T13:19:00+00:00"
     },
     {
-      "id": "leiphone-1449530831",
+      "id": "leiphone-1103368246",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -357,7 +467,7 @@
       "published_at": "2026-12-11T13:07:00+00:00"
     },
     {
-      "id": "thelec-8962945582",
+      "id": "thelec-1860954639",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -368,7 +478,7 @@
       "published_at": "2026-12-11T12:32:17+00:00"
     },
     {
-      "id": "thelec-1834808766",
+      "id": "thelec-2843320509",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -379,7 +489,7 @@
       "published_at": "2026-12-11T12:32:15+00:00"
     },
     {
-      "id": "thelec-3013324657",
+      "id": "thelec-6610631",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -390,7 +500,7 @@
       "published_at": "2026-12-11T12:31:58+00:00"
     },
     {
-      "id": "thelec-3918949635",
+      "id": "thelec-7794907772",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -401,18 +511,7 @@
       "published_at": "2026-12-11T12:31:55+00:00"
     },
     {
-      "id": "the-decoder-5563758150",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/rd_science_explosion_AI.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1360\" /></p>\n<p>        Anthropic says observed progress from its internal Model 7 confirms that AI research has crossed the company’s warning threshold. With models already building production-ready improvements on their own and defenses still falling short against well-equipped attackers, Anthropic is delaying pretraining for its next flagship model.</p>\n<p>The article <a href=\"htt...",
-      "link": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
-      "published_at": "2026-12-11T12:29:30+00:00"
-    },
-    {
-      "id": "leiphone-5773060949",
+      "id": "leiphone-7478743834",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -423,7 +522,7 @@
       "published_at": "2026-12-11T12:22:00+00:00"
     },
     {
-      "id": "geekpark-2561496084",
+      "id": "geekpark-9772477017",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -434,7 +533,7 @@
       "published_at": "2026-12-11T11:44:46+00:00"
     },
     {
-      "id": "leiphone-3371301904",
+      "id": "leiphone-7938516401",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -445,7 +544,7 @@
       "published_at": "2026-12-11T11:29:00+00:00"
     },
     {
-      "id": "leiphone-3226295060",
+      "id": "leiphone-4811942090",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -456,7 +555,7 @@
       "published_at": "2026-12-11T10:42:00+00:00"
     },
     {
-      "id": "leiphone-5013218235",
+      "id": "leiphone-9327769914",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -467,7 +566,7 @@
       "published_at": "2026-12-11T10:38:00+00:00"
     },
     {
-      "id": "thelec-4175847027",
+      "id": "thelec-5100510753",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -478,7 +577,7 @@
       "published_at": "2026-12-11T10:08:34+00:00"
     },
     {
-      "id": "leiphone-4885179945",
+      "id": "leiphone-9817762310",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -489,7 +588,7 @@
       "published_at": "2026-12-11T08:56:00+00:00"
     },
     {
-      "id": "leiphone-8481832348",
+      "id": "leiphone-744543709",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -500,7 +599,7 @@
       "published_at": "2026-12-11T08:44:00+00:00"
     },
     {
-      "id": "simon-willison-906415249",
+      "id": "simon-willison-5015558524",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -511,7 +610,7 @@
       "published_at": "2026-12-11T08:30:19+00:00"
     },
     {
-      "id": "leiphone-4603730760",
+      "id": "leiphone-4510013720",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -522,7 +621,7 @@
       "published_at": "2026-12-11T07:24:00+00:00"
     },
     {
-      "id": "leiphone-4080424733",
+      "id": "leiphone-7847265881",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -533,7 +632,7 @@
       "published_at": "2026-12-11T05:48:00+00:00"
     },
     {
-      "id": "leiphone-8068395925",
+      "id": "leiphone-9361406035",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -544,7 +643,7 @@
       "published_at": "2026-12-11T05:42:00+00:00"
     },
     {
-      "id": "leiphone-1117692778",
+      "id": "leiphone-4656742947",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -555,7 +654,7 @@
       "published_at": "2026-12-11T05:28:00+00:00"
     },
     {
-      "id": "leiphone-4092265826",
+      "id": "leiphone-2787377420",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -566,7 +665,7 @@
       "published_at": "2026-12-11T03:18:00+00:00"
     },
     {
-      "id": "leiphone-3567869063",
+      "id": "leiphone-7161795448",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -577,7 +676,7 @@
       "published_at": "2026-12-11T03:16:00+00:00"
     },
     {
-      "id": "leiphone-2902791032",
+      "id": "leiphone-1940561166",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -588,7 +687,7 @@
       "published_at": "2026-12-11T03:11:00+00:00"
     },
     {
-      "id": "leiphone-4469322750",
+      "id": "leiphone-5814418577",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -599,7 +698,7 @@
       "published_at": "2026-12-11T02:26:00+00:00"
     },
     {
-      "id": "microsoft-research-45109207",
+      "id": "microsoft-research-8187457036",
       "source_id": "microsoft-research",
       "source_name": "Microsoft Research",
       "category": "ai-models",
@@ -610,7 +709,7 @@
       "published_at": "2026-12-11T02:00:19+00:00"
     },
     {
-      "id": "leiphone-1578203055",
+      "id": "leiphone-1824267127",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -621,18 +720,7 @@
       "published_at": "2026-12-11T01:54:00+00:00"
     },
     {
-      "id": "leiphone-1965605978",
-      "source_id": "leiphone",
-      "source_name": "雷峰网",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "美国拟切断中国企业获取美国境内AI算力的渠道；DeepSeek拟春节前提交IPO申请，估值或达1.67万亿元；百度集团将分红1.5亿美元丨雷峰早报",
-      "summary": "<section style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>要闻提示</strong></span></section><section><section><section><section><section><section><section><section><br /></section></section></section></section></section></section></section></section><p style=\"text-align: justify;\">1.美国拟切断中国企业获取美国境内 AI 算力的渠道</p><p style=\"text-align: justify;\">2.曝DeepSeek拟春节前提交IPO申请，最新估值或达1.67万亿元</p><p style=\"text-align: justify;\">3.法拉第未来面临退市压力：贾跃亭主动降薪只拿最低工资</p><p style=\"text-align: justify;\">4.百度宣布首次现金分红，派息总额约1.5亿美元</p><p style=\"text-align: justify;\">5.华为星芒上市不到1月降价千元，官方回应</p><p style=\"text-alig...",
-      "link": "https://www.leiphone.com/category/zaobao/NeeT49BTw9rrasEc.html",
-      "published_at": "2026-12-11T01:15:00+00:00"
-    },
-    {
-      "id": "geekpark-2597286197",
+      "id": "geekpark-2411265237",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -643,7 +731,7 @@
       "published_at": "2026-12-11T00:21:26+00:00"
     },
     {
-      "id": "thelec-24916263",
+      "id": "thelec-2069256349",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -654,7 +742,7 @@
       "published_at": "2026-12-11T00:19:24+00:00"
     },
     {
-      "id": "thelec-8758869843",
+      "id": "thelec-4435506163",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -665,7 +753,7 @@
       "published_at": "2026-12-11T00:19:24+00:00"
     },
     {
-      "id": "thelec-4133252575",
+      "id": "thelec-8620090360",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -676,7 +764,7 @@
       "published_at": "2026-12-11T00:19:24+00:00"
     },
     {
-      "id": "thelec-8485141020",
+      "id": "thelec-5210800604",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -687,7 +775,7 @@
       "published_at": "2026-12-11T00:19:24+00:00"
     },
     {
-      "id": "thelec-4171022716",
+      "id": "thelec-8431464960",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -698,7 +786,7 @@
       "published_at": "2026-12-11T00:19:24+00:00"
     },
     {
-      "id": "thelec-9270778768",
+      "id": "thelec-2948951403",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -709,7 +797,7 @@
       "published_at": "2026-12-11T00:19:24+00:00"
     },
     {
-      "id": "thelec-3456076452",
+      "id": "thelec-6288524521",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -720,7 +808,7 @@
       "published_at": "2026-12-11T00:19:24+00:00"
     },
     {
-      "id": "thelec-6811638919",
+      "id": "thelec-7513634631",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -731,7 +819,7 @@
       "published_at": "2026-12-11T00:19:24+00:00"
     },
     {
-      "id": "thelec-5560643446",
+      "id": "thelec-4078293328",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -742,7 +830,7 @@
       "published_at": "2026-12-11T00:19:24+00:00"
     },
     {
-      "id": "openai-news-7323541475",
+      "id": "openai-news-7435512714",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -753,7 +841,7 @@
       "published_at": "2026-12-11T00:00:00+00:00"
     },
     {
-      "id": "huggingface-8369688508",
+      "id": "huggingface-2636618631",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -764,7 +852,7 @@
       "published_at": "2026-12-11T00:00:00+00:00"
     },
     {
-      "id": "huggingface-9663131649",
+      "id": "huggingface-3573583685",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -775,7 +863,7 @@
       "published_at": "2026-12-11T00:00:00+00:00"
     },
     {
-      "id": "simon-willison-6028122207",
+      "id": "simon-willison-8560043561",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -786,7 +874,7 @@
       "published_at": "2026-12-10T23:29:13+00:00"
     },
     {
-      "id": "simon-willison-9113600390",
+      "id": "simon-willison-158349955",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -797,7 +885,7 @@
       "published_at": "2026-12-10T23:17:18+00:00"
     },
     {
-      "id": "thelec-2063150172",
+      "id": "thelec-2011682100",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -808,7 +896,7 @@
       "published_at": "2026-12-10T22:48:42+00:00"
     },
     {
-      "id": "thelec-6761235107",
+      "id": "thelec-4428544728",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -819,7 +907,7 @@
       "published_at": "2026-12-10T22:48:30+00:00"
     },
     {
-      "id": "thelec-6901259857",
+      "id": "thelec-4530817157",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -830,7 +918,7 @@
       "published_at": "2026-12-10T22:48:28+00:00"
     },
     {
-      "id": "aws-ml-8214183275",
+      "id": "aws-ml-7567058557",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -841,7 +929,7 @@
       "published_at": "2026-12-10T22:29:27+00:00"
     },
     {
-      "id": "github-ai-1951044476",
+      "id": "github-ai-7089398832",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -852,7 +940,7 @@
       "published_at": "2026-12-10T22:01:44+00:00"
     },
     {
-      "id": "latent-space-9578168187",
+      "id": "latent-space-3303885975",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -863,7 +951,7 @@
       "published_at": "2026-12-10T21:51:50+00:00"
     },
     {
-      "id": "aws-ml-5931202128",
+      "id": "aws-ml-453563434",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -874,29 +962,7 @@
       "published_at": "2026-12-10T21:29:28+00:00"
     },
     {
-      "id": "the-decoder-8125733134",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/04/google_gemini_optical_trick.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recognition models that are faster, more accurate, and up to 36 percent cheaper than their predecessors. The live model ranks third on Artificial Analysis's streaming benchmark, with its word error rate down to 2.58 percent.</p>\n<p>The article <a href=\"https://the-decoder.com/...",
-      "link": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
-      "published_at": "2026-12-10T20:55:33+00:00"
-    },
-    {
-      "id": "the-decoder-1668236392",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/claude_duet_logos.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries. The app runs on Claude Opus 5.5, includes its own cloud browser, and connects to more than 15,000 integrations. Users in the European Economic Area, the UK, and Switzerland are still left out for now.</p>\n<p>The article <a href=\"https://the-d...",
-      "link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
-      "published_at": "2026-12-10T20:20:21+00:00"
-    },
-    {
-      "id": "aws-ml-3877834637",
+      "id": "aws-ml-1402025572",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -907,18 +973,7 @@
       "published_at": "2026-12-10T20:12:17+00:00"
     },
     {
-      "id": "the-decoder-9563493665",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1152\" src=\"https://the-decoder.com/wp-content/uploads/2026/09/bfl_black_orest_labs_logo-2.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"2048\" /></p>\n<p>        Black Forest Labs has released Flung 8B, its first language model. Instead of writing one word at a time, it shapes text from noise the way an image generator does. The Freiburg company's model produces up to 6.5 tokens per pass with less quality loss than comparable diffusion models. The long-term goal: a single model that handles both text and images.</...",
-      "link": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
-      "published_at": "2026-12-10T19:35:48+00:00"
-    },
-    {
-      "id": "huggingface-5613950633",
+      "id": "huggingface-7977437558",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -929,7 +984,7 @@
       "published_at": "2026-12-10T19:15:09+00:00"
     },
     {
-      "id": "aws-ml-1138080017",
+      "id": "aws-ml-3716467534",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -940,18 +995,7 @@
       "published_at": "2026-12-10T19:11:01+00:00"
     },
     {
-      "id": "the-decoder-2236366502",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Getty Images has lost its UK copyright appeal against Stability AI. The appeals court ruled unanimously that the model weights contain no copies of the training material—and without a copy, there’s no infringing copy. Still, the ruling is far from the last word on AI and copyright.</p>\n<p>The article <a href=\"https://the-decoder.com/uk-court-rules-ai-model-weigh...",
-      "link": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
-      "published_at": "2026-12-10T19:01:31+00:00"
-    },
-    {
-      "id": "aws-ml-1140033840",
+      "id": "aws-ml-9315862338",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -962,7 +1006,7 @@
       "published_at": "2026-12-10T18:52:09+00:00"
     },
     {
-      "id": "aws-ml-6904119318",
+      "id": "aws-ml-5453555361",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -973,7 +1017,7 @@
       "published_at": "2026-12-10T17:09:29+00:00"
     },
     {
-      "id": "google-deepmind-9321418370",
+      "id": "google-deepmind-9687733043",
       "source_id": "google-deepmind",
       "source_name": "Google DeepMind",
       "category": "ai-models",
@@ -984,7 +1028,7 @@
       "published_at": "2026-12-10T17:06:40+00:00"
     },
     {
-      "id": "aws-ml-4287269592",
+      "id": "aws-ml-821391631",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -995,7 +1039,7 @@
       "published_at": "2026-12-10T17:02:23+00:00"
     },
     {
-      "id": "nvidia-blog-4018389116",
+      "id": "nvidia-blog-7987578617",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -1006,7 +1050,7 @@
       "published_at": "2026-12-10T17:00:35+00:00"
     },
     {
-      "id": "aws-ml-57214284",
+      "id": "aws-ml-6960208020",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -1017,7 +1061,7 @@
       "published_at": "2026-12-10T16:52:43+00:00"
     },
     {
-      "id": "huggingface-9326232832",
+      "id": "huggingface-2700829126",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -1028,7 +1072,7 @@
       "published_at": "2026-12-10T15:05:52+00:00"
     },
     {
-      "id": "openai-news-3985444404",
+      "id": "openai-news-8968725739",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -1039,7 +1083,7 @@
       "published_at": "2026-12-10T15:00:00+00:00"
     },
     {
-      "id": "openai-news-7617158132",
+      "id": "openai-news-4511965582",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -1050,7 +1094,7 @@
       "published_at": "2026-12-10T14:00:00+00:00"
     },
     {
-      "id": "latent-space-4076857004",
+      "id": "latent-space-23787191",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -1061,7 +1105,7 @@
       "published_at": "2026-12-10T14:00:00+00:00"
     },
     {
-      "id": "google-deepmind-6818232170",
+      "id": "google-deepmind-1394446196",
       "source_id": "google-deepmind",
       "source_name": "Google DeepMind",
       "category": "ai-models",
@@ -1072,18 +1116,7 @@
       "published_at": "2026-12-10T13:59:25+00:00"
     },
     {
-      "id": "leiphone-3777819324",
-      "source_id": "leiphone",
-      "source_name": "雷峰网",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "今年市场已投放超 1100 款新车，1800 万辆大盘将成新常态？",
-      "summary": "<section><section><section><section><section><section><section label=\"Powered by 135editor.com\"><section><section><section><section style=\"text-align: center;\"><img class=\"rich_pages wxw-img\" src=\"https://static.leiphone.com/uploads/new/images/20261210/6b1aae921916a.jpg?imageMogr2/quality/90\" style=\"background-color: transparent; width: 562px; height: 481px;\" /></section></section></section></section></section><section><section><section><section><section style=\"width: 100%; display: flex; padding: 0px 14px 0px 14px;\"><section style=\"display: flex; width: 100%;\"><section><section><span><br /...",
-      "link": "https://www.leiphone.com/category/transportation/PGoNCK1ZgxQWAMLp.html",
-      "published_at": "2026-12-10T13:54:00+00:00"
-    },
-    {
-      "id": "geekpark-6633125905",
+      "id": "geekpark-7975693680",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -1094,7 +1127,7 @@
       "published_at": "2026-12-10T13:03:03+00:00"
     },
     {
-      "id": "geekpark-7712212568",
+      "id": "geekpark-7191726002",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -1105,7 +1138,7 @@
       "published_at": "2026-12-10T12:18:31+00:00"
     },
     {
-      "id": "openai-news-5110074252",
+      "id": "openai-news-1859579320",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -1116,7 +1149,7 @@
       "published_at": "2026-12-10T12:00:00+00:00"
     },
     {
-      "id": "geekpark-9201390941",
+      "id": "geekpark-3838558439",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -1127,7 +1160,7 @@
       "published_at": "2026-12-10T11:24:24+00:00"
     },
     {
-      "id": "geekpark-9721473837",
+      "id": "geekpark-1429308220",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -1138,7 +1171,7 @@
       "published_at": "2026-12-10T11:07:24+00:00"
     },
     {
-      "id": "thelec-6303520233",
+      "id": "thelec-6587585502",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1149,7 +1182,7 @@
       "published_at": "2026-12-10T09:36:49+00:00"
     },
     {
-      "id": "thelec-7019499285",
+      "id": "thelec-5857900046",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1160,7 +1193,7 @@
       "published_at": "2026-12-10T09:36:45+00:00"
     },
     {
-      "id": "thelec-4717916674",
+      "id": "thelec-4374136625",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1171,7 +1204,7 @@
       "published_at": "2026-12-10T09:36:40+00:00"
     },
     {
-      "id": "huggingface-4128668281",
+      "id": "huggingface-8360487188",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -1182,7 +1215,7 @@
       "published_at": "2026-12-10T09:18:08+00:00"
     },
     {
-      "id": "thelec-9068401762",
+      "id": "thelec-5774970871",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1193,7 +1226,7 @@
       "published_at": "2026-12-10T09:05:13+00:00"
     },
     {
-      "id": "thelec-1213360852",
+      "id": "thelec-8869548552",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1204,7 +1237,7 @@
       "published_at": "2026-12-10T09:04:56+00:00"
     },
     {
-      "id": "thelec-1113742465",
+      "id": "thelec-6234881167",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1215,7 +1248,7 @@
       "published_at": "2026-12-10T09:04:56+00:00"
     },
     {
-      "id": "thelec-4841467927",
+      "id": "thelec-6590645178",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1226,7 +1259,7 @@
       "published_at": "2026-12-10T09:04:56+00:00"
     },
     {
-      "id": "thelec-5496600319",
+      "id": "thelec-9507091624",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1237,7 +1270,7 @@
       "published_at": "2026-12-10T09:04:56+00:00"
     },
     {
-      "id": "openai-news-3101566440",
+      "id": "openai-news-2987464390",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -1248,7 +1281,7 @@
       "published_at": "2026-12-10T08:00:00+00:00"
     },
     {
-      "id": "simon-willison-9303414673",
+      "id": "simon-willison-5528552597",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -1259,7 +1292,7 @@
       "published_at": "2026-12-10T07:35:15+00:00"
     },
     {
-      "id": "geekpark-3713470322",
+      "id": "geekpark-3990879333",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -1270,7 +1303,7 @@
       "published_at": "2026-12-10T07:23:19+00:00"
     },
     {
-      "id": "thelec-822514090",
+      "id": "thelec-1501930386",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1281,7 +1314,7 @@
       "published_at": "2026-12-10T05:09:00+00:00"
     },
     {
-      "id": "thelec-2680080211",
+      "id": "thelec-5636922449",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1292,7 +1325,7 @@
       "published_at": "2026-12-10T05:08:58+00:00"
     },
     {
-      "id": "latent-space-7679016952",
+      "id": "latent-space-7537112096",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -1303,7 +1336,7 @@
       "published_at": "2026-12-10T04:44:23+00:00"
     },
     {
-      "id": "simon-willison-5933774193",
+      "id": "simon-willison-8702854347",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -1314,7 +1347,7 @@
       "published_at": "2026-12-10T01:39:20+00:00"
     },
     {
-      "id": "github-ai-630822774",
+      "id": "github-ai-2116997646",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -1323,259 +1356,6 @@
       "summary": "<p>In November, we experienced five incidents that resulted in degraded performance across GitHub services.</p>\n<p>The post <a href=\"https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/\">GitHub availability report: November 2026</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
       "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
       "published_at": "2026-12-10T01:36:41+00:00"
-    },
-    {
-      "id": "geekpark-5713320072",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "英伟达将 CEO 黄仁勋的年薪降至 1 美元；《流浪地球 3》首支片段发布：华为成独家手机合作伙伴；李飞飞出任 AMD 首席科学家｜极客早知道",
-      "summary": "<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/4c/a4/4ca44150b3c8e68276b8755cf63ffaf9.png\" /></p>\n<h2>英伟达将 CEO 黄仁勋的年薪降至 1 美元，2028 财年结束前无任何奖金</h2>\n<p>12 月 10 日，英伟达提交的一份文件中宣布，黄仁勋的年度基本工资将降至 1 美元，并且在 2028 财年结束前，不再领取任何额外的现金激励或股权奖励。</p>\n<p>在之前的三个财年里，黄仁勋每年的总薪酬都超过 3,400 万美元（现汇率约合 2.27 亿元人民币）。</p>\n<p>在周三的文件中，英伟达还透露，将向克雷斯发放 25 万美元（现汇率约合 167.1 万元人民币）的现金津贴，以及目标价值为 2,000 万美元（现汇率约合 1.34 亿元人民币）的限制性股票单位（分两年归属）。文件表示，这笔奖励是「为了表彰克雷斯在担任公司临时 CEO 期间承担的重大额外责任」。</p>\n<p>虽然从绝对金额来看，黄仁勋的降薪幅度很大，但这只占他财富的一小部分。根据彭博亿万富翁指数，截至周三收盘，他的身家高达 1,112 亿美元（现汇率约合 7,433.61 亿元人民币），其中 97% 都是英伟达的股票...",
-      "link": "http://www.geekpark.net/news/375151",
-      "published_at": "2026-12-10T00:16:35+00:00"
-    },
-    {
-      "id": "huggingface-5789800458",
-      "source_id": "huggingface",
-      "source_name": "HuggingFace Blog",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "Phonon TTS now speaks 15 languages",
-      "summary": "",
-      "link": "https://huggingface.co/blog/phonon-15-languages",
-      "published_at": "2026-12-10T00:00:00+00:00"
-    },
-    {
-      "id": "huggingface-4520447796",
-      "source_id": "huggingface",
-      "source_name": "HuggingFace Blog",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "Accelerating Color’s beta development with open models",
-      "summary": "",
-      "link": "https://huggingface.co/blog/color-speech",
-      "published_at": "2026-12-10T00:00:00+00:00"
-    },
-    {
-      "id": "huggingface-1916085418",
-      "source_id": "huggingface",
-      "source_name": "HuggingFace Blog",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "summary": "",
-      "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "published_at": "2026-12-10T00:00:00+00:00"
-    },
-    {
-      "id": "simon-willison-7401051029",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-      "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=_cUd4W6HMXI\">Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</a></strong></p>\n<a href=\"https://github.com/datasette/datasette-llama-server\">datasette-llama-server</a> is a brand new plugin for Datasette that uses a <code>llama-server</code> subprocess (from <a href=\"https://github.com/ggml-org/llama.cpp\">llama.cpp</a>) to serve local models that can then be prompted through <a href=\"https://agent.datasette.io/\">Datasette Agent</a>.</p>\n<p>In this video I demonstrate the new plugin running ...",
-      "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-      "published_at": "2026-12-09T23:56:27+00:00"
-    },
-    {
-      "id": "thelec-2189399860",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Okta Targets Finance and Enterprise Markets With AI Agent Security",
-      "summary": "Identity security company Okta plans to strengthen its sales efforts targeting financial institutions and large enterprises in 2027. Its strategy centers on solutions that support AI agent identification, permission management, activity monitoring and security threat response as corporate demand for",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16317",
-      "published_at": "2026-12-09T23:24:23+00:00"
-    },
-    {
-      "id": "thelec-4236369257",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Everest Ransomware Group Lists Files Allegedly Stolen From Koh Young",
-      "summary": "Ransomware group Everest has stepped up pressure on Koh Young Technology by releasing a partial list and samples of files it claims to have stolen from the company.According to cybersecurity and cyber threat intelligence (CTI) platform ThreatCluster, Everest disclosed the names of Koh Young\\'s intern",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16315",
-      "published_at": "2026-12-09T23:24:23+00:00"
-    },
-    {
-      "id": "simon-willison-4062208913",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "datasette-llama-server-mac 1.1.1a0",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llama-server-mac/releases/tag/1.1.1a0\">datasette-llama-server-mac 1.1.1a0</a></p>\n        <p>A cheeky little plugin that bundles the latest complied macOS binary of <code>llama-server</code> from <a href=\"https://github.com/ggml-org/llama.cpp\">llama.cpp</a> - I built this so I could include this <code>uvx</code> one-liner in my <a href=\"https://simonwillison.net/2026/Dec/9/running-local-llms/\">demo video</a> and have it start a working Datasette + Datasette Agent + <code>llama-server</code> combination with a singl...",
-      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-      "published_at": "2026-12-09T22:58:54+00:00"
-    },
-    {
-      "id": "simon-willison-7569600358",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "datasette-llama-server 0.1a0",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llama-server/releases/tag/0.1a0\">datasette-llama-server 0.1a0</a></p>\n        <p>The <a href=\"https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md\">llama-server</a> binary from the <a href=\"https://github.com/ggml-org/llama.cpp\">llama.cpp</a> project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well.</p>\n<p>The server also provides HTTP API endpoints for loading new models and ch...",
-      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-      "published_at": "2026-12-09T22:49:53+00:00"
-    },
-    {
-      "id": "huggingface-3436403962",
-      "source_id": "huggingface",
-      "source_name": "HuggingFace Blog",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "summary": "",
-      "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "published_at": "2026-12-09T19:14:53+00:00"
-    },
-    {
-      "id": "github-ai-4048305426",
-      "source_id": "github-ai",
-      "source_name": "GitHub AI & ML",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "Creative coding from algoraves to quantum computing",
-      "summary": "<p>We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/\">Creative coding from algoraves to quantum computing</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
-      "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-      "published_at": "2026-12-09T18:29:37+00:00"
-    },
-    {
-      "id": "openai-news-2614025220",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "published_at": "2026-12-09T18:00:00+00:00"
-    },
-    {
-      "id": "aws-ml-2461576120",
-      "source_id": "aws-ml",
-      "source_name": "AWS Machine Learning",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "Enable safe agentic payments through your agent with AgentCore payments",
-      "summary": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
-      "published_at": "2026-12-09T17:59:42+00:00"
-    },
-    {
-      "id": "aws-ml-2638143444",
-      "source_id": "aws-ml",
-      "source_name": "AWS Machine Learning",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
-      "summary": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
-      "published_at": "2026-12-09T17:59:36+00:00"
-    },
-    {
-      "id": "huggingface-4908465929",
-      "source_id": "huggingface",
-      "source_name": "HuggingFace Blog",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "summary": "",
-      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "published_at": "2026-12-09T17:04:49+00:00"
-    },
-    {
-      "id": "github-ai-8124772024",
-      "source_id": "github-ai",
-      "source_name": "GitHub AI & ML",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "12 years of the GitHub Security Bug Bounty program",
-      "summary": "<p>2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.</p>\n<p>The post <a href=\"https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/\">12 years of the GitHub Security Bug Bounty program</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
-      "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-      "published_at": "2026-12-09T17:01:50+00:00"
-    },
-    {
-      "id": "openai-news-8312194412",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "published_at": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "id": "mit-tech-review-4521045333",
-      "source_id": "mit-tech-review",
-      "source_name": "MIT Technology Review",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks&#8230;",
-      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "published_at": "2026-12-09T14:54:05+00:00"
-    },
-    {
-      "id": "mit-tech-review-8604791462",
-      "source_id": "mit-tech-review",
-      "source_name": "MIT Technology Review",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Fraud prevention as a catalyst for growth",
-      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring&#8230;",
-      "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "published_at": "2026-12-09T14:22:13+00:00"
-    },
-    {
-      "id": "geekpark-6872257573",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
-      "summary": "<p>12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」（GEEKPARK Innovation Festival，以下简称「IF」），在北京 798艺术区成功举办。<br /><br /></p>\n<p>今年是 IF 的第 17 年，主题为「Revaluation 价值，另有答案」。过去四年，全球有 20 亿人开始使用 AI，但价值创造的扩散并没有同步发生。经验、技能与产品的定价正被 AI 重新改写。<br /><br /></p>\n<p>IF 已经连续举办 17 年，这个舞台不仅见证了特斯拉创始人马斯克、谷歌董事长施密特、苹果联合创始人沃兹尼亚克、Uber 创始人卡拉尼克等全球传奇极客的亮相，还记录了雷军、张一鸣、王兴、黄峥、宇树王兴兴等中国杰出创新者的最初起点和高光时刻。<br /><br /></p>\n<p>如今，极客公园已经成为由内容社区，与早期投资共同构成的创业者生态平台。<br /><br /></p>\n<p>本次大会汇聚四十余位全球创新者，通过主舞台演讲、5 场「小场深谈」及极客市集等多元形式，探讨技术趋势、产品创新与人类未来，现场同步发布「2026 年度极客最爱好物」、「InnoForce 50」年度创新力量。</p>\n<p style=\"text-align: center;\"><img src=\"https://imgslim.ge...",
-      "link": "http://www.geekpark.net/news/375149",
-      "published_at": "2026-12-09T13:25:51+00:00"
-    },
-    {
-      "id": "geekpark-8434484338",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "字节告别「APP 工厂」",
-      "summary": "<p>&nbsp;</p>\n<p><strong>头图来源：</strong>视觉中国</p>\n<p style=\"text-align: center;\">&nbsp;</p>\n<p>过去十几年，中国互联网公司的组织架构基本都是围绕产品搭建的：一个产品配一个团队，做大了升格为事业群，再往下孵化新的产品线。</p>\n<p>这套逻辑属于移动互联网时代，那时用户规模和流量入口决定胜负，谁离产品和市场更近，谁就握有决策权。</p>\n<p>大模型出现之后，这套逻辑开始失效。</p>\n<p>决定一家公司上限的，不再是能做出多少个爆款产品，而是底层的计算与研发规模&mdash;&mdash;算力够不够、数据能不能打通、训练效率高不高，这些问题都无法在单条业务线内部解决。</p>\n<p>过去两三年，大厂都在谈 All in AI，但真正为此动摇顶层架构的并不多，多数只是把 AI 团队内部归并，或者新设一个部门。</p>\n<p>直到 12 月 8 日，字节跳动宣布新一轮组织架构调整，打破了已经运行五年的事业部制。</p>\n<p>抖音、TikTok、今日头条、番茄小说、红果短剧，这些撑起公司基本盘的信息平台产品，其产品战略、工程研发、算法团队被整体抽离、分别归并，交由支颖、梁宇明、刘作涛三人统筹。</p>\n<p>AI 方面，CEO 梁汝波兼任 Seed Model 大模型部门负责人，吴永辉、项...",
-      "link": "http://www.geekpark.net/news/375150",
-      "published_at": "2026-12-09T13:05:15+00:00"
-    },
-    {
-      "id": "latent-space-1200334523",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "[AINews] Nano Banana 3: Editability is All You Need",
-      "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
-      "link": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
-      "published_at": "2026-12-09T12:07:44+00:00"
-    },
-    {
-      "id": "geekpark-4123693818",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "决战 384 天：阿里与荣耀战略合作始末",
-      "summary": "<p>&nbsp;</p>\n<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/99/c3/99c38fbded02953f6245f5e4f5194614.jpg\" /></p>\n<p>荣耀 Magic9 产品图｜图片来源：荣耀</p>\n<p>2026 年 4 月 30 日，阿里和荣耀联合项目组开了一次会。</p>\n<p>当时离 Magic9 发布只剩五个月，测试结果不甚理想，项目组还加了一个目标：先在 Robot Phone 上推出一版。</p>\n<p>后来回顾这段历程，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光说，他最关心的就是时间表，里程碑能否达成。</p>\n<h1>从接模型到共建解决方案</h1>\n<p>2025 年 2 月底，Qwen 等模型接入荣耀 YOYO。3 月，荣耀发布阿尔法战略，宣布从智能手机制造商转向 AI 终端生态公司。7 月，Magic V5 又接入高德、飞猪两个 Agent。阿里云负责荣耀合作的舟瀚认为，这仍主要是服务分发，用户意图怎样理解、拆解和执行，还没有解决。</p>\n<p>为了把合作推向更深的阶段，9 月 9 日，荣耀与阿里签署战略合作协议。双方 CEO 亲自出席。</p>\n<p>据刘伟光回忆，双方达成一致，...",
-      "link": "http://www.geekpark.net/news/375142",
-      "published_at": "2026-12-09T10:22:40+00:00"
     }
   ]
 }
