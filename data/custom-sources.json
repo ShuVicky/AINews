@@ -1,11 +1,44 @@
 {
-  "generated_at": "2026-12-18T19:32:02.673486+00:00",
+  "generated_at": "2026-12-18T23:23:39.281336+00:00",
   "window_hours": 72,
   "source_count": 21,
   "count": 137,
   "items": [
     {
-      "id": "the-decoder-2014487849",
+      "id": "google-research-136329503",
+      "source_id": "google-research",
+      "source_name": "Google Research",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "summary": "Machine Intelligence",
+      "link": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "published_at": "2026-12-18T22:05:00+00:00"
+    },
+    {
+      "id": "simon-willison-6414802754",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "summary": "<p><strong><a href=\"https://datasette.io/videos/day-18-search-open-data-portals\">Search open data portals and import data into Datasette (Datasette Advent Day 18)</a></strong></p>\nTwo new plugins for Datasette Advent today:</p>\n<ul>\n<li><a href=\"https://github.com/datasette/datasette-import-from-url\">datasette-import-from-url</a> provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table</li>\n<li><a href=\"https://github.com/datasette/datasette-open-data-search\">datasette-open-data-search</a> searches <a href=\"https://en.wikipedia.org/wiki/Socrata\">Socrata</a> gover...",
+      "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "published_at": "2026-12-18T21:31:00+00:00"
+    },
+    {
+      "id": "google-research-4998481947",
+      "source_id": "google-research",
+      "source_name": "Google Research",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "Mathematical proof discovery with Gemini",
+      "summary": "Algorithms & Theory",
+      "link": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "published_at": "2026-12-18T19:40:00+00:00"
+    },
+    {
+      "id": "the-decoder-6401037745",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -16,7 +49,7 @@
       "published_at": "2026-12-18T19:14:55+00:00"
     },
     {
-      "id": "aws-ml-8733412335",
+      "id": "aws-ml-5477432166",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -27,7 +60,7 @@
       "published_at": "2026-12-18T19:10:24+00:00"
     },
     {
-      "id": "aws-ml-9845168633",
+      "id": "aws-ml-6314357310",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -38,7 +71,7 @@
       "published_at": "2026-12-18T18:44:55+00:00"
     },
     {
-      "id": "the-decoder-41465433",
+      "id": "the-decoder-4455782217",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -49,7 +82,7 @@
       "published_at": "2026-12-18T18:34:29+00:00"
     },
     {
-      "id": "aws-ml-3218524849",
+      "id": "aws-ml-3096511444",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -60,7 +93,7 @@
       "published_at": "2026-12-18T18:17:12+00:00"
     },
     {
-      "id": "latent-space-5553999120",
+      "id": "latent-space-7656646864",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -71,7 +104,7 @@
       "published_at": "2026-12-18T17:59:00+00:00"
     },
     {
-      "id": "the-decoder-2037220410",
+      "id": "the-decoder-9038770446",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -82,7 +115,18 @@
       "published_at": "2026-12-18T17:43:37+00:00"
     },
     {
-      "id": "google-research-4776669588",
+      "id": "simon-willison-4510628079",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1\">ijson-pyodide 3.6.0.post1</a></p>\n        <p>See alse <a href=\"https://simonwillison.net/2026/Dec/17/re2-pyodide/\">re2-pyodide</a> the other day - the <a href=\"https://github.com/ICRAR/ijson\">ijson</a> Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.</p>\n<p>You can use it in <code>pyproject.toml</code> like this:</p>\n<pre><code>dependencies = [\n    \"ijson; sys_platform != 'emscrip...",
+      "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "published_at": "2026-12-18T17:30:39+00:00"
+    },
+    {
+      "id": "google-research-5933504747",
       "source_id": "google-research",
       "source_name": "Google Research",
       "category": "ai-models",
@@ -93,7 +137,7 @@
       "published_at": "2026-12-18T16:53:57+00:00"
     },
     {
-      "id": "github-ai-5993614714",
+      "id": "github-ai-8443804428",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -104,7 +148,18 @@
       "published_at": "2026-12-18T16:00:00+00:00"
     },
     {
-      "id": "the-decoder-27056486",
+      "id": "simon-willison-5341243270",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0\">datasette-unsafe-root-for-all 0.1a0</a></p>\n        <p>A really simple Datasette plugin - here's the full implementation:</p>\n<pre><span class=\"pl-k\">from</span> <span class=\"pl-s1\">datasette</span> <span class=\"pl-k\">import</span> <span class=\"pl-s1\">hookimpl</span>\n\n<span class=\"pl-en\">@<span class=\"pl-en\">hookimpl</span></span>\n<span class=\"pl-k\">def</span> <span class=\"pl-en\">actor_from_request</span>():\n    <span class=\"pl-k\">return</span> {<span class=\"pl-s\">\"id\"</span>...",
+      "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "published_at": "2026-12-18T15:33:37+00:00"
+    },
+    {
+      "id": "the-decoder-1246602172",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -115,7 +170,7 @@
       "published_at": "2026-12-18T15:10:36+00:00"
     },
     {
-      "id": "latent-space-6604568972",
+      "id": "latent-space-5916722728",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -126,7 +181,7 @@
       "published_at": "2026-12-18T15:00:00+00:00"
     },
     {
-      "id": "the-decoder-659924125",
+      "id": "the-decoder-35985659",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -137,7 +192,7 @@
       "published_at": "2026-12-18T13:22:46+00:00"
     },
     {
-      "id": "thelec-8538651397",
+      "id": "thelec-2357799702",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -148,7 +203,7 @@
       "published_at": "2026-12-18T13:05:05+00:00"
     },
     {
-      "id": "thelec-1813395325",
+      "id": "thelec-9764442215",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -159,7 +214,7 @@
       "published_at": "2026-12-18T13:05:03+00:00"
     },
     {
-      "id": "thelec-2288586923",
+      "id": "thelec-7776534797",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -170,7 +225,7 @@
       "published_at": "2026-12-18T13:05:01+00:00"
     },
     {
-      "id": "thelec-7777205311",
+      "id": "thelec-2485407544",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -181,7 +236,7 @@
       "published_at": "2026-12-18T13:04:58+00:00"
     },
     {
-      "id": "thelec-4642088603",
+      "id": "thelec-9572921397",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -192,7 +247,7 @@
       "published_at": "2026-12-18T13:04:55+00:00"
     },
     {
-      "id": "thelec-4790498495",
+      "id": "thelec-640921958",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -203,7 +258,7 @@
       "published_at": "2026-12-18T13:04:52+00:00"
     },
     {
-      "id": "thelec-1314914709",
+      "id": "thelec-8211874483",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -214,7 +269,7 @@
       "published_at": "2026-12-18T13:04:50+00:00"
     },
     {
-      "id": "thelec-8604684534",
+      "id": "thelec-9558349967",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -225,7 +280,7 @@
       "published_at": "2026-12-18T13:04:39+00:00"
     },
     {
-      "id": "thelec-6284840810",
+      "id": "thelec-2881238880",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -236,7 +291,7 @@
       "published_at": "2026-12-18T13:04:37+00:00"
     },
     {
-      "id": "thelec-4796369732",
+      "id": "thelec-5446621119",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -247,7 +302,7 @@
       "published_at": "2026-12-18T13:04:28+00:00"
     },
     {
-      "id": "thelec-3229718431",
+      "id": "thelec-9896468733",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -258,7 +313,7 @@
       "published_at": "2026-12-18T13:04:26+00:00"
     },
     {
-      "id": "thelec-5930872723",
+      "id": "thelec-7788310885",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -269,7 +324,7 @@
       "published_at": "2026-12-18T13:04:24+00:00"
     },
     {
-      "id": "thelec-5292387010",
+      "id": "thelec-3115891330",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -280,7 +335,7 @@
       "published_at": "2026-12-18T13:04:21+00:00"
     },
     {
-      "id": "thelec-3476131161",
+      "id": "thelec-2587329760",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -291,7 +346,7 @@
       "published_at": "2026-12-18T13:04:18+00:00"
     },
     {
-      "id": "thelec-7109667310",
+      "id": "thelec-255270905",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -302,7 +357,7 @@
       "published_at": "2026-12-18T13:04:12+00:00"
     },
     {
-      "id": "the-decoder-2389543056",
+      "id": "the-decoder-7312414444",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -313,7 +368,18 @@
       "published_at": "2026-12-18T11:49:29+00:00"
     },
     {
-      "id": "the-decoder-2481931077",
+      "id": "openai-news-7919930584",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "published_at": "2026-12-18T11:30:00+00:00"
+    },
+    {
+      "id": "the-decoder-5361887449",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -324,7 +390,7 @@
       "published_at": "2026-12-18T11:05:32+00:00"
     },
     {
-      "id": "leiphone-2044902704",
+      "id": "leiphone-4020071303",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -335,7 +401,7 @@
       "published_at": "2026-12-18T10:48:00+00:00"
     },
     {
-      "id": "leiphone-5461077243",
+      "id": "leiphone-7643225591",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -346,7 +412,7 @@
       "published_at": "2026-12-18T10:42:00+00:00"
     },
     {
-      "id": "the-decoder-1994569947",
+      "id": "the-decoder-6049561907",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -357,7 +423,7 @@
       "published_at": "2026-12-18T10:39:24+00:00"
     },
     {
-      "id": "the-decoder-7528525402",
+      "id": "the-decoder-2776280409",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -368,7 +434,7 @@
       "published_at": "2026-12-18T10:03:32+00:00"
     },
     {
-      "id": "leiphone-3659247755",
+      "id": "leiphone-4656635521",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -379,7 +445,7 @@
       "published_at": "2026-12-18T09:38:00+00:00"
     },
     {
-      "id": "leiphone-2274467738",
+      "id": "leiphone-1764637933",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -390,7 +456,7 @@
       "published_at": "2026-12-18T09:23:00+00:00"
     },
     {
-      "id": "the-decoder-173105319",
+      "id": "the-decoder-3541592805",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -401,7 +467,7 @@
       "published_at": "2026-12-18T08:55:23+00:00"
     },
     {
-      "id": "leiphone-7699412945",
+      "id": "leiphone-7313221301",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -412,7 +478,7 @@
       "published_at": "2026-12-18T08:28:00+00:00"
     },
     {
-      "id": "thelec-6573088006",
+      "id": "thelec-4941670716",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -423,7 +489,7 @@
       "published_at": "2026-12-18T08:21:33+00:00"
     },
     {
-      "id": "thelec-7155575910",
+      "id": "thelec-9870237952",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -434,7 +500,7 @@
       "published_at": "2026-12-18T08:21:33+00:00"
     },
     {
-      "id": "thelec-2824298073",
+      "id": "thelec-9766731172",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -445,7 +511,7 @@
       "published_at": "2026-12-18T08:21:33+00:00"
     },
     {
-      "id": "thelec-3031510925",
+      "id": "thelec-1562146553",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -456,7 +522,7 @@
       "published_at": "2026-12-18T08:21:33+00:00"
     },
     {
-      "id": "simon-willison-3279749549",
+      "id": "simon-willison-7089176905",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -467,7 +533,7 @@
       "published_at": "2026-12-18T08:03:51+00:00"
     },
     {
-      "id": "openai-news-5281245409",
+      "id": "openai-news-5718057424",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -478,7 +544,7 @@
       "published_at": "2026-12-18T08:00:00+00:00"
     },
     {
-      "id": "openai-news-2657095195",
+      "id": "openai-news-4886231038",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -489,7 +555,7 @@
       "published_at": "2026-12-18T08:00:00+00:00"
     },
     {
-      "id": "leiphone-8487961715",
+      "id": "leiphone-7945854967",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -500,7 +566,7 @@
       "published_at": "2026-12-18T07:34:00+00:00"
     },
     {
-      "id": "simon-willison-6873303991",
+      "id": "simon-willison-2092864967",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -511,7 +577,7 @@
       "published_at": "2026-12-18T07:10:13+00:00"
     },
     {
-      "id": "leiphone-1359964868",
+      "id": "leiphone-8498331156",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -522,7 +588,7 @@
       "published_at": "2026-12-18T06:12:00+00:00"
     },
     {
-      "id": "leiphone-278416406",
+      "id": "leiphone-5162909520",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -533,7 +599,7 @@
       "published_at": "2026-12-18T06:10:00+00:00"
     },
     {
-      "id": "huggingface-8094784119",
+      "id": "huggingface-1266576773",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -544,7 +610,7 @@
       "published_at": "2026-12-18T05:00:13+00:00"
     },
     {
-      "id": "latent-space-1737506184",
+      "id": "latent-space-7021813099",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -555,7 +621,7 @@
       "published_at": "2026-12-18T03:39:31+00:00"
     },
     {
-      "id": "simon-willison-2414459901",
+      "id": "simon-willison-6865507603",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -566,7 +632,18 @@
       "published_at": "2026-12-18T00:27:27+00:00"
     },
     {
-      "id": "openai-news-1986676408",
+      "id": "openai-news-1488575933",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "From better models to faster inference with Etched",
+      "summary": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "published_at": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "openai-news-7721258683",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -577,7 +654,7 @@
       "published_at": "2026-12-18T00:00:00+00:00"
     },
     {
-      "id": "huggingface-3577155096",
+      "id": "huggingface-995308421",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -588,7 +665,7 @@
       "published_at": "2026-12-18T00:00:00+00:00"
     },
     {
-      "id": "github-ai-1367601920",
+      "id": "github-ai-5911431779",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -599,7 +676,7 @@
       "published_at": "2026-12-17T23:34:10+00:00"
     },
     {
-      "id": "thelec-2206223228",
+      "id": "thelec-2338111636",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -610,7 +687,7 @@
       "published_at": "2026-12-17T23:24:51+00:00"
     },
     {
-      "id": "thelec-4449381848",
+      "id": "thelec-6613487754",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -621,7 +698,7 @@
       "published_at": "2026-12-17T23:24:51+00:00"
     },
     {
-      "id": "thelec-2812053953",
+      "id": "thelec-3669654051",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -632,7 +709,7 @@
       "published_at": "2026-12-17T23:24:51+00:00"
     },
     {
-      "id": "thelec-4807541054",
+      "id": "thelec-2738943892",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -643,7 +720,7 @@
       "published_at": "2026-12-17T23:24:51+00:00"
     },
     {
-      "id": "thelec-2568974451",
+      "id": "thelec-41142041",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -654,7 +731,7 @@
       "published_at": "2026-12-17T23:24:51+00:00"
     },
     {
-      "id": "thelec-1090246147",
+      "id": "thelec-7494729954",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -665,7 +742,7 @@
       "published_at": "2026-12-17T23:24:51+00:00"
     },
     {
-      "id": "thelec-5420051432",
+      "id": "thelec-8708920010",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -676,7 +753,7 @@
       "published_at": "2026-12-17T23:24:51+00:00"
     },
     {
-      "id": "thelec-7225871427",
+      "id": "thelec-931575367",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -687,7 +764,7 @@
       "published_at": "2026-12-17T23:24:51+00:00"
     },
     {
-      "id": "thelec-6309786297",
+      "id": "thelec-2659728967",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -698,7 +775,7 @@
       "published_at": "2026-12-17T23:24:51+00:00"
     },
     {
-      "id": "thelec-9015310125",
+      "id": "thelec-1874509846",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -709,7 +786,7 @@
       "published_at": "2026-12-17T23:24:51+00:00"
     },
     {
-      "id": "thelec-6982777085",
+      "id": "thelec-4188521246",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -720,7 +797,7 @@
       "published_at": "2026-12-17T23:24:51+00:00"
     },
     {
-      "id": "thelec-8806969297",
+      "id": "thelec-8913193250",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -731,7 +808,7 @@
       "published_at": "2026-12-17T23:24:51+00:00"
     },
     {
-      "id": "thelec-6722883999",
+      "id": "thelec-5462964669",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -742,7 +819,7 @@
       "published_at": "2026-12-17T22:50:56+00:00"
     },
     {
-      "id": "thelec-657845564",
+      "id": "thelec-9256063568",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -753,7 +830,7 @@
       "published_at": "2026-12-17T22:50:56+00:00"
     },
     {
-      "id": "thelec-617738431",
+      "id": "thelec-4170976349",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -764,7 +841,7 @@
       "published_at": "2026-12-17T22:50:56+00:00"
     },
     {
-      "id": "thelec-3599129326",
+      "id": "thelec-2840099460",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -775,7 +852,7 @@
       "published_at": "2026-12-17T22:50:56+00:00"
     },
     {
-      "id": "thelec-5038783875",
+      "id": "thelec-1668572053",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -786,7 +863,7 @@
       "published_at": "2026-12-17T22:50:56+00:00"
     },
     {
-      "id": "thelec-3394387772",
+      "id": "thelec-7448048071",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -797,7 +874,7 @@
       "published_at": "2026-12-17T22:50:56+00:00"
     },
     {
-      "id": "thelec-5402781407",
+      "id": "thelec-9588861342",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -808,7 +885,7 @@
       "published_at": "2026-12-17T22:50:56+00:00"
     },
     {
-      "id": "thelec-3274590211",
+      "id": "thelec-9279623387",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -819,7 +896,7 @@
       "published_at": "2026-12-17T22:50:56+00:00"
     },
     {
-      "id": "thelec-2250553468",
+      "id": "thelec-6155624521",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -830,7 +907,7 @@
       "published_at": "2026-12-17T22:50:56+00:00"
     },
     {
-      "id": "simon-willison-7689869023",
+      "id": "simon-willison-1713882550",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -841,7 +918,7 @@
       "published_at": "2026-12-17T22:32:19+00:00"
     },
     {
-      "id": "simon-willison-7162777080",
+      "id": "simon-willison-4540678253",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -852,7 +929,7 @@
       "published_at": "2026-12-17T21:14:21+00:00"
     },
     {
-      "id": "aws-ml-2793333432",
+      "id": "aws-ml-7358749875",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -863,7 +940,7 @@
       "published_at": "2026-12-17T21:02:54+00:00"
     },
     {
-      "id": "huggingface-5146532991",
+      "id": "huggingface-7533070774",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -874,7 +951,7 @@
       "published_at": "2026-12-17T19:24:18+00:00"
     },
     {
-      "id": "aws-ml-7838285201",
+      "id": "aws-ml-7082897662",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -885,7 +962,7 @@
       "published_at": "2026-12-17T18:31:34+00:00"
     },
     {
-      "id": "aws-ml-8980426843",
+      "id": "aws-ml-8910792733",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -896,7 +973,7 @@
       "published_at": "2026-12-17T18:12:48+00:00"
     },
     {
-      "id": "huggingface-2069681656",
+      "id": "huggingface-7201628318",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -907,7 +984,7 @@
       "published_at": "2026-12-17T17:52:43+00:00"
     },
     {
-      "id": "nvidia-blog-8071211992",
+      "id": "nvidia-blog-8137269324",
       "source_id": "nvidia-blog",
       "source_name": "NVIDIA Blog",
       "category": "ai-products",
@@ -918,7 +995,7 @@
       "published_at": "2026-12-17T17:00:35+00:00"
     },
     {
-      "id": "openai-news-8456465769",
+      "id": "openai-news-4506882648",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -929,7 +1006,7 @@
       "published_at": "2026-12-17T17:00:00+00:00"
     },
     {
-      "id": "aws-ml-6820104361",
+      "id": "aws-ml-6668663617",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -940,7 +1017,7 @@
       "published_at": "2026-12-17T16:07:20+00:00"
     },
     {
-      "id": "aws-ml-5971071576",
+      "id": "aws-ml-8792630666",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -951,7 +1028,7 @@
       "published_at": "2026-12-17T16:07:06+00:00"
     },
     {
-      "id": "aws-ml-3706245802",
+      "id": "aws-ml-4848187186",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -962,7 +1039,7 @@
       "published_at": "2026-12-17T16:02:12+00:00"
     },
     {
-      "id": "leiphone-6314932724",
+      "id": "leiphone-4063536438",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -973,7 +1050,7 @@
       "published_at": "2026-12-17T15:57:00+00:00"
     },
     {
-      "id": "latent-space-1925758359",
+      "id": "latent-space-1578759319",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -984,7 +1061,7 @@
       "published_at": "2026-12-17T15:00:00+00:00"
     },
     {
-      "id": "latent-space-6363517945",
+      "id": "latent-space-4159522511",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -995,7 +1072,7 @@
       "published_at": "2026-12-17T14:07:52+00:00"
     },
     {
-      "id": "mistral-6412068949",
+      "id": "mistral-1616354798",
       "source_id": "mistral",
       "source_name": "Mistral AI",
       "category": "ai-models",
@@ -1006,7 +1083,7 @@
       "published_at": "2026-12-17T12:00:06+00:00"
     },
     {
-      "id": "leiphone-4040698504",
+      "id": "leiphone-7911646563",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -1017,7 +1094,7 @@
       "published_at": "2026-12-17T11:38:00+00:00"
     },
     {
-      "id": "leiphone-5541807416",
+      "id": "leiphone-9194817924",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -1028,7 +1105,7 @@
       "published_at": "2026-12-17T11:35:00+00:00"
     },
     {
-      "id": "leiphone-5515832734",
+      "id": "leiphone-7616951135",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -1039,7 +1116,7 @@
       "published_at": "2026-12-17T11:23:00+00:00"
     },
     {
-      "id": "leiphone-4218518745",
+      "id": "leiphone-6602172512",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -1050,7 +1127,7 @@
       "published_at": "2026-12-17T10:33:00+00:00"
     },
     {
-      "id": "leiphone-4940541297",
+      "id": "leiphone-7590062694",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -1061,7 +1138,7 @@
       "published_at": "2026-12-17T09:57:00+00:00"
     },
     {
-      "id": "mit-tech-review-504178324",
+      "id": "mit-tech-review-7256243560",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -1072,7 +1149,7 @@
       "published_at": "2026-12-17T09:40:09+00:00"
     },
     {
-      "id": "leiphone-4995517177",
+      "id": "leiphone-1613805977",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -1083,7 +1160,7 @@
       "published_at": "2026-12-17T09:11:00+00:00"
     },
     {
-      "id": "leiphone-6830431943",
+      "id": "leiphone-726067512",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -1094,7 +1171,7 @@
       "published_at": "2026-12-17T08:47:00+00:00"
     },
     {
-      "id": "latent-space-3976215945",
+      "id": "latent-space-793130659",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -1105,7 +1182,7 @@
       "published_at": "2026-12-17T08:45:17+00:00"
     },
     {
-      "id": "leiphone-2493264900",
+      "id": "leiphone-8647542574",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -1116,7 +1193,7 @@
       "published_at": "2026-12-17T08:16:00+00:00"
     },
     {
-      "id": "leiphone-6993880174",
+      "id": "leiphone-8571947789",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -1127,7 +1204,7 @@
       "published_at": "2026-12-17T08:16:00+00:00"
     },
     {
-      "id": "leiphone-8261300218",
+      "id": "leiphone-9435287341",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -1138,7 +1215,7 @@
       "published_at": "2026-12-17T07:55:00+00:00"
     },
     {
-      "id": "leiphone-7069509802",
+      "id": "leiphone-7663528236",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -1149,7 +1226,7 @@
       "published_at": "2026-12-17T07:45:00+00:00"
     },
     {
-      "id": "latent-space-7555393620",
+      "id": "latent-space-8993434038",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -1160,7 +1237,7 @@
       "published_at": "2026-12-17T02:22:56+00:00"
     },
     {
-      "id": "simon-willison-4570414799",
+      "id": "simon-willison-7416930771",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -1171,7 +1248,7 @@
       "published_at": "2026-12-17T01:02:01+00:00"
     },
     {
-      "id": "simon-willison-4260735608",
+      "id": "simon-willison-8394000130",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -1182,7 +1259,7 @@
       "published_at": "2026-12-17T00:42:42+00:00"
     },
     {
-      "id": "openai-news-9460603646",
+      "id": "openai-news-412866780",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -1193,7 +1270,7 @@
       "published_at": "2026-12-17T00:00:00+00:00"
     },
     {
-      "id": "huggingface-4635134564",
+      "id": "huggingface-4452390134",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -1204,7 +1281,7 @@
       "published_at": "2026-12-17T00:00:00+00:00"
     },
     {
-      "id": "huggingface-5058815827",
+      "id": "huggingface-331471182",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -1215,7 +1292,7 @@
       "published_at": "2026-12-17T00:00:00+00:00"
     },
     {
-      "id": "simon-willison-2564151579",
+      "id": "simon-willison-8462565837",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -1226,7 +1303,7 @@
       "published_at": "2026-12-16T23:54:15+00:00"
     },
     {
-      "id": "simon-willison-6539258212",
+      "id": "simon-willison-742725809",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -1237,7 +1314,7 @@
       "published_at": "2026-12-16T22:17:40+00:00"
     },
     {
-      "id": "google-research-6605683078",
+      "id": "google-research-3727135179",
       "source_id": "google-research",
       "source_name": "Google Research",
       "category": "ai-models",
@@ -1248,7 +1325,7 @@
       "published_at": "2026-12-16T21:50:44+00:00"
     },
     {
-      "id": "aws-ml-755116105",
+      "id": "aws-ml-8861840634",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -1259,7 +1336,7 @@
       "published_at": "2026-12-16T20:36:31+00:00"
     },
     {
-      "id": "google-deepmind-6768921324",
+      "id": "google-deepmind-2497321003",
       "source_id": "google-deepmind",
       "source_name": "Google DeepMind",
       "category": "ai-models",
@@ -1270,7 +1347,7 @@
       "published_at": "2026-12-16T20:03:38+00:00"
     },
     {
-      "id": "aws-ml-7391232771",
+      "id": "aws-ml-5895289674",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -1281,7 +1358,7 @@
       "published_at": "2026-12-16T19:53:32+00:00"
     },
     {
-      "id": "github-ai-7258215397",
+      "id": "github-ai-9961037668",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -1292,7 +1369,7 @@
       "published_at": "2026-12-16T17:31:44+00:00"
     },
     {
-      "id": "aws-ml-5177905631",
+      "id": "aws-ml-2062301300",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -1303,7 +1380,7 @@
       "published_at": "2026-12-16T16:43:51+00:00"
     },
     {
-      "id": "simon-willison-1202920858",
+      "id": "simon-willison-6040118205",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -1314,7 +1391,7 @@
       "published_at": "2026-12-16T16:35:00+00:00"
     },
     {
-      "id": "google-deepmind-3408609210",
+      "id": "google-deepmind-49948712",
       "source_id": "google-deepmind",
       "source_name": "Google DeepMind",
       "category": "ai-models",
@@ -1325,7 +1402,7 @@
       "published_at": "2026-12-16T16:00:35+00:00"
     },
     {
-      "id": "mit-tech-review-1414719510",
+      "id": "mit-tech-review-2042366958",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -1336,7 +1413,7 @@
       "published_at": "2026-12-16T14:00:00+00:00"
     },
     {
-      "id": "mit-tech-review-2395336434",
+      "id": "mit-tech-review-5161015797",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -1347,7 +1424,7 @@
       "published_at": "2026-12-16T13:30:00+00:00"
     },
     {
-      "id": "mit-tech-review-1939089000",
+      "id": "mit-tech-review-6498230668",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -1358,7 +1435,7 @@
       "published_at": "2026-12-16T13:00:00+00:00"
     },
     {
-      "id": "huggingface-2676089725",
+      "id": "huggingface-460299856",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -1369,7 +1446,7 @@
       "published_at": "2026-12-16T12:20:44+00:00"
     },
     {
-      "id": "simon-willison-5910466895",
+      "id": "simon-willison-1818479625",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -1380,7 +1457,7 @@
       "published_at": "2026-12-16T05:30:37+00:00"
     },
     {
-      "id": "latent-space-1782839884",
+      "id": "latent-space-1587548389",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -1391,7 +1468,7 @@
       "published_at": "2026-12-16T05:10:37+00:00"
     },
     {
-      "id": "openai-news-4207946325",
+      "id": "openai-news-1561944809",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -1402,7 +1479,7 @@
       "published_at": "2026-12-16T00:00:00+00:00"
     },
     {
-      "id": "openai-news-8929872393",
+      "id": "openai-news-7743353613",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -1413,7 +1490,7 @@
       "published_at": "2026-12-16T00:00:00+00:00"
     },
     {
-      "id": "huggingface-5382797444",
+      "id": "huggingface-6231582186",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -1424,7 +1501,7 @@
       "published_at": "2026-12-16T00:00:00+00:00"
     },
     {
-      "id": "simon-willison-8704681092",
+      "id": "simon-willison-2724861466",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -1433,83 +1510,6 @@
       "summary": "<p><strong><a href=\"https://datasette.io/videos/day-15-fly-sprites\">Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</a></strong></p>\n<a href=\"https://fly.io/\">Fly.io</a> released <a href=\"https://fly.io/blog/sprites-2/\">Sprites 2.0</a> today - the upgraded version of their Sprites sandboxing product, which I first wrote about <a href=\"https://simonwillison.net/2026/Jan/9/sprites-dev/\">back in January</a>.</p>\n<p>I've been looking for ways to add sandboxed code execution to <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, to support t...",
       "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
       "published_at": "2026-12-15T23:54:07+00:00"
-    },
-    {
-      "id": "simon-willison-5219317792",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0\">datasette-agent-sandbox-sprites 0.1a0</a></p>\n        <p>A new plugin for <a href=\"https://agent.datasette.io/\">Datasette Agent</a> that lets your agent sessions execute code in a sandbox powered by Fly's new <a href=\"https://fly.io/blog/sprites-2/\">Sprites 2.0</a>. See <a href=\"https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/\">today's video demo</a> for details.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette-agent\">datase...",
-      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "published_at": "2026-12-15T22:58:14+00:00"
-    },
-    {
-      "id": "simon-willison-8775427061",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "datasette-agent-sandbox 0.1a0",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-agent-sandbox/releases/tag/0.1a0\">datasette-agent-sandbox 0.1a0</a></p>\n        <p>An underlying abstraction that currently powers just <a href=\"https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/\">datasette-agent-sandbox-sprites</a>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a>, <a href=\"https://simonwillison.net/tags/sandboxing\">sandboxing</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
-      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-      "published_at": "2026-12-15T22:50:58+00:00"
-    },
-    {
-      "id": "simon-willison-3598363257",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "datasette-secrets 0.3a1",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-secrets/releases/tag/0.3a1\">datasette-secrets 0.3a1</a></p>\n        <p>This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your <code>internal.db</code> database.</p>\n<p>The new release fixes one minor bug and upgrades the UI.</p>\n<p><img alt=\"Not set (3) - then notes about adding SPRITES_API_KEY (for the Sprites 2 sandbox backend) and OPENAI_API_KEY with a link to their admin page.\" src=\"https://static.simonwillison.net/static/202...",
-      "link": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
-      "published_at": "2026-12-15T22:27:05+00:00"
-    },
-    {
-      "id": "latent-space-9692618657",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-      "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
-      "link": "https://latent.space/p/harbor/",
-      "published_at": "2026-12-15T21:51:03+00:00"
-    },
-    {
-      "id": "google-research-2745024363",
-      "source_id": "google-research",
-      "source_name": "Google Research",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-      "summary": "Algorithms & Theory",
-      "link": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
-      "published_at": "2026-12-15T20:59:00+00:00"
-    },
-    {
-      "id": "aws-ml-7273946777",
-      "source_id": "aws-ml",
-      "source_name": "AWS Machine Learning",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
-      "summary": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
-      "published_at": "2026-12-15T20:43:18+00:00"
-    },
-    {
-      "id": "aws-ml-410762116",
-      "source_id": "aws-ml",
-      "source_name": "AWS Machine Learning",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-      "summary": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
-      "published_at": "2026-12-15T19:38:01+00:00"
     }
   ]
 }
