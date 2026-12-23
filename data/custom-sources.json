@@ -1,11 +1,198 @@
 {
-  "generated_at": "2026-12-23T09:38:31.313647+00:00",
+  "generated_at": "2026-12-23T17:03:16.687078+00:00",
   "window_hours": 72,
   "source_count": 21,
-  "count": 123,
+  "count": 126,
   "items": [
     {
-      "id": "the-decoder-3255117215",
+      "id": "aws-ml-6863417769",
+      "source_id": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "category": "ai-products",
+      "module": "🛠️ 产品与工具",
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+      "published_at": "2026-12-23T16:21:50+00:00"
+    },
+    {
+      "id": "the-decoder-4192977908",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/google_music_tools.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control. Developers can use them to build apps like a digital music teacher or an interactive jazz trio. GemJam isn't an official Google product.</p>\n<p>The article <a href=\"https://th...",
+      "link": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+      "published_at": "2026-12-23T15:45:06+00:00"
+    },
+    {
+      "id": "google-research-9470046513",
+      "source_id": "google-research",
+      "source_name": "Google Research",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "summary": "General Science",
+      "link": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "published_at": "2026-12-23T15:21:10+00:00"
+    },
+    {
+      "id": "the-decoder-6738109080",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Coding agents can pause their own work to rewrite the software that runs them",
+      "summary": "<p><img alt=\"Illustration: Rennwagen mit Eiswürfel und digitalen Mustern, umgeben von Roboterarmen und Fahrzeugteilen.\" class=\"attachment-full size-full wp-post-image\" height=\"1071\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/boxbox-ai-agent-harness-improvement-nano-banana-pro.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1920\" /></p>\n<p>        With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it...",
+      "link": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+      "published_at": "2026-12-23T15:06:09+00:00"
+    },
+    {
+      "id": "latent-space-2256339984",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+      "link": "https://latent.space/p/openai-agentic-modes/",
+      "published_at": "2026-12-23T15:00:00+00:00"
+    },
+    {
+      "id": "the-decoder-1972710742",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/07/china_flag_visual-2.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agencies to use products from subsidized businesses.</p>\n<p>The article <a href=\"...",
+      "link": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+      "published_at": "2026-12-23T12:10:16+00:00"
+    },
+    {
+      "id": "the-decoder-9193765706",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"864\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/claude_agents_anthropic.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1536\" /></p>\n<p>        Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions. As AI systems get harder to monitor, METR says serious risks remain...",
+      "link": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+      "published_at": "2026-12-23T11:25:58+00:00"
+    },
+    {
+      "id": "simon-willison-6227900533",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Quoting Boris Cherny",
+      "summary": "<blockquote cite=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\"><p>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly <a href=\"https://www.youtube.com/watch?v=Ghu6Od2nCuA\">100%</a>, and I haven’t written a line by hand in over a year. [...]</p>\n<p>When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; the...",
+      "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "published_at": "2026-12-23T10:29:47+00:00"
+    },
+    {
+      "id": "leiphone-1524139486",
+      "source_id": "leiphone",
+      "source_name": "雷峰网",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "火山引擎 FORCE 观察：从好莱坞片场到中国农场，AI 落地的几笔经济账",
+      "summary": "<section><section><section><section><section style=\"text-align: center;\"><img class=\"rich_pages wxw-img js_insertlocalimg\" src=\"https://static.leiphone.com/uploads/new/images/20261223/6b2b9a96b372f.png?imageMogr2/quality/90\" style=\"width: 100%; background-color: transparent;\" type=\"block\" /></section><section><section></section></section><p style=\"text-align: justify; margin-bottom: 24px; line-height: 1.75em;\"><span><span style=\"letter-spacing: 0.5px;\">这两天，2026 火山引擎 FORCE 原动力大会上，火山引擎披露了一组数据，2026 年，平台上年消耗超过万亿 Token 的企业已超过 500 家，是上一年的 5 倍。</span></span></p><p style=\"text-align: justify; margi...",
+      "link": "https://www.leiphone.com/category/industrynews/0x00iT69rM6gUiTf.html",
+      "published_at": "2026-12-23T09:56:00+00:00"
+    },
+    {
+      "id": "thelec-9668637802",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Dukosi Expands Wireless BMS Technology Into ESS",
+      "summary": "UK fabless chipmaker Dukosi is expanding the application of its wireless battery management system (BMS) technology beyond electric vehicles (EVs) into energy storage systems (ESS).Dukosi said on Dec. 23 that it is collaborating with US battery maker A123 Systems and BMS specialist Nuvation Energy t",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16728",
+      "published_at": "2026-12-23T09:52:37+00:00"
+    },
+    {
+      "id": "thelec-3942064944",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "LS Eco Energy to Develop LSCV Into Advanced Manufacturing Hub",
+      "summary": "LSCV, the Vietnamese manufacturing subsidiary of LS Eco Energy, is expanding its artificial intelligence (AI) data center and rare earth metals businesses as it marks its 20th anniversary.LS Eco Energy said LSCV held its 20th anniversary ceremony on Dec. 22. LSCV primarily manufactures medium- and l",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16738",
+      "published_at": "2026-12-23T09:52:30+00:00"
+    },
+    {
+      "id": "thelec-1872490636",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Toray Advanced Materials Launches Three Industrial Nanofiltration Membranes",
+      "summary": "Toray Advanced Materials Korea said on Dec. 23 that it launched three industrial nanofiltration (NF) membranes: LXM for lithium recovery, HP3 for high-pressure applications and SRM2 for sulfate ion removal.LXM was jointly developed with Toray\\'s Global Environment Research Laboratories. It allows lit",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16739",
+      "published_at": "2026-12-23T09:52:28+00:00"
+    },
+    {
+      "id": "thelec-1968438101",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "LG Electronics Adds Heat Pump Production Line in Poland",
+      "summary": "LG Electronics is establishing a residential heat pump manufacturing hub in Poland. The company aims to build a localized heating, ventilation and air conditioning (HVAC) business structure in Europe, covering product development, manufacturing, sales and after-sales service.LG Electronics said it w",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16742",
+      "published_at": "2026-12-23T09:52:23+00:00"
+    },
+    {
+      "id": "thelec-168394346",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "EcoPro HN Makes First Honeycomb Catalyst Shipment to Micron",
+      "summary": "EcoPro HN has begun mass production of its next-generation honeycomb catalyst designed to reduce greenhouse gas emissions from semiconductor manufacturing processes. US chipmaker Micron is its first customer.EcoPro HN said on Dec. 23 that it had shipped the first batch of honeycomb catalysts produce",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16743",
+      "published_at": "2026-12-23T09:52:19+00:00"
+    },
+    {
+      "id": "leiphone-1451737748",
+      "source_id": "leiphone",
+      "source_name": "雷峰网",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "雪中送炭！京东宣布向追觅注资，俞浩：感谢东哥；3C跨境大卖被曝裁员，涉及研发营销等多个部门；小红书被曝即将上线众筹功能丨雷峰早报",
+      "summary": "<section></section><section><section><section><section><section><section><section></section><section><section style=\"text-align: center;\"><span style=\"font-size: 24px;\"><strong>要闻提示</strong></span></section><section><br /></section></section></section></section></section></section></section></section><p>1.雪中送炭！京东宣布向追觅注资，俞浩感谢刘强东：不辜负每一份信任</p><p>2.3C跨境大卖被曝裁员，涉及营销研发等多个部门！刚入职校招生也收到通知</p><p>3.小红书被曝即将上线众筹功能！首期招募科技硬件、独立游戏项目</p><p>4.微博CEO王高飞：Claude这家公司真是太坏了！</p><p>5.董明珠透露自己又批评人了：踢脚线取暖器卖断货“你们要负责任”</p><p>6.英特尔或拿下中国AI芯片大单！字节、阿里、腾讯承诺采购超200万颗</p><p>7.Anthropic给Claude划7条戒律：不得毁灭人类、不得非法夺权</p><p>8.三星电子下半年绩效奖...",
+      "link": "https://www.leiphone.com/category/zaobao/uJG3G51FekyGhwXa.html",
+      "published_at": "2026-12-23T09:37:00+00:00"
+    },
+    {
+      "id": "leiphone-9351211077",
+      "source_id": "leiphone",
+      "source_name": "雷峰网",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "盘点2026年国产大模型十大进展：月更迭代 加速创新",
+      "summary": "<p>2026年，人工智能技术加速演进，大模型正从知识问答走向复杂推理、多模态理解和智能体执行。从年初到年末，国产大模型产品几乎月月更新，技术创新不断涌现，模型能力和应用边界持续拓展。</p><p>&nbsp;</p><p>这一年，阿里巴巴（千问）、百度（文心）、字节跳动（豆包）、腾讯（混元）、小米（MiMo）等科技大厂，以及深度求索（DeepSeek）、月之暗面（Kimi）、智谱（GLM）、稀宇科技（MiniMax）等AI原生企业，纷纷推出新模型。从Kimi的万亿级模型架构创新、DeepSeek的长上下文效率优化，到通义千问的原生多模态能力、混元的视觉感知与电脑操作融合，再到文心5.5 Flash Preview在编程、3D建模、知识工作等领域的探索，以及小米MiMo在智能体强化学习上的进展，国产大模型在模型架构、推理效率、多模态理解和复杂任务执行等方向取得了一系列新突破。</p><p>&nbsp;</p><p>而2026年国产大模型的十大进展，也记录了这一年中国大模型技术创新的重要节点。</p><p style=\"text-align: center;\"><img src=\"https://static.leiphone.com/uploads/new/images/20261223/6b2b938f00b7f.png?imageView2/2/w/740\" />&nbs...",
+      "link": "https://www.leiphone.com/category/industrynews/DcelyTf7XUpk9XFl.html",
+      "published_at": "2026-12-23T09:26:00+00:00"
+    },
+    {
+      "id": "leiphone-4635895345",
+      "source_id": "leiphone",
+      "source_name": "雷峰网",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "独家丨港理港科硕博团队创业智能骨盆带，完成天使及天使+轮",
+      "summary": "<section style=\"margin-bottom: 16px;\"><span><img alt=\"图片\" class=\"rich_pages wxw-img\" src=\"https://static.leiphone.com/6a6c4981e5bcb.jpg?imageMogr2/quality/90\" /></span></section><section style=\"margin: 0px; padding: 0px; letter-spacing: 0.544px;\"><section><section><section style=\"margin: 3px auto 0px; padding: 0px; width: 482.156px; background-color: rgb(244, 244, 244);\"><section style=\"text-align: center;\"><img class=\"rich_pages wxw-img\" src=\"https://static.leiphone.com/uploads/new/images/20261223/6b2b91c023068.png?imageMogr2/quality/90\" /></section><section style=\"margin: 0px 0px 24px; pa...",
+      "link": "https://www.leiphone.com/category/weiwu/llK5AuC4svdpzsXQ.html",
+      "published_at": "2026-12-23T09:19:00+00:00"
+    },
+    {
+      "id": "the-decoder-5575574433",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -16,7 +203,29 @@
       "published_at": "2026-12-23T08:35:56+00:00"
     },
     {
-      "id": "latent-space-6905342174",
+      "id": "leiphone-615716335",
+      "source_id": "leiphone",
+      "source_name": "雷峰网",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "summary": "<p>12 月 21 日，OpenAI 发布 GPT-Ada，从芯片设计到整机建模，前沿大模型正加速走向工业研发。随着 AI 自主设计能力不断增强，如何快速、准确地验证设计方案在真实物理环境中的表现，正成为工业 AI 发展的关键命题。</p><p><strong>早在 2024 年，TensorWorld 物原科技创始团队在行业共识形成之前，就已经开始探索这一底层方向，试图让 AI 对物理规律的理解成为一种能够跨领域复用的基础能力。</strong>12 月 23 日，历经这条长期技术主线的沉淀，物原科技正式发布<strong>通用物理基础模型 TensorAxiom，把“物理直觉能不能被预训练”从一个猜想做成了可验证的 Scaling Law。</strong></p><p>据物原科技披露，TensorAxiom 已在 <strong>12 个领域的 30 项仿真任务中达到工业级精度，仿真速度可达传统数值求解器的约 1,000 倍。</strong> 在与 GPT Astra 协同开展的 10 项工程设计任务中，每项任务均在 20 分钟内完成闭环优化。团队还开展了实物对照实验，检验 AI 优化设计在真实世界中的表现。</p><p><strong>一、从八类物理公理出发，一个基础模型跨越多个物理领域</strong></p><p>物理仿真是现代工业研发的重要基础设施。从飞机设...",
+      "link": "https://www.leiphone.com/category/industrynews/SnglVzdmhInusNy0.html",
+      "published_at": "2026-12-23T07:49:00+00:00"
+    },
+    {
+      "id": "leiphone-6930836827",
+      "source_id": "leiphone",
+      "source_name": "雷峰网",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "迈特芯余浩：端侧跑大模型，主控芯片还缺什么？| GAIR 2026",
+      "summary": "<p style=\"text-align: left; margin: 0px 16px; line-height: 1.75em; display: block;\"></p><p style=\"margin: 0px 16px; line-height: 1.75em; display: block;\"><span style=\"font-size: 15px; font-family: Arial, Helvetica, sans-serif;\">2026年12月18日，由雷峰网、AI科技评论主办的「第九届GAIR全球人工智能与机器人大会」在深圳前海开幕。</span></p><section><p style=\"text-align: justify; margin: 16px 16px 24px; line-height: 1.75em;\"><span><span style=\"font-size: 15px; font-family: Arial, Helvetica, sans-serif;\">当天下午，几位教授刚在主论坛上聊完如何当好企业的首席科学家，迈特芯科技创始人、南方科技大学深港微电子学院创院副院长余浩接过话题，讲起了自己创业做</span></span><span style=\"font-size: 15px; font-family: Arial, H...",
+      "link": "https://www.leiphone.com/category/chips/XBd5WjGJVnw7KWyG.html",
+      "published_at": "2026-12-23T07:48:00+00:00"
+    },
+    {
+      "id": "latent-space-1205883852",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -27,7 +236,7 @@
       "published_at": "2026-12-23T07:44:11+00:00"
     },
     {
-      "id": "leiphone-3777815421",
+      "id": "leiphone-8510695569",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -38,7 +247,7 @@
       "published_at": "2026-12-23T06:37:00+00:00"
     },
     {
-      "id": "leiphone-1826720782",
+      "id": "leiphone-6855046695",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -49,7 +258,7 @@
       "published_at": "2026-12-23T05:00:00+00:00"
     },
     {
-      "id": "leiphone-2275454443",
+      "id": "leiphone-8373191626",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -60,7 +269,7 @@
       "published_at": "2026-12-23T04:23:00+00:00"
     },
     {
-      "id": "leiphone-5864337963",
+      "id": "leiphone-4527811280",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -71,7 +280,7 @@
       "published_at": "2026-12-23T04:23:00+00:00"
     },
     {
-      "id": "leiphone-9228635040",
+      "id": "leiphone-9583805715",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -82,7 +291,7 @@
       "published_at": "2026-12-23T03:49:00+00:00"
     },
     {
-      "id": "leiphone-2701639641",
+      "id": "leiphone-3670075503",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -93,7 +302,7 @@
       "published_at": "2026-12-23T03:27:00+00:00"
     },
     {
-      "id": "leiphone-6130882401",
+      "id": "leiphone-8270473842",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -104,7 +313,7 @@
       "published_at": "2026-12-23T03:08:00+00:00"
     },
     {
-      "id": "thelec-6019805337",
+      "id": "thelec-107003202",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -115,7 +324,7 @@
       "published_at": "2026-12-23T01:10:07+00:00"
     },
     {
-      "id": "thelec-6880913637",
+      "id": "thelec-1063876846",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -126,7 +335,7 @@
       "published_at": "2026-12-23T01:10:07+00:00"
     },
     {
-      "id": "thelec-3797636287",
+      "id": "thelec-6085646302",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -137,7 +346,7 @@
       "published_at": "2026-12-23T01:10:04+00:00"
     },
     {
-      "id": "thelec-9353327322",
+      "id": "thelec-7460399645",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -148,7 +357,7 @@
       "published_at": "2026-12-23T01:10:03+00:00"
     },
     {
-      "id": "thelec-1966028358",
+      "id": "thelec-4856896002",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -159,7 +368,7 @@
       "published_at": "2026-12-23T01:10:02+00:00"
     },
     {
-      "id": "simon-willison-1190544978",
+      "id": "simon-willison-3830073154",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -170,7 +379,7 @@
       "published_at": "2026-12-22T23:58:27+00:00"
     },
     {
-      "id": "simon-willison-8417369314",
+      "id": "simon-willison-4300391245",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -181,7 +390,7 @@
       "published_at": "2026-12-22T23:57:20+00:00"
     },
     {
-      "id": "simon-willison-4107509617",
+      "id": "simon-willison-2198812411",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -192,7 +401,7 @@
       "published_at": "2026-12-22T23:53:09+00:00"
     },
     {
-      "id": "simon-willison-8618350655",
+      "id": "simon-willison-8541924312",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -203,7 +412,7 @@
       "published_at": "2026-12-22T23:49:26+00:00"
     },
     {
-      "id": "aws-ml-1248380778",
+      "id": "aws-ml-6145091425",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -214,7 +423,7 @@
       "published_at": "2026-12-22T23:26:22+00:00"
     },
     {
-      "id": "aws-ml-861087237",
+      "id": "aws-ml-5672098755",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -225,7 +434,7 @@
       "published_at": "2026-12-22T23:03:22+00:00"
     },
     {
-      "id": "aws-ml-9441317831",
+      "id": "aws-ml-8328054094",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -236,7 +445,7 @@
       "published_at": "2026-12-22T22:45:37+00:00"
     },
     {
-      "id": "thelec-7049730628",
+      "id": "thelec-7727029327",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -247,7 +456,7 @@
       "published_at": "2026-12-22T22:42:49+00:00"
     },
     {
-      "id": "thelec-9597500213",
+      "id": "thelec-5040852940",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -258,7 +467,7 @@
       "published_at": "2026-12-22T22:42:48+00:00"
     },
     {
-      "id": "thelec-2943173815",
+      "id": "thelec-5085504208",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -269,7 +478,7 @@
       "published_at": "2026-12-22T22:42:46+00:00"
     },
     {
-      "id": "thelec-5175259347",
+      "id": "thelec-8894005437",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -280,7 +489,7 @@
       "published_at": "2026-12-22T22:42:44+00:00"
     },
     {
-      "id": "thelec-5783626282",
+      "id": "thelec-8285294846",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -291,7 +500,7 @@
       "published_at": "2026-12-22T22:42:39+00:00"
     },
     {
-      "id": "thelec-8899758616",
+      "id": "thelec-8254290755",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -302,7 +511,7 @@
       "published_at": "2026-12-22T22:42:32+00:00"
     },
     {
-      "id": "thelec-4154415250",
+      "id": "thelec-9786439069",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -313,7 +522,7 @@
       "published_at": "2026-12-22T22:41:47+00:00"
     },
     {
-      "id": "thelec-4558619381",
+      "id": "thelec-6663210266",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -324,7 +533,7 @@
       "published_at": "2026-12-22T22:41:33+00:00"
     },
     {
-      "id": "thelec-8401352207",
+      "id": "thelec-4900376790",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -335,7 +544,7 @@
       "published_at": "2026-12-22T22:41:25+00:00"
     },
     {
-      "id": "aws-ml-6081782039",
+      "id": "aws-ml-6007130752",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -346,7 +555,7 @@
       "published_at": "2026-12-22T21:40:14+00:00"
     },
     {
-      "id": "aws-ml-8237017889",
+      "id": "aws-ml-9155878153",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -357,7 +566,7 @@
       "published_at": "2026-12-22T19:42:53+00:00"
     },
     {
-      "id": "aws-ml-6226234385",
+      "id": "aws-ml-9812308512",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -368,7 +577,7 @@
       "published_at": "2026-12-22T19:38:45+00:00"
     },
     {
-      "id": "the-decoder-1686537468",
+      "id": "the-decoder-287240852",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -379,7 +588,7 @@
       "published_at": "2026-12-22T19:33:21+00:00"
     },
     {
-      "id": "the-decoder-5213094431",
+      "id": "the-decoder-3623193418",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -390,7 +599,7 @@
       "published_at": "2026-12-22T19:28:55+00:00"
     },
     {
-      "id": "the-decoder-2426159384",
+      "id": "the-decoder-4330338559",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -401,7 +610,7 @@
       "published_at": "2026-12-22T19:11:10+00:00"
     },
     {
-      "id": "openai-news-1227071026",
+      "id": "openai-news-4179597284",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -412,7 +621,7 @@
       "published_at": "2026-12-22T19:00:00+00:00"
     },
     {
-      "id": "aws-ml-8982883108",
+      "id": "aws-ml-3595237999",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -423,7 +632,7 @@
       "published_at": "2026-12-22T16:48:34+00:00"
     },
     {
-      "id": "github-ai-6655256831",
+      "id": "github-ai-8662909746",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -434,7 +643,7 @@
       "published_at": "2026-12-22T16:00:00+00:00"
     },
     {
-      "id": "google-research-3996036455",
+      "id": "google-research-4193514955",
       "source_id": "google-research",
       "source_name": "Google Research",
       "category": "ai-models",
@@ -445,7 +654,7 @@
       "published_at": "2026-12-22T15:57:40+00:00"
     },
     {
-      "id": "the-decoder-9852475193",
+      "id": "the-decoder-5152769554",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -456,7 +665,7 @@
       "published_at": "2026-12-22T14:47:18+00:00"
     },
     {
-      "id": "the-decoder-1592276718",
+      "id": "the-decoder-8769913637",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -467,18 +676,7 @@
       "published_at": "2026-12-22T14:16:48+00:00"
     },
     {
-      "id": "the-decoder-1408730731",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1152\" src=\"https://the-decoder.com/wp-content/uploads/2026/06/kimi_logo.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"2048\" /></p>\n<p>        Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model. Moonshot plans to charge just $0.30 per million input tokens, but Flash generates an average of 277,000 output tokens per task, eating into much of that cost advantage.</p>\n<p>The article <a href=\"https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmar...",
-      "link": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
-      "published_at": "2026-12-22T14:12:59+00:00"
-    },
-    {
-      "id": "google-deepmind-9956845179",
+      "id": "google-deepmind-8156918629",
       "source_id": "google-deepmind",
       "source_name": "Google DeepMind",
       "category": "ai-models",
@@ -489,7 +687,7 @@
       "published_at": "2026-12-22T14:02:46+00:00"
     },
     {
-      "id": "leiphone-5359129760",
+      "id": "leiphone-6008019880",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -500,7 +698,7 @@
       "published_at": "2026-12-22T13:35:00+00:00"
     },
     {
-      "id": "thelec-1441837519",
+      "id": "thelec-7091782626",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -511,7 +709,7 @@
       "published_at": "2026-12-22T12:40:52+00:00"
     },
     {
-      "id": "thelec-2333182086",
+      "id": "thelec-9696445190",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -522,7 +720,7 @@
       "published_at": "2026-12-22T12:40:52+00:00"
     },
     {
-      "id": "thelec-8266409244",
+      "id": "thelec-5515279926",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -533,7 +731,7 @@
       "published_at": "2026-12-22T12:40:52+00:00"
     },
     {
-      "id": "mistral-8838201870",
+      "id": "mistral-6310176136",
       "source_id": "mistral",
       "source_name": "Mistral AI",
       "category": "ai-models",
@@ -544,7 +742,7 @@
       "published_at": "2026-12-22T12:00:42+00:00"
     },
     {
-      "id": "openai-news-9518054",
+      "id": "openai-news-8146676126",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -555,18 +753,7 @@
       "published_at": "2026-12-22T12:00:00+00:00"
     },
     {
-      "id": "the-decoder-710405420",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1440\" src=\"https://the-decoder.com/wp-content/uploads/2024/11/Claude-Prompt-Optimization-title-scaled.webp\" style=\"height: auto; margin-bottom: 10px;\" width=\"2560\" /></p>\n<p>        Anthropic has published a guide to Claude Opus 5.6, which runs more tests than its predecessor and ends up wasting time on small tasks. Rules in CLAUDE.md and time targets can help keep that behavior in check. For large teams of AI agents, Anthropic's most expensive model, Claude Fable 5.2, remains the top pick.</p>\n<p>The article <a href=\"ht...",
-      "link": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
-      "published_at": "2026-12-22T11:47:55+00:00"
-    },
-    {
-      "id": "leiphone-1746687094",
+      "id": "leiphone-9219085894",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -577,7 +764,7 @@
       "published_at": "2026-12-22T11:20:00+00:00"
     },
     {
-      "id": "leiphone-5222544215",
+      "id": "leiphone-7940556336",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -588,7 +775,7 @@
       "published_at": "2026-12-22T10:55:00+00:00"
     },
     {
-      "id": "mit-tech-review-4724408988",
+      "id": "mit-tech-review-589480170",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -599,18 +786,7 @@
       "published_at": "2026-12-22T10:00:00+00:00"
     },
     {
-      "id": "the-decoder-9556415513",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/cherny_anthropc_head.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can now do as much work as 10 to 100 engineers did just a few years ago. The limiting factor is no longer code, he says, but imagination.</p>\n<p>The a...",
-      "link": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
-      "published_at": "2026-12-22T09:40:04+00:00"
-    },
-    {
-      "id": "leiphone-1385843254",
+      "id": "leiphone-3779399448",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -621,7 +797,7 @@
       "published_at": "2026-12-22T09:14:00+00:00"
     },
     {
-      "id": "leiphone-5992629614",
+      "id": "leiphone-8578796879",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -632,7 +808,7 @@
       "published_at": "2026-12-22T09:12:00+00:00"
     },
     {
-      "id": "leiphone-4105933634",
+      "id": "leiphone-5346221440",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -643,7 +819,7 @@
       "published_at": "2026-12-22T09:07:00+00:00"
     },
     {
-      "id": "leiphone-2918663569",
+      "id": "leiphone-1390463273",
       "source_id": "leiphone",
       "source_name": "雷峰网",
       "category": "industry",
@@ -654,18 +830,7 @@
       "published_at": "2026-12-22T08:46:00+00:00"
     },
     {
-      "id": "the-decoder-9339604814",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Around 9,100 malicious skills trick AI agents into installing malware",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/11/cybersecurity_data_leak.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after your browser passwords, cookies, and crypto wallet data. The platform's security ch...",
-      "link": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
-      "published_at": "2026-12-22T08:32:23+00:00"
-    },
-    {
-      "id": "thelec-6759549570",
+      "id": "thelec-7037846518",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -676,7 +841,7 @@
       "published_at": "2026-12-22T08:26:07+00:00"
     },
     {
-      "id": "thelec-9195278354",
+      "id": "thelec-3914433085",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -687,7 +852,7 @@
       "published_at": "2026-12-22T08:26:07+00:00"
     },
     {
-      "id": "thelec-755395492",
+      "id": "thelec-9815856355",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -698,7 +863,7 @@
       "published_at": "2026-12-22T08:26:07+00:00"
     },
     {
-      "id": "thelec-1021160755",
+      "id": "thelec-5963400832",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -709,7 +874,7 @@
       "published_at": "2026-12-22T08:26:07+00:00"
     },
     {
-      "id": "thelec-4628499486",
+      "id": "thelec-7970978545",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -720,7 +885,7 @@
       "published_at": "2026-12-22T08:26:07+00:00"
     },
     {
-      "id": "thelec-8425589074",
+      "id": "thelec-4536748269",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -731,7 +896,7 @@
       "published_at": "2026-12-22T08:26:07+00:00"
     },
     {
-      "id": "thelec-7799051015",
+      "id": "thelec-9075019809",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -742,7 +907,7 @@
       "published_at": "2026-12-22T08:26:07+00:00"
     },
     {
-      "id": "thelec-8596079113",
+      "id": "thelec-3663109099",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -753,7 +918,7 @@
       "published_at": "2026-12-22T08:26:07+00:00"
     },
     {
-      "id": "thelec-7862655269",
+      "id": "thelec-9510191819",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -764,7 +929,7 @@
       "published_at": "2026-12-22T08:26:07+00:00"
     },
     {
-      "id": "thelec-3665577731",
+      "id": "thelec-2447795231",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -775,7 +940,7 @@
       "published_at": "2026-12-22T08:26:07+00:00"
     },
     {
-      "id": "thelec-7286784628",
+      "id": "thelec-1271799317",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -786,7 +951,7 @@
       "published_at": "2026-12-22T08:26:07+00:00"
     },
     {
-      "id": "thelec-4235158646",
+      "id": "thelec-9748306254",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -797,7 +962,7 @@
       "published_at": "2026-12-22T08:26:07+00:00"
     },
     {
-      "id": "thelec-9663024451",
+      "id": "thelec-7710331580",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -808,7 +973,7 @@
       "published_at": "2026-12-22T08:26:07+00:00"
     },
     {
-      "id": "thelec-7912115236",
+      "id": "thelec-5677368364",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -819,7 +984,7 @@
       "published_at": "2026-12-22T08:26:07+00:00"
     },
     {
-      "id": "thelec-891000837",
+      "id": "thelec-4358638280",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -830,18 +995,7 @@
       "published_at": "2026-12-22T08:26:07+00:00"
     },
     {
-      "id": "leiphone-231114429",
-      "source_id": "leiphone",
-      "source_name": "雷峰网",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇",
-      "summary": "<p><img src=\"https://static.leiphone.com/uploads/new/images/20261222/6b2a2d922d9ab.jpg?imageMogr2/quality/90\" /></p><p>赵云峰：谢谢主持人的介绍，也感谢本次活动的邀请。我非常荣幸能和五位技术大牛坐在一起，这是非常难得的学习机会。我是机器之心创始人赵云峰。</p><p>我们本场圆桌的主题叫“大模型巨头躬身入局：具身基座的挑战与机遇”。各位都是一线的技术负责人，我们有请各位先做一个简短的自我介绍，并讲一下我们最近在关注什么样的技术问题。那我们先从文总这边开始。</p><p>文石磊：我来自章鱼动力，主要负责公司 AI 平台相关的开发工作。在章鱼动力，我们主要关注两个方向：第一是灵巧手硬件，目前业内既有直驱方案，也有绳驱方案，我们主要关注绳驱方向；第二是灵巧操作的模型能力。</p><p>朱政：我是来自极佳视界的朱政。极佳世界成立于2023年，是国内最早一批开始做世界模型的创业公司之一。</p><p>过去3年时间里，我们发布了一系列世界模型产品，覆盖了自动驾驶、具身智能以及内容创作领域。</p><p>最近大家应该也关注到了，语言模型跟物理模型有越来越融合的趋势。包括一些语言模型的原生公司、大厂，还有物理AI的创业公司，现在都在探讨这种融合路线。我觉得这对行业来讲是一件好...",
-      "link": "https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html",
-      "published_at": "2026-12-22T08:14:00+00:00"
-    },
-    {
-      "id": "thelec-6902679694",
+      "id": "thelec-923213124",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -852,7 +1006,7 @@
       "published_at": "2026-12-22T08:04:45+00:00"
     },
     {
-      "id": "thelec-5600309076",
+      "id": "thelec-2987758943",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -863,7 +1017,7 @@
       "published_at": "2026-12-22T08:04:45+00:00"
     },
     {
-      "id": "thelec-5251970020",
+      "id": "thelec-5657900325",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -874,7 +1028,7 @@
       "published_at": "2026-12-22T08:04:45+00:00"
     },
     {
-      "id": "thelec-6695573459",
+      "id": "thelec-691136615",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -885,7 +1039,7 @@
       "published_at": "2026-12-22T08:04:45+00:00"
     },
     {
-      "id": "thelec-5132413609",
+      "id": "thelec-1505658426",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -896,62 +1050,7 @@
       "published_at": "2026-12-22T08:04:45+00:00"
     },
     {
-      "id": "leiphone-5065131688",
-      "source_id": "leiphone",
-      "source_name": "雷峰网",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "专题圆桌：打破舱驾体验边界，加速整车智能爆发",
-      "summary": "<p><img src=\"https://static.leiphone.com/uploads/new/images/20261222/6b2a27a2d604e.jpg?imageMogr2/quality/90\" /></p><p><img src=\"https://static.leiphone.com/uploads/new/images/20261222/6b2a27ea85ab9.jpg?imageMogr2/quality/90\" /></p><p>寰球汽车集团董事长兼CEO 吴迎秋</p><p><strong>吴迎秋：</strong>非常高兴也非常荣幸能有这个机会向各位学习。关于汽车智能化、关于AI技术，我绝对是个门外汉。所以从昨天到今天，我真的是在认真学习。</p><p>首先，还是要感谢地平线，感谢余凯博士给了我这样一次学习的机会。我是个汽车人，过去习惯用很传统的方式来思考问题。但经过这两天的不断学习，我更加迫切地感觉到：汽车变了。</p><p>地平线作为一家智能科技公司或者说是AI公司，都给我们带来了一些全新的东西。</p><p>所以我总体的感受：首先，这个赛道现在发展非常快。这是第一个字“快”。快到什么程度？过去一些只是概念的东西，今天慢慢都实现了。我记得在五六年前，汽车领域里面经常有人问我说：“未来的汽车是什么样？”汽车人都在问这个问题。当时我们讨...",
-      "link": "https://www.leiphone.com/category/transportation/EGamxwzud7CvVruP.html",
-      "published_at": "2026-12-22T07:57:00+00:00"
-    },
-    {
-      "id": "leiphone-5248937622",
-      "source_id": "leiphone",
-      "source_name": "雷峰网",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "专题圆桌：从「尝鲜」到「常用」，智驾普惠破局之道",
-      "summary": "<p><img src=\"https://static.leiphone.com/uploads/new/images/20261222/6b2a261d289b0.jpg?imageMogr2/quality/90\" /></p><p>主持人：今天下午聊了很多技术的细节，但是技术的价值终究要回到真实的出行里。现在智能驾驶早就过了少数人尝鲜的阶段，更多的是要让它进入大众出行的市场，让更多的车主用得起、用得顺手，更用得安心。这绝对不是单一环节的突破，需要的是产业上下的携手破局。</p><p>所以接下来，进入今天下午的第一场圆桌对话：从“尝鲜”到“常用”，智驾普惠破局之道。这场圆桌我们特别邀请到了太平洋网络集团高级副总裁、深海TALK主理人申立先生担任主持人，同台交流的6位嘉宾汇聚了整车车企以及头部的产业伙伴。他们分别是：北汽研究总院院长助理冯硕先生，长城汽车智能平台开发中心副总经理马圣策先生，法雷奥中国总裁周松先生，采埃孚电子与高级驾驶辅助系统事业部亚太区副总裁李艳芳女士，立讯智能驾驶产品线副总经理蔡景洋先生，以及地平线总裁朱威先生。接下来，掌声有请各位嘉宾登台分享，有请。</p><p>申立：其实这是我第2次参加地平线的生态大会了。上午余凯博士的分享虽然照惯例超时了，差不多讲了2个小时，但我觉得信息量非常大。尤其是后面关于具身智能的板块，含金量非常高。因为我们太平洋集团旗下有两...",
-      "link": "https://www.leiphone.com/category/transportation/lTX9hay4bOcrCxQx.html",
-      "published_at": "2026-12-22T07:31:00+00:00"
-    },
-    {
-      "id": "leiphone-4982997349",
-      "source_id": "leiphone",
-      "source_name": "雷峰网",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "专题圆桌：产业生态携手，共探具身量产路径",
-      "summary": "<p><img src=\"https://static.leiphone.com/uploads/new/images/20261222/6b2a1f01dac61.png?imageMogr2/quality/90\" /></p><p>骆轶航：这场圆桌谈量产。两天前我在深圳的一家手机公司，他们最近也在探讨要拥抱 AI，包括推出了一些很有意思的、类似于“机器人手机”的功能。</p><p>这家公司开了个内部研讨会，聊到他们的一些尝试，也聊到了现在的机器人公司。显而易见，他们有一个抱怨或看法：我们搞手机制造业这么多年了，在你们看来，机器人的制造根本就不叫“造东西”。而且他们平等地认为，所有的具身公司、所有的机器人公司都是这个样子。</p><p>今天我没有立场去评判他们说得对还是不对，但我觉得我们今天的讨论，就是试图给这件事一个答案、一个回应：到底具身量产应该做什么？</p><p>我们还是每个人用一句话介绍一下自己和自己在做的事情，以及最关键的点是什么。</p><p><img src=\"https://static.leiphone.com/uploads/new/images/20261222/6b2a1f6e7e1e8.png?imageMogr2/quality/90\" /></p><p>本末科技联合创始人兼总裁 刘许洋</p><p>刘许洋：大家好，我是本末科技刘许洋。本末科...",
-      "link": "https://www.leiphone.com/category/transportation/AjJsGNKctFo84CNd.html",
-      "published_at": "2026-12-22T07:25:00+00:00"
-    },
-    {
-      "id": "leiphone-7542900830",
-      "source_id": "leiphone",
-      "source_name": "雷峰网",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "从数字化到人工智能，大米和小米创新实践走向国际课堂",
-      "summary": "<p>“全球的商学院和学生都有机会从大米和小米的商业模式与洞见中学习。”近日，以中国特殊需要儿童康复服务企业大米和小米为研究对象的三篇系列商业教学案例，由加拿大毅伟商学院（Ivey Business School）旗下出版机构Ivey Publishing 正式出版。</p><p>系列案例由昆山杜克大学与加拿大毅伟商学院（Ivey Business School）联合开发。研究团队对大米和小米的发展历程、业务模式、技术创新及组织管理进行了多次访谈与调研，围绕企业数字化转型、大语言模型投资决策以及人工智能驱动的战略变革三个阶段，探讨一家中国康复服务企业如何通过技术创新与组织变革，探索兼顾商业可持续性与社会价值的发展路径，为全球商学院师生提供来自中国特殊需要儿童康复行业的商业研究与教学素材。</p><p><strong>从数字化到人工智能，解码社会企业发展路径</strong></p><p>专业人才短缺、服务资源分布不均，如何在扩大服务规模的同时保障专业质量，是儿童康复行业面临的共性课题，也是此次系列案例研究的切入点。</p><p>此次出版的系列案例聚焦数字化如何推动社会企业规模化发展、社会企业如何在人工智能技术中作出战略投资决策，以及人工智能驱动下的商业模式与组织变革，呈现大米和小米在不同发展阶段的探索与实践。</p><p>过去，一线康复师需要通过纸笔记录儿童的课堂表现，督导则...",
-      "link": "https://www.leiphone.com/category/industrynews/SBcJhnEa7ZH63Hvc.html",
-      "published_at": "2026-12-22T07:16:00+00:00"
-    },
-    {
-      "id": "leiphone-3267695442",
-      "source_id": "leiphone",
-      "source_name": "雷峰网",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "想用AI先领福利！支付宝上线AI福利社，每天还有三场限时抢购",
-      "summary": "<p>想试试AI视频、AI编程，或者用AI帮忙处理PPT，又担心会员太贵、买了不合适？现在可以先领一波优惠再决定了。</p><p>12月22日，支付宝上线「AI福利社」，联合HappyWan、千问AI、Kimi、智谱、Tripo、七牛云、蚂蚁MaaS等首批AI厂商，为用户带来AI视频与3D内容创作、AI编程、AI办公等领域的产品优惠，涵盖免费体验、首购优惠和限时福利。</p><p>即日起至12月28日，用户上支付宝搜索「AI福利社」，即可领取不同品牌推出的优惠权益。例如，智谱提供7天免费体验卡，Kimi推出「充1元加赠15元」的模型调用优惠，让用户以更低成本体验AI产品和服务。活动期间，每天还有三场限时抢购机会，部分商品将在商家优惠基础上叠加支付宝补贴。</p><p><img src=\"https://static.leiphone.com/uploads/new/images/20261222/6b2a1e46d5b1a.jpg?imageMogr2/quality/90\" /></p><p>如今，AI工具越来越多，普通用户接触AI的机会也越来越多。面对不同品牌、不同功能和不同收费模式，用户往往会遇到一个实际问题：哪个工具适合自己？付费之后到底好不好用？</p><p>AI福利社希望通过集中展示不同AI品牌的产品和优惠权益，覆盖多种AI产品和服务场景，用户可以根据自己的使用需...",
-      "link": "https://www.leiphone.com/category/industrynews/okbKGz1j6Cj1iO3J.html",
-      "published_at": "2026-12-22T06:52:00+00:00"
-    },
-    {
-      "id": "latent-space-3478074912",
+      "id": "latent-space-9874322567",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -962,7 +1061,7 @@
       "published_at": "2026-12-22T03:18:21+00:00"
     },
     {
-      "id": "openai-news-5429358622",
+      "id": "openai-news-4576059314",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -973,7 +1072,7 @@
       "published_at": "2026-12-22T00:00:00+00:00"
     },
     {
-      "id": "simon-willison-6324896284",
+      "id": "simon-willison-7930245904",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -984,7 +1083,7 @@
       "published_at": "2026-12-21T23:59:32+00:00"
     },
     {
-      "id": "thelec-2131086763",
+      "id": "thelec-2070542798",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -995,7 +1094,7 @@
       "published_at": "2026-12-21T23:49:00+00:00"
     },
     {
-      "id": "thelec-1936105343",
+      "id": "thelec-4490184279",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1006,7 +1105,7 @@
       "published_at": "2026-12-21T23:49:00+00:00"
     },
     {
-      "id": "thelec-4160429654",
+      "id": "thelec-7226306312",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -1017,29 +1116,7 @@
       "published_at": "2026-12-21T23:47:56+00:00"
     },
     {
-      "id": "thelec-3286013744",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Kolon Benit Launches AI-Powered Smart Home Service",
-      "summary": "Kolon Benit said on Dec. 21 that it had launched an intelligent artificial intelligence of things (AIoT) service incorporating an AI agent and would deploy it on Smart Haneulchae, the smart home platform for Kolon Haneulchae apartments. The service will initially be introduced at selected Kolon Hane",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16638",
-      "published_at": "2026-12-21T23:47:56+00:00"
-    },
-    {
-      "id": "thelec-2040554040",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Security Industry Cautious on Y2K-Scale PQC Boom",
-      "summary": "Optimistic forecasts suggest the transition to post-quantum cryptography (PQC) could generate a business boom comparable to that of Y2K, but the cybersecurity industry remains cautious. The transition will take place in phases over an extended period, while regulatory frameworks, including governmen",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16637",
-      "published_at": "2026-12-21T23:47:56+00:00"
-    },
-    {
-      "id": "simon-willison-6766700094",
+      "id": "simon-willison-9639090561",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -1050,51 +1127,7 @@
       "published_at": "2026-12-21T23:47:39+00:00"
     },
     {
-      "id": "thelec-571587704",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "NH NongHyup Bank Partners With Finger on PQC Testing",
-      "summary": "Finger said on Dec. 21 that it would collaborate with NH NongHyup Bank to validate financial security technology based on post-quantum cryptography (PQC) across digital banking channels.Finger said the initiative aims to proactively address changes in the security landscape in the quantum computing",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16648",
-      "published_at": "2026-12-21T23:47:34+00:00"
-    },
-    {
-      "id": "thelec-2692111634",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Korea Deep Learning Tests AI Safety Monitoring at Hydrogen Plant",
-      "summary": "AI agent company Korea Deep Learning said on Dec. 21 that it had conducted a field trial of its AI video-based industrial safety monitoring platform at a hydrogen production facility in Ulsan.The platform was developed under the Smart Manufacturing Innovation Technology Development Program administe",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16647",
-      "published_at": "2026-12-21T23:47:34+00:00"
-    },
-    {
-      "id": "thelec-3751458630",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Hanwha Ocean, Dassault Systèmes Partner on Shipbuilding AI",
-      "summary": "Hanwha Ocean and Dassault Systèmes have signed a strategic memorandum of understanding (MOU) to advance AI technology and innovation in the shipbuilding industry. The agreement expands their collaboration announced in July on building a next-generation integrated platform for computer-aided design (",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16646",
-      "published_at": "2026-12-21T23:47:34+00:00"
-    },
-    {
-      "id": "thelec-5621890980",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "SECERN AI, Five Partners to Develop AI Exam Security Solution",
-      "summary": "AI company SECERN AI is partnering with Openknowl, Hyundai IT, Nable, UniUni and Xperix to jointly develop an integrated AI-based solution for detecting and preventing cheating during examinations. The six companies said on Dec. 21 that they had signed a memorandum of understanding (MOU) for the ini",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16645",
-      "published_at": "2026-12-21T23:47:34+00:00"
-    },
-    {
-      "id": "bair-7984566499",
+      "id": "bair-2279714728",
       "source_id": "bair",
       "source_name": "BAIR Blog",
       "category": "ai-models",
@@ -1105,7 +1138,7 @@
       "published_at": "2026-12-21T21:30:00+00:00"
     },
     {
-      "id": "aws-ml-2194647894",
+      "id": "aws-ml-300498146",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -1116,7 +1149,7 @@
       "published_at": "2026-12-21T21:20:55+00:00"
     },
     {
-      "id": "bair-876725834",
+      "id": "bair-5075178382",
       "source_id": "bair",
       "source_name": "BAIR Blog",
       "category": "ai-models",
@@ -1127,7 +1160,7 @@
       "published_at": "2026-12-21T20:54:00+00:00"
     },
     {
-      "id": "simon-willison-5362249922",
+      "id": "simon-willison-430543676",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -1138,7 +1171,7 @@
       "published_at": "2026-12-21T20:27:51+00:00"
     },
     {
-      "id": "latent-space-2165248839",
+      "id": "latent-space-1494087424",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -1149,7 +1182,7 @@
       "published_at": "2026-12-21T19:58:55+00:00"
     },
     {
-      "id": "aws-ml-212061745",
+      "id": "aws-ml-1031700295",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -1160,7 +1193,7 @@
       "published_at": "2026-12-21T19:58:28+00:00"
     },
     {
-      "id": "aws-ml-4381731465",
+      "id": "aws-ml-4153646009",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -1171,7 +1204,7 @@
       "published_at": "2026-12-21T19:48:44+00:00"
     },
     {
-      "id": "mit-tech-review-9746570156",
+      "id": "mit-tech-review-9912915353",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -1182,7 +1215,7 @@
       "published_at": "2026-12-21T19:26:41+00:00"
     },
     {
-      "id": "aws-ml-5980947999",
+      "id": "aws-ml-623385707",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -1193,7 +1226,7 @@
       "published_at": "2026-12-21T19:01:49+00:00"
     },
     {
-      "id": "aws-ml-984284339",
+      "id": "aws-ml-5281861116",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -1204,7 +1237,7 @@
       "published_at": "2026-12-21T19:00:09+00:00"
     },
     {
-      "id": "aws-ml-2512417906",
+      "id": "aws-ml-2076102419",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -1215,7 +1248,7 @@
       "published_at": "2026-12-21T18:57:41+00:00"
     },
     {
-      "id": "aws-ml-4776840202",
+      "id": "aws-ml-4653535262",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -1226,7 +1259,7 @@
       "published_at": "2026-12-21T18:55:13+00:00"
     },
     {
-      "id": "huggingface-9998916383",
+      "id": "huggingface-4365691973",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -1237,7 +1270,7 @@
       "published_at": "2026-12-21T18:12:39+00:00"
     },
     {
-      "id": "github-ai-1354829534",
+      "id": "github-ai-3517669856",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -1248,7 +1281,7 @@
       "published_at": "2026-12-21T17:30:16+00:00"
     },
     {
-      "id": "huggingface-8318987084",
+      "id": "huggingface-9232496174",
       "source_id": "huggingface",
       "source_name": "HuggingFace Blog",
       "category": "ai-models",
@@ -1259,7 +1292,7 @@
       "published_at": "2026-12-21T17:08:49+00:00"
     },
     {
-      "id": "latent-space-9705970283",
+      "id": "latent-space-976333892",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -1270,7 +1303,7 @@
       "published_at": "2026-12-21T16:00:00+00:00"
     },
     {
-      "id": "github-ai-3701836762",
+      "id": "github-ai-3722948383",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -1281,7 +1314,7 @@
       "published_at": "2026-12-21T16:00:00+00:00"
     },
     {
-      "id": "openai-news-692390489",
+      "id": "openai-news-5604726957",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -1292,7 +1325,7 @@
       "published_at": "2026-12-21T14:00:00+00:00"
     },
     {
-      "id": "openai-news-7078777186",
+      "id": "openai-news-4025127689",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -1303,7 +1336,7 @@
       "published_at": "2026-12-21T06:00:00+00:00"
     },
     {
-      "id": "openai-news-7934412326",
+      "id": "openai-news-9944459759",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -1314,7 +1347,7 @@
       "published_at": "2026-12-21T05:44:00+00:00"
     },
     {
-      "id": "simon-willison-3367282326",
+      "id": "simon-willison-5419353765",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -1325,7 +1358,7 @@
       "published_at": "2026-12-21T04:55:00+00:00"
     },
     {
-      "id": "openai-news-9490322187",
+      "id": "openai-news-1119910089",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -1336,7 +1369,7 @@
       "published_at": "2026-12-21T00:00:00+00:00"
     },
     {
-      "id": "openai-news-2572872990",
+      "id": "openai-news-8366732017",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -1347,7 +1380,7 @@
       "published_at": "2026-12-21T00:00:00+00:00"
     },
     {
-      "id": "simon-willison-2346476468",
+      "id": "simon-willison-8922495281",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
