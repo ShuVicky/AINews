@@ -1,11 +1,55 @@
 {
-  "generated_at": "2026-12-24T22:07:10.729684+00:00",
+  "generated_at": "2026-12-25T02:42:39.590841+00:00",
   "window_hours": 72,
   "source_count": 21,
-  "count": 85,
+  "count": 83,
   "items": [
     {
-      "id": "latent-space-6989082168",
+      "id": "thelec-5481889314",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "TSMC to Capture 90% of Fourth-Quarter Foundry Growth",
+      "summary": "The global semiconductor foundry market is expanding amid rising demand for artificial intelligence (AI) chips, but Taiwan Semiconductor Manufacturing Co. (TSMC) is further consolidating its dominance. TSMC accounted for 75% of pure-play foundry market revenue in the third quarter of 2026. The compa",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16782",
+      "published_at": "2026-12-25T01:44:45+00:00"
+    },
+    {
+      "id": "thelec-2522676823",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Samsung Cuts Exynos 2700 Heat With New Chip Layout",
+      "summary": "Samsung Electronics has unveiled detailed specifications for its next-generation mobile application processor (AP), the Exynos 2700, fabricated using its second-generation 2-nanometer (nm) process. The company redesigned the AP and DRAM layout to improve heat dissipation while enhancing artificial i",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16770",
+      "published_at": "2026-12-25T01:44:45+00:00"
+    },
+    {
+      "id": "thelec-6930288181",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Haechitech Supplies eSSD Temperature Sensors to Korean Chipmaker",
+      "summary": "Haechitech has supplied temperature sensors for enterprise solid-state drives (eSSDs) to a South Korean memory chipmaker.Haechitech said on Dec. 24 that it had delivered its MXH1321 digital temperature sensor integrated circuit (IC) to a South Korean memory chipmaker. The component measures internal",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16768",
+      "published_at": "2026-12-25T01:44:45+00:00"
+    },
+    {
+      "id": "simon-willison-4842700409",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "summary": "<p><strong><a href=\"https://datasette.io/videos/day-24-dbshare-town\">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</a></strong></p>\n<a href=\"https://dbshare.town/\">dbshare.town</a> is Alex Garcia's project that supports publishing SQLite databases using the <a href=\"https://atproto.com/\">AT Protocol</a> that backs Bluesky.</p>\n<p>In today's <a href=\"https://simonwillison.net/series/advent-2026/\">Datasette Advent</a> video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared ...",
+      "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "published_at": "2026-12-24T22:58:15+00:00"
+    },
+    {
+      "id": "latent-space-6430762501",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -16,7 +60,7 @@
       "published_at": "2026-12-24T19:22:22+00:00"
     },
     {
-      "id": "the-decoder-9153447829",
+      "id": "the-decoder-3277039668",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -27,7 +71,7 @@
       "published_at": "2026-12-24T15:01:33+00:00"
     },
     {
-      "id": "the-decoder-514143979",
+      "id": "the-decoder-625023079",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -38,7 +82,7 @@
       "published_at": "2026-12-24T11:46:27+00:00"
     },
     {
-      "id": "the-decoder-5448296219",
+      "id": "the-decoder-3262218598",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -49,7 +93,7 @@
       "published_at": "2026-12-24T11:23:16+00:00"
     },
     {
-      "id": "mit-tech-review-8822991000",
+      "id": "mit-tech-review-2383828815",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -60,7 +104,7 @@
       "published_at": "2026-12-24T10:00:00+00:00"
     },
     {
-      "id": "the-decoder-9483321515",
+      "id": "the-decoder-9861139251",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -71,7 +115,7 @@
       "published_at": "2026-12-24T09:55:58+00:00"
     },
     {
-      "id": "the-decoder-3173879716",
+      "id": "the-decoder-6369569901",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -82,7 +126,7 @@
       "published_at": "2026-12-24T09:45:30+00:00"
     },
     {
-      "id": "the-decoder-6915099892",
+      "id": "the-decoder-1283002812",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -93,7 +137,7 @@
       "published_at": "2026-12-24T08:50:06+00:00"
     },
     {
-      "id": "thelec-6091987254",
+      "id": "thelec-5228777644",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -104,7 +148,7 @@
       "published_at": "2026-12-24T08:27:48+00:00"
     },
     {
-      "id": "thelec-615160533",
+      "id": "thelec-5295758627",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -115,7 +159,7 @@
       "published_at": "2026-12-24T08:27:48+00:00"
     },
     {
-      "id": "thelec-7987281642",
+      "id": "thelec-1260249720",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -126,7 +170,7 @@
       "published_at": "2026-12-24T08:26:39+00:00"
     },
     {
-      "id": "thelec-8859482471",
+      "id": "thelec-1802737341",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -137,7 +181,7 @@
       "published_at": "2026-12-24T08:26:39+00:00"
     },
     {
-      "id": "thelec-8255365877",
+      "id": "thelec-6836336031",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -148,7 +192,7 @@
       "published_at": "2026-12-24T08:26:39+00:00"
     },
     {
-      "id": "thelec-3128840279",
+      "id": "thelec-7549014021",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -159,7 +203,7 @@
       "published_at": "2026-12-24T08:26:39+00:00"
     },
     {
-      "id": "thelec-6955000893",
+      "id": "thelec-3007626506",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -170,7 +214,7 @@
       "published_at": "2026-12-24T08:26:39+00:00"
     },
     {
-      "id": "thelec-4460251519",
+      "id": "thelec-5621291536",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -181,7 +225,7 @@
       "published_at": "2026-12-24T08:26:39+00:00"
     },
     {
-      "id": "thelec-8142810479",
+      "id": "thelec-1628158233",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -192,7 +236,7 @@
       "published_at": "2026-12-24T08:11:43+00:00"
     },
     {
-      "id": "thelec-7096230866",
+      "id": "thelec-1664066643",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -203,7 +247,7 @@
       "published_at": "2026-12-24T08:11:32+00:00"
     },
     {
-      "id": "thelec-9259229420",
+      "id": "thelec-3328174372",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -214,7 +258,7 @@
       "published_at": "2026-12-24T08:11:29+00:00"
     },
     {
-      "id": "thelec-8363167334",
+      "id": "thelec-6825797973",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -225,7 +269,7 @@
       "published_at": "2026-12-24T08:11:22+00:00"
     },
     {
-      "id": "thelec-5667745405",
+      "id": "thelec-8895810924",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -236,7 +280,7 @@
       "published_at": "2026-12-24T08:11:21+00:00"
     },
     {
-      "id": "thelec-4823085555",
+      "id": "thelec-8100592116",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -247,7 +291,7 @@
       "published_at": "2026-12-24T08:11:20+00:00"
     },
     {
-      "id": "thelec-4380495562",
+      "id": "thelec-5421923212",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -258,7 +302,7 @@
       "published_at": "2026-12-24T08:11:19+00:00"
     },
     {
-      "id": "thelec-9954110937",
+      "id": "thelec-8047095663",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -269,7 +313,7 @@
       "published_at": "2026-12-24T08:11:16+00:00"
     },
     {
-      "id": "latent-space-2766914465",
+      "id": "latent-space-1326192699",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -280,7 +324,7 @@
       "published_at": "2026-12-24T08:09:05+00:00"
     },
     {
-      "id": "thelec-239960709",
+      "id": "thelec-9872247248",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -291,7 +335,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-7196060090",
+      "id": "thelec-4613166325",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -302,7 +346,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-1831802351",
+      "id": "thelec-3304208416",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -313,7 +357,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-846318798",
+      "id": "thelec-9242923771",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -324,7 +368,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-7801034505",
+      "id": "thelec-147467569",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -335,7 +379,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-1389443738",
+      "id": "thelec-3394031534",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -346,7 +390,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-5426972153",
+      "id": "thelec-5661661847",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -357,7 +401,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-2199141906",
+      "id": "thelec-4903416652",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -368,7 +412,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-5508906150",
+      "id": "thelec-6297709607",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -379,7 +423,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-8310216831",
+      "id": "thelec-4744680974",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -390,7 +434,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-9456951277",
+      "id": "thelec-6793802805",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -401,7 +445,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-4503940638",
+      "id": "thelec-4542953013",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -412,7 +456,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-9140565189",
+      "id": "thelec-6418847537",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -423,7 +467,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-9284880427",
+      "id": "thelec-2630022935",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -434,7 +478,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-6785300583",
+      "id": "thelec-9233615376",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -445,7 +489,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-769935191",
+      "id": "thelec-4944599996",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -456,7 +500,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-3868766197",
+      "id": "thelec-9348874184",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -467,7 +511,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-2385384231",
+      "id": "thelec-6169398071",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -478,7 +522,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "aws-ml-3827018611",
+      "id": "aws-ml-9465180974",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -489,7 +533,7 @@
       "published_at": "2026-12-24T01:38:04+00:00"
     },
     {
-      "id": "simon-willison-2152667230",
+      "id": "simon-willison-9475046295",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -500,7 +544,7 @@
       "published_at": "2026-12-23T23:55:15+00:00"
     },
     {
-      "id": "aws-ml-8560140227",
+      "id": "aws-ml-3311828258",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -511,40 +555,7 @@
       "published_at": "2026-12-23T23:54:25+00:00"
     },
     {
-      "id": "thelec-2090999017",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "LG Uplus to Supply Cloud and GPUs to Pickle",
-      "summary": "LG Uplus will supply cloud infrastructure and graphics processing units (GPUs) needed to operate artificial intelligence (AI) assistant Pickle. The telecommunications operator will also explore integrating Pickle with its AI call agent, ixi-O.LG Uplus said on Dec. 22 that it had signed a memorandum",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16688",
-      "published_at": "2026-12-23T23:52:11+00:00"
-    },
-    {
-      "id": "thelec-2672725162",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Citrix Adds Post-Quantum Cryptography to NetScaler and VDI",
-      "summary": "Global software provider Citrix said on Dec. 21 that it is introducing post-quantum cryptography (PQC) to its NetScaler and virtual desktop infrastructure (VDI) products.NetScaler supports PQC starting with version 14.1.51, combining the conventional X25519 cryptographic algorithm with the post-quan",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16662",
-      "published_at": "2026-12-23T23:52:11+00:00"
-    },
-    {
-      "id": "thelec-3949342825",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "LG CNS Named in Gartner Physical AI Services Report",
-      "summary": "LG CNS has become the first South Korean company to be included in a physical artificial intelligence (AI) services report by global research firm Gartner.LG CNS said it was the only South Korean company included in Gartner’s “Emerging Market Quadrant for Physical AI Services Established Vendors” re",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16623",
-      "published_at": "2026-12-23T23:52:11+00:00"
-    },
-    {
-      "id": "aws-ml-353345794",
+      "id": "aws-ml-563662691",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -555,7 +566,7 @@
       "published_at": "2026-12-23T21:52:19+00:00"
     },
     {
-      "id": "the-decoder-7549053784",
+      "id": "the-decoder-6914243538",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -566,7 +577,7 @@
       "published_at": "2026-12-23T20:23:10+00:00"
     },
     {
-      "id": "mit-tech-review-6156260650",
+      "id": "mit-tech-review-7775180838",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -577,7 +588,7 @@
       "published_at": "2026-12-23T17:00:00+00:00"
     },
     {
-      "id": "mit-tech-review-2244906944",
+      "id": "mit-tech-review-2631044846",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -588,7 +599,7 @@
       "published_at": "2026-12-23T17:00:00+00:00"
     },
     {
-      "id": "aws-ml-1097835829",
+      "id": "aws-ml-4228859182",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -599,7 +610,7 @@
       "published_at": "2026-12-23T16:21:50+00:00"
     },
     {
-      "id": "the-decoder-8778486140",
+      "id": "the-decoder-5843140090",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -610,7 +621,7 @@
       "published_at": "2026-12-23T15:45:06+00:00"
     },
     {
-      "id": "google-research-8545513542",
+      "id": "google-research-7405544022",
       "source_id": "google-research",
       "source_name": "Google Research",
       "category": "ai-models",
@@ -621,7 +632,7 @@
       "published_at": "2026-12-23T15:21:10+00:00"
     },
     {
-      "id": "the-decoder-8082891872",
+      "id": "the-decoder-9860979811",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -632,7 +643,7 @@
       "published_at": "2026-12-23T15:06:09+00:00"
     },
     {
-      "id": "latent-space-6286898797",
+      "id": "latent-space-9903595274",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -643,7 +654,7 @@
       "published_at": "2026-12-23T15:00:00+00:00"
     },
     {
-      "id": "the-decoder-1112234078",
+      "id": "the-decoder-6667700399",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -654,7 +665,7 @@
       "published_at": "2026-12-23T12:10:16+00:00"
     },
     {
-      "id": "simon-willison-6874419071",
+      "id": "simon-willison-735116450",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -665,7 +676,7 @@
       "published_at": "2026-12-23T10:29:47+00:00"
     },
     {
-      "id": "latent-space-8554316611",
+      "id": "latent-space-6008293069",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -676,7 +687,7 @@
       "published_at": "2026-12-23T07:44:11+00:00"
     },
     {
-      "id": "openai-news-1435811017",
+      "id": "openai-news-9530574487",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -687,7 +698,7 @@
       "published_at": "2026-12-23T00:00:00+00:00"
     },
     {
-      "id": "openai-news-2469750096",
+      "id": "openai-news-4890088769",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -698,7 +709,7 @@
       "published_at": "2026-12-23T00:00:00+00:00"
     },
     {
-      "id": "simon-willison-3355899595",
+      "id": "simon-willison-4053672165",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -709,7 +720,7 @@
       "published_at": "2026-12-22T23:58:27+00:00"
     },
     {
-      "id": "simon-willison-6330120134",
+      "id": "simon-willison-418898649",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -720,7 +731,7 @@
       "published_at": "2026-12-22T23:57:20+00:00"
     },
     {
-      "id": "simon-willison-2668658007",
+      "id": "simon-willison-8514006005",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -731,7 +742,7 @@
       "published_at": "2026-12-22T23:53:09+00:00"
     },
     {
-      "id": "simon-willison-949207224",
+      "id": "simon-willison-8537421577",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -742,7 +753,7 @@
       "published_at": "2026-12-22T23:49:26+00:00"
     },
     {
-      "id": "aws-ml-2459865891",
+      "id": "aws-ml-9563199635",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -753,7 +764,7 @@
       "published_at": "2026-12-22T23:26:22+00:00"
     },
     {
-      "id": "aws-ml-8983243962",
+      "id": "aws-ml-6483694700",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -764,7 +775,7 @@
       "published_at": "2026-12-22T23:03:22+00:00"
     },
     {
-      "id": "aws-ml-3920052736",
+      "id": "aws-ml-727340801",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -775,7 +786,7 @@
       "published_at": "2026-12-22T22:45:37+00:00"
     },
     {
-      "id": "aws-ml-9453297425",
+      "id": "aws-ml-8573328834",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -786,7 +797,7 @@
       "published_at": "2026-12-22T21:40:14+00:00"
     },
     {
-      "id": "aws-ml-2869169921",
+      "id": "aws-ml-8294306702",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -797,7 +808,7 @@
       "published_at": "2026-12-22T19:42:53+00:00"
     },
     {
-      "id": "aws-ml-8390479206",
+      "id": "aws-ml-4964242468",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -808,7 +819,7 @@
       "published_at": "2026-12-22T19:38:45+00:00"
     },
     {
-      "id": "openai-news-6644548154",
+      "id": "openai-news-5756762083",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -819,7 +830,7 @@
       "published_at": "2026-12-22T19:00:00+00:00"
     },
     {
-      "id": "aws-ml-4100962497",
+      "id": "aws-ml-7479944950",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -830,7 +841,7 @@
       "published_at": "2026-12-22T16:48:34+00:00"
     },
     {
-      "id": "github-ai-5361418436",
+      "id": "github-ai-7315869898",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -841,7 +852,7 @@
       "published_at": "2026-12-22T16:00:00+00:00"
     },
     {
-      "id": "google-research-9696452885",
+      "id": "google-research-7466345602",
       "source_id": "google-research",
       "source_name": "Google Research",
       "category": "ai-models",
@@ -852,7 +863,7 @@
       "published_at": "2026-12-22T15:57:40+00:00"
     },
     {
-      "id": "google-deepmind-2598430836",
+      "id": "google-deepmind-7059741796",
       "source_id": "google-deepmind",
       "source_name": "Google DeepMind",
       "category": "ai-models",
@@ -863,7 +874,7 @@
       "published_at": "2026-12-22T14:02:46+00:00"
     },
     {
-      "id": "mistral-2635373030",
+      "id": "mistral-8829585926",
       "source_id": "mistral",
       "source_name": "Mistral AI",
       "category": "ai-models",
@@ -874,7 +885,7 @@
       "published_at": "2026-12-22T12:00:42+00:00"
     },
     {
-      "id": "openai-news-5185080564",
+      "id": "openai-news-7482969182",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "category": "ai-models",
@@ -885,7 +896,7 @@
       "published_at": "2026-12-22T12:00:00+00:00"
     },
     {
-      "id": "mit-tech-review-4299165686",
+      "id": "mit-tech-review-8891653849",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -896,7 +907,7 @@
       "published_at": "2026-12-22T10:00:00+00:00"
     },
     {
-      "id": "latent-space-2179387739",
+      "id": "latent-space-8930548426",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -905,39 +916,6 @@
       "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
       "link": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
       "published_at": "2026-12-22T03:18:21+00:00"
-    },
-    {
-      "id": "openai-news-8421062772",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "Opening an OpenAI Office in Canada",
-      "summary": "<p>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p>",
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "published_at": "2026-12-22T00:00:00+00:00"
-    },
-    {
-      "id": "simon-willison-5059562291",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Quoting Artificial Analysis",
-      "summary": "<blockquote cite=\"https://twitter.com/artificialanlys/status/2135099265554997386\"><p>Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2</p>\n<p>Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55).</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://twitter.com/a...",
-      "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-      "published_at": "2026-12-21T23:59:32+00:00"
-    },
-    {
-      "id": "simon-willison-611690909",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "summary": "<p>Anthropic <a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\">released two new models today</a>, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.</p>\n<p>The release is overshadowed by Anthropic's <a href=\"https://www.anthropic.com/news/expanding-safeguards-ai-research\">recent announcement</a> of new restrictions on how the...",
-      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "published_at": "2026-12-21T23:47:39+00:00"
     }
   ]
 }
