@@ -1,11 +1,33 @@
 {
-  "generated_at": "2026-12-25T22:04:17.656565+00:00",
+  "generated_at": "2026-12-26T02:31:07.582390+00:00",
   "window_hours": 72,
   "source_count": 21,
-  "count": 63,
+  "count": 64,
   "items": [
     {
-      "id": "simon-willison-3244913585",
+      "id": "the-decoder-3682085720",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/doom_comparison_image_skydive.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive.</p>\n<p>The article <...",
+      "link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+      "published_at": "2026-12-25T19:35:47+00:00"
+    },
+    {
+      "id": "the-decoder-3124886463",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"864\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1536\" /></p>\n<p>        Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs.</p>\n<p>The article <a href=\"https://the-decoder.com/nvidias-open-sour...",
+      "link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+      "published_at": "2026-12-25T18:45:28+00:00"
+    },
+    {
+      "id": "simon-willison-7970994401",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -16,7 +38,29 @@
       "published_at": "2026-12-25T15:45:33+00:00"
     },
     {
-      "id": "simon-willison-3879739565",
+      "id": "the-decoder-3119366037",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+      "summary": "<p><img alt=\"Hand holding Ray-Ban meta-AI headset, surrounded by cameras, circuits and eyes in colorful collage, visualizing data streams.\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/04/Ray-Ban-Meta-Always-On-KI.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without...",
+      "link": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "published_at": "2026-12-25T14:43:05+00:00"
+    },
+    {
+      "id": "the-decoder-4773856718",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1440\" src=\"https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"2560\" /></p>\n<p>        ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat.</p>\n<p>The article <a href=\"https://the-decoder.com/openai-explains-how-your-persona...",
+      "link": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+      "published_at": "2026-12-25T14:32:20+00:00"
+    },
+    {
+      "id": "simon-willison-1787844116",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -27,7 +71,40 @@
       "published_at": "2026-12-25T11:31:54+00:00"
     },
     {
-      "id": "thelec-4882293709",
+      "id": "the-decoder-4908853569",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+      "summary": "<p><img alt=\"Illustration eines blauen Konferenzraums: Auf dem Tisch liegen verstreut Dokumente, Mappen und Haftnotizen.\" class=\"attachment-full size-full wp-post-image\" height=\"1047\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/cowork-benchmark-cluttered-desk-generated-image-nano-banana-pro.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1920\" /></p>\n<p>        Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while human...",
+      "link": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+      "published_at": "2026-12-25T10:15:53+00:00"
+    },
+    {
+      "id": "the-decoder-5427885962",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"756\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/slashy_ecogpt_humanizers.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1344\" /></p>\n<p>        Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have been independently confirmed.</p>\n<p>The article <a href=\"https://the-decoder.com/new-text-models-ai...",
+      "link": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+      "published_at": "2026-12-25T09:20:41+00:00"
+    },
+    {
+      "id": "the-decoder-1361062103",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+      "summary": "<p><img alt=\"Illustration vernetzter Arbeitswerkzeuge: E-Mails, Kalender, Dateien und Cloud-Symbole um eine zentrale Oberfläche.\" class=\"attachment-full size-full wp-post-image\" height=\"608\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/multiverse-benchmark-google-deepmind-virtual-work-gpt-image.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1088\" /></p>\n<p>        Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percen...",
+      "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "published_at": "2026-12-25T08:00:10+00:00"
+    },
+    {
+      "id": "thelec-9325150138",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -38,7 +115,7 @@
       "published_at": "2026-12-25T01:44:45+00:00"
     },
     {
-      "id": "thelec-1774695758",
+      "id": "thelec-5350976617",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -49,7 +126,7 @@
       "published_at": "2026-12-25T01:44:45+00:00"
     },
     {
-      "id": "thelec-6340276682",
+      "id": "thelec-450850907",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -60,7 +137,7 @@
       "published_at": "2026-12-25T01:44:45+00:00"
     },
     {
-      "id": "simon-willison-4809778909",
+      "id": "simon-willison-557939821",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -71,7 +148,7 @@
       "published_at": "2026-12-24T22:58:15+00:00"
     },
     {
-      "id": "latent-space-9011056929",
+      "id": "latent-space-726368555",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -82,7 +159,40 @@
       "published_at": "2026-12-24T19:22:22+00:00"
     },
     {
-      "id": "mit-tech-review-6224545263",
+      "id": "the-decoder-7523985360",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"864\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/claude_code_dog.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1536\" /></p>\n<p>        Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests.</p>\n<p>The article <a href=\"https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the...",
+      "link": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+      "published_at": "2026-12-24T15:01:33+00:00"
+    },
+    {
+      "id": "the-decoder-8423962142",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"864\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1536\" /></p>\n<p>        Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program.</p>\n<p>The article <a href=\"https://the-decoder.com/gemini-helium-for-cyber-...",
+      "link": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "published_at": "2026-12-24T11:46:27+00:00"
+    },
+    {
+      "id": "the-decoder-6050785021",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/02/anthropic_logos-4.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trust that intensified after a recent dispute over an AI-generated proof from Ope...",
+      "link": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+      "published_at": "2026-12-24T11:23:16+00:00"
+    },
+    {
+      "id": "mit-tech-review-4672923408",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -93,7 +203,7 @@
       "published_at": "2026-12-24T10:00:00+00:00"
     },
     {
-      "id": "thelec-6901072346",
+      "id": "thelec-2639499278",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -104,7 +214,7 @@
       "published_at": "2026-12-24T08:27:48+00:00"
     },
     {
-      "id": "thelec-7817926017",
+      "id": "thelec-7470142464",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -115,7 +225,7 @@
       "published_at": "2026-12-24T08:27:48+00:00"
     },
     {
-      "id": "thelec-4551625051",
+      "id": "thelec-5651356353",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -126,7 +236,7 @@
       "published_at": "2026-12-24T08:26:39+00:00"
     },
     {
-      "id": "thelec-1816605401",
+      "id": "thelec-3545990252",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -137,7 +247,7 @@
       "published_at": "2026-12-24T08:26:39+00:00"
     },
     {
-      "id": "thelec-735525426",
+      "id": "thelec-128993428",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -148,7 +258,7 @@
       "published_at": "2026-12-24T08:26:39+00:00"
     },
     {
-      "id": "thelec-4637758052",
+      "id": "thelec-353041803",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -159,7 +269,7 @@
       "published_at": "2026-12-24T08:26:39+00:00"
     },
     {
-      "id": "thelec-671624619",
+      "id": "thelec-4500816402",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -170,7 +280,7 @@
       "published_at": "2026-12-24T08:26:39+00:00"
     },
     {
-      "id": "thelec-3991267964",
+      "id": "thelec-9999020883",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -181,7 +291,7 @@
       "published_at": "2026-12-24T08:26:39+00:00"
     },
     {
-      "id": "thelec-5814664635",
+      "id": "thelec-4215943238",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -192,7 +302,7 @@
       "published_at": "2026-12-24T08:11:43+00:00"
     },
     {
-      "id": "thelec-3759342614",
+      "id": "thelec-3055599159",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -203,7 +313,7 @@
       "published_at": "2026-12-24T08:11:32+00:00"
     },
     {
-      "id": "thelec-7981490429",
+      "id": "thelec-5640663140",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -214,7 +324,7 @@
       "published_at": "2026-12-24T08:11:29+00:00"
     },
     {
-      "id": "thelec-1090432160",
+      "id": "thelec-3256338507",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -225,7 +335,7 @@
       "published_at": "2026-12-24T08:11:22+00:00"
     },
     {
-      "id": "thelec-1389383001",
+      "id": "thelec-2133121745",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -236,7 +346,7 @@
       "published_at": "2026-12-24T08:11:21+00:00"
     },
     {
-      "id": "thelec-5242095416",
+      "id": "thelec-8963629433",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -247,7 +357,7 @@
       "published_at": "2026-12-24T08:11:20+00:00"
     },
     {
-      "id": "thelec-2698170807",
+      "id": "thelec-7767054457",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -258,7 +368,7 @@
       "published_at": "2026-12-24T08:11:19+00:00"
     },
     {
-      "id": "thelec-157110849",
+      "id": "thelec-4408894843",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -269,7 +379,7 @@
       "published_at": "2026-12-24T08:11:16+00:00"
     },
     {
-      "id": "latent-space-5199116923",
+      "id": "latent-space-6781001611",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -280,7 +390,7 @@
       "published_at": "2026-12-24T08:09:05+00:00"
     },
     {
-      "id": "thelec-4768928024",
+      "id": "thelec-1290685023",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -291,7 +401,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-5555795817",
+      "id": "thelec-6138906563",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -302,7 +412,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-4906030108",
+      "id": "thelec-6071154036",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -313,7 +423,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-1062694489",
+      "id": "thelec-4838457647",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -324,7 +434,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-216389438",
+      "id": "thelec-9601828574",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -335,7 +445,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-1451959117",
+      "id": "thelec-2824013483",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -346,7 +456,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-966617653",
+      "id": "thelec-363881834",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -357,7 +467,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-6947159049",
+      "id": "thelec-4827019450",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -368,7 +478,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-5589355755",
+      "id": "thelec-3705310554",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -379,7 +489,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-6481232275",
+      "id": "thelec-8998067714",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -390,7 +500,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-572020629",
+      "id": "thelec-4410083142",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -401,7 +511,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-421029374",
+      "id": "thelec-8432981806",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -412,7 +522,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-9172942842",
+      "id": "thelec-367024409",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -423,7 +533,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-9459853376",
+      "id": "thelec-6510278579",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -434,7 +544,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-700534525",
+      "id": "thelec-1095252623",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -445,7 +555,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-4640287870",
+      "id": "thelec-852834399",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -456,7 +566,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-4260089225",
+      "id": "thelec-8154695652",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -467,7 +577,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "thelec-3389307147",
+      "id": "thelec-8044258004",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -478,7 +588,7 @@
       "published_at": "2026-12-24T05:17:09+00:00"
     },
     {
-      "id": "aws-ml-2455342352",
+      "id": "aws-ml-9936447618",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -489,7 +599,7 @@
       "published_at": "2026-12-24T01:38:04+00:00"
     },
     {
-      "id": "simon-willison-4406918132",
+      "id": "simon-willison-5159975835",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -500,7 +610,7 @@
       "published_at": "2026-12-23T23:55:15+00:00"
     },
     {
-      "id": "aws-ml-1646831823",
+      "id": "aws-ml-4053660298",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -511,7 +621,7 @@
       "published_at": "2026-12-23T23:54:25+00:00"
     },
     {
-      "id": "aws-ml-9110597285",
+      "id": "aws-ml-6533026436",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -522,7 +632,7 @@
       "published_at": "2026-12-23T21:52:19+00:00"
     },
     {
-      "id": "mit-tech-review-3807734100",
+      "id": "mit-tech-review-4938450918",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -533,7 +643,7 @@
       "published_at": "2026-12-23T17:00:00+00:00"
     },
     {
-      "id": "mit-tech-review-7566135547",
+      "id": "mit-tech-review-9804184163",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -544,7 +654,7 @@
       "published_at": "2026-12-23T17:00:00+00:00"
     },
     {
-      "id": "aws-ml-664867525",
+      "id": "aws-ml-4036583351",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -555,7 +665,7 @@
       "published_at": "2026-12-23T16:21:50+00:00"
     },
     {
-      "id": "google-research-2864538279",
+      "id": "google-research-459547853",
       "source_id": "google-research",
       "source_name": "Google Research",
       "category": "ai-models",
@@ -566,7 +676,7 @@
       "published_at": "2026-12-23T15:21:10+00:00"
     },
     {
-      "id": "latent-space-5132220215",
+      "id": "latent-space-3261350822",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -577,7 +687,7 @@
       "published_at": "2026-12-23T15:00:00+00:00"
     },
     {
-      "id": "simon-willison-1349700070",
+      "id": "simon-willison-3886235003",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -588,7 +698,7 @@
       "published_at": "2026-12-23T10:29:47+00:00"
     },
     {
-      "id": "latent-space-8095908686",
+      "id": "latent-space-5831718933",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -597,105 +707,6 @@
       "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
       "link": "https://latent.space/p/ainews-openhands-micro1/",
       "published_at": "2026-12-23T07:44:11+00:00"
-    },
-    {
-      "id": "openai-news-6754784199",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "Animating worlds",
-      "summary": "<p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>",
-      "link": "https://openai.com/index/animating-worlds",
-      "published_at": "2026-12-23T00:00:00+00:00"
-    },
-    {
-      "id": "openai-news-2750667771",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "A Sonnet for Another Machine",
-      "summary": "<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>",
-      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "published_at": "2026-12-23T00:00:00+00:00"
-    },
-    {
-      "id": "simon-willison-5837591952",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "summary": "<p><strong><a href=\"https://datasette.io/videos/day-22-opentelemetry-traces\">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</a></strong></p>\nAlex Garcia added <a href=\"https://docs.datasette.io/en/latest/internals.html#opentelemetry\">OpenTelemetry support to Datasette</a> earlier this year. In <a href=\"https://www.youtube.com/watch?v=37mhB09h6E4\">today's Datasette Advent video</a> he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.</p>\n<p>The video features these plugins, all created by Alex:</p>...",
-      "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-      "published_at": "2026-12-22T23:58:27+00:00"
-    },
-    {
-      "id": "simon-willison-363568709",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "datasette-export-database 0.3a3",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-export-database/releases/tag/0.3a3\">datasette-export-database 0.3a3</a></p>\n        <blockquote>\n<ul>\n<li>Fixed a bug where exporting a database with a malicious filename could trigger code execution. <a href=\"https://github.com/datasette/datasette-export-database/issues/8\">#8</a></li>\n</ul>\n</blockquote>\n<p>Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p>",
-      "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
-      "published_at": "2026-12-22T23:57:20+00:00"
-    },
-    {
-      "id": "simon-willison-2128272963",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "llm-anthropic 0.32",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-anthropic/releases/tag/0.32\">llm-anthropic 0.32</a></p>\n        <blockquote>\n<ul>\n<li>Added models <code>claude-opus-5.6</code> and <code>claude-sonnet-5.6</code> <a href=\"https://github.com/simonw/llm-anthropic/issue/110\">#110</a></li>\n</ul>\n</blockquote>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a></p>",
-      "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-      "published_at": "2026-12-22T23:53:09+00:00"
-    },
-    {
-      "id": "simon-willison-2081925775",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "asgi-gzip 0.4",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/asgi-gzip/releases/tag/0.4\">asgi-gzip 0.4</a></p>\n        <p>My <a href=\"https://github.com/simonw/asgi-gzip\">asgi-gzip</a> library imitates gzip compression support from Starlette using <a href=\"https://simonwillison.net/2022/Apr/28/issue-on-changes/\">a scraping technique</a> to alert me to changes in that library.</p>\n<p>This release catches up to <a href=\"https://github.com/simonw/asgi-gzip/issues/9\">Starlette's most recent implementation</a>, including running compression tasks for large responses in a thread (except for in...",
-      "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-      "published_at": "2026-12-22T23:49:26+00:00"
-    },
-    {
-      "id": "aws-ml-6259107331",
-      "source_id": "aws-ml",
-      "source_name": "AWS Machine Learning",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
-      "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
-      "published_at": "2026-12-22T23:26:22+00:00"
-    },
-    {
-      "id": "aws-ml-684323884",
-      "source_id": "aws-ml",
-      "source_name": "AWS Machine Learning",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
-      "summary": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
-      "published_at": "2026-12-22T23:03:22+00:00"
-    },
-    {
-      "id": "aws-ml-5187376168",
-      "source_id": "aws-ml",
-      "source_name": "AWS Machine Learning",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
-      "summary": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
-      "published_at": "2026-12-22T22:45:37+00:00"
     }
   ]
 }
