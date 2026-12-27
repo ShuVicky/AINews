@@ -1,11 +1,99 @@
 {
-  "generated_at": "2026-12-27T09:52:52.400358+00:00",
+  "generated_at": "2026-12-27T16:49:06.406584+00:00",
   "window_hours": 72,
   "source_count": 21,
-  "count": 21,
+  "count": 24,
   "items": [
     {
-      "id": "the-decoder-3827825183",
+      "id": "the-decoder-3937808524",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"864\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/neural_networks_humor.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1536\" /></p>\n<p>        In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written captions.</p>\n<p>The article <a href=\"https://the-...",
+      "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+      "published_at": "2026-12-27T15:09:44+00:00"
+    },
+    {
+      "id": "google-deepmind-9831924848",
+      "source_id": "google-deepmind",
+      "source_name": "Google DeepMind",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "published_at": "2026-12-27T14:50:31+00:00"
+    },
+    {
+      "id": "the-decoder-3149805545",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"756\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/poisonless_poisoning.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1344\" /></p>\n<p>        Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced...",
+      "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "published_at": "2026-12-27T14:19:17+00:00"
+    },
+    {
+      "id": "simon-willison-2438570582",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Publishing Git repos with a static site generator",
+      "summary": "<p><strong><a href=\"https://alexwlchan.net/2026/static-git/\">Publishing Git repos with a static site generator</a></strong></p>\nLovely piece of work by Alex Chan, who migrated <a href=\"https://alexwlchan.net/projects/\">their public projects</a> from GitHub to their own static hosting by taking advantage of Git's \"<a href=\"https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols#_the_dumb_protocol\">dumb protocol</a>\", which supports serving a read-only copy of a repository using static file served over HTTP.\n\n    <p><small></small>Via <a href=\"https://lobste.rs/s/12fja2/publishing_git...",
+      "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "published_at": "2026-12-27T12:25:25+00:00"
+    },
+    {
+      "id": "simon-willison-8831958225",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Endings and Beginnings",
+      "summary": "<p><strong><a href=\"https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/\">Endings and Beginnings</a></strong></p>\nArmin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.</p>\n<p>I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:</p>\n<blockquote>\n<p>Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my forme...",
+      "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "published_at": "2026-12-27T11:54:04+00:00"
+    },
+    {
+      "id": "the-decoder-9176033063",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI.</p>\n<p>The article <a href=\"https://the-decoder.com/openai-says-its-ai-has...",
+      "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "published_at": "2026-12-27T10:45:24+00:00"
+    },
+    {
+      "id": "simon-willison-361275003",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "summary": "<p><a href=\"https://news.ycombinator.com/item?id=51035138#51072289\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=51035138\">You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</a> &mdash; Hacker News.</p><p>Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.</p>\n<p>It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on.</p>\n<p>Now, telling an agent to \"res...",
+      "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "published_at": "2026-12-27T10:05:56+00:00"
+    },
+    {
+      "id": "the-decoder-7896018718",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+      "summary": "<p><img alt=\"Spielfigur läuft über eine Wiese durch ein gezeichnetes Fachwerkdorf mit strohgedeckten Häusern, Bach und Windmühle, dahinter ein Schloss auf einem Hügel.\" class=\"attachment-full size-full wp-post-image\" height=\"774\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/hy-world-3-01-hero.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from Worl...",
+      "link": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+      "published_at": "2026-12-27T09:54:10+00:00"
+    },
+    {
+      "id": "the-decoder-4603855318",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -16,7 +104,7 @@
       "published_at": "2026-12-27T09:50:42+00:00"
     },
     {
-      "id": "latent-space-2136314122",
+      "id": "latent-space-6490825687",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -27,7 +115,7 @@
       "published_at": "2026-12-26T23:44:20+00:00"
     },
     {
-      "id": "the-decoder-3798322153",
+      "id": "the-decoder-5559511434",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -38,7 +126,7 @@
       "published_at": "2026-12-26T19:10:36+00:00"
     },
     {
-      "id": "the-decoder-2725563242",
+      "id": "the-decoder-5980275430",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -49,7 +137,7 @@
       "published_at": "2026-12-26T13:36:24+00:00"
     },
     {
-      "id": "the-decoder-3012699387",
+      "id": "the-decoder-8758414354",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -60,7 +148,7 @@
       "published_at": "2026-12-26T11:32:50+00:00"
     },
     {
-      "id": "the-decoder-7313670770",
+      "id": "the-decoder-16084349",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -71,7 +159,7 @@
       "published_at": "2026-12-26T10:19:36+00:00"
     },
     {
-      "id": "the-decoder-9050374175",
+      "id": "the-decoder-1063075437",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -82,51 +170,7 @@
       "published_at": "2026-12-26T09:48:43+00:00"
     },
     {
-      "id": "the-decoder-8651753763",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1152\" src=\"https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"2048\" /></p>\n<p>        Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic.</p>\n<p>The article <a href=\"https://the-decoder.com/claude-opus-5-6-takes-rule-follow...",
-      "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-      "published_at": "2026-12-26T09:34:32+00:00"
-    },
-    {
-      "id": "the-decoder-5346669992",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
-      "summary": "<p><img alt=\"Stylized Mistral logos in yellow and orange on a wall symbolize the branding of the AI platform Nano Banana Pro.\" class=\"attachment-full size-full wp-post-image\" height=\"1429\" src=\"https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"2560\" /></p>\n<p>        An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index.</p>\n<p>The article <a href=\"https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agen...",
-      "link": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
-      "published_at": "2026-12-26T09:34:13+00:00"
-    },
-    {
-      "id": "the-decoder-5265028513",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Researchers test AI agents on cloning popular open-source software without source code",
-      "summary": "<p><img alt=\"Illustration zur Softwareentwicklung: Pfeile verbinden einen Monitor mit Codefenstern, Schaltkreisen und Zahnrädern.\" class=\"attachment-full size-full wp-post-image\" height=\"1047\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/programbench-pro-generated-image-nano-banana-pro.jpeg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1920\" /></p>\n<p>        ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. G...",
-      "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
-      "published_at": "2026-12-26T08:12:33+00:00"
-    },
-    {
-      "id": "the-decoder-2847947298",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"756\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/cale_qwen.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1344\" /></p>\n<p>        Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge. The developers hope to bring powerful AI models to laptops and smartphon...",
-      "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-      "published_at": "2026-12-26T08:00:06+00:00"
-    },
-    {
-      "id": "simon-willison-4535665149",
+      "id": "simon-willison-158318672",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -137,7 +181,7 @@
       "published_at": "2026-12-26T05:10:47+00:00"
     },
     {
-      "id": "simon-willison-1602719518",
+      "id": "simon-willison-7085716445",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -148,7 +192,7 @@
       "published_at": "2026-12-25T15:45:33+00:00"
     },
     {
-      "id": "simon-willison-8604812408",
+      "id": "simon-willison-6974285974",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -159,7 +203,7 @@
       "published_at": "2026-12-25T11:31:54+00:00"
     },
     {
-      "id": "simon-willison-6515019487",
+      "id": "simon-willison-220021447",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -170,7 +214,7 @@
       "published_at": "2026-12-25T08:57:27+00:00"
     },
     {
-      "id": "thelec-2297462924",
+      "id": "thelec-5857788942",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -181,7 +225,7 @@
       "published_at": "2026-12-25T01:44:45+00:00"
     },
     {
-      "id": "thelec-2508492402",
+      "id": "thelec-6024597797",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -192,7 +236,7 @@
       "published_at": "2026-12-25T01:44:45+00:00"
     },
     {
-      "id": "thelec-9831562874",
+      "id": "thelec-6518936558",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -203,7 +247,7 @@
       "published_at": "2026-12-25T01:44:45+00:00"
     },
     {
-      "id": "simon-willison-1535105016",
+      "id": "simon-willison-8165461843",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -214,7 +258,7 @@
       "published_at": "2026-12-24T22:58:15+00:00"
     },
     {
-      "id": "latent-space-5543181264",
+      "id": "latent-space-6008099663",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -223,17 +267,6 @@
       "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
       "link": "https://latent.space/p/greptile/",
       "published_at": "2026-12-24T19:22:22+00:00"
-    },
-    {
-      "id": "mit-tech-review-4404076712",
-      "source_id": "mit-tech-review",
-      "source_name": "MIT Technology Review",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "AI is giving people an extreme case of future shock",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the&#8230;",
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "published_at": "2026-12-24T10:00:00+00:00"
     }
   ]
 }
