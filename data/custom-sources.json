@@ -1,11 +1,22 @@
 {
-  "generated_at": "2026-12-27T02:46:51.596018+00:00",
+  "generated_at": "2026-12-27T09:52:52.400358+00:00",
   "window_hours": 72,
   "source_count": 21,
-  "count": 56,
+  "count": 21,
   "items": [
     {
-      "id": "latent-space-525097402",
+      "id": "the-decoder-3827825183",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else relying solely on Pangram (or worse, its percentage scores) to determine ...",
+      "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+      "published_at": "2026-12-27T09:50:42+00:00"
+    },
+    {
+      "id": "latent-space-2136314122",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -16,7 +27,7 @@
       "published_at": "2026-12-26T23:44:20+00:00"
     },
     {
-      "id": "the-decoder-8759581943",
+      "id": "the-decoder-3798322153",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -27,7 +38,7 @@
       "published_at": "2026-12-26T19:10:36+00:00"
     },
     {
-      "id": "the-decoder-9607761891",
+      "id": "the-decoder-2725563242",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -38,7 +49,7 @@
       "published_at": "2026-12-26T13:36:24+00:00"
     },
     {
-      "id": "the-decoder-2893107547",
+      "id": "the-decoder-3012699387",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -49,7 +60,7 @@
       "published_at": "2026-12-26T11:32:50+00:00"
     },
     {
-      "id": "the-decoder-9841150852",
+      "id": "the-decoder-7313670770",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -60,7 +71,7 @@
       "published_at": "2026-12-26T10:19:36+00:00"
     },
     {
-      "id": "the-decoder-5889848311",
+      "id": "the-decoder-9050374175",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -71,7 +82,7 @@
       "published_at": "2026-12-26T09:48:43+00:00"
     },
     {
-      "id": "the-decoder-1042743178",
+      "id": "the-decoder-8651753763",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -82,7 +93,7 @@
       "published_at": "2026-12-26T09:34:32+00:00"
     },
     {
-      "id": "the-decoder-348095476",
+      "id": "the-decoder-5346669992",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -93,7 +104,7 @@
       "published_at": "2026-12-26T09:34:13+00:00"
     },
     {
-      "id": "the-decoder-2441865422",
+      "id": "the-decoder-5265028513",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -104,7 +115,7 @@
       "published_at": "2026-12-26T08:12:33+00:00"
     },
     {
-      "id": "the-decoder-6430773070",
+      "id": "the-decoder-2847947298",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -115,7 +126,7 @@
       "published_at": "2026-12-26T08:00:06+00:00"
     },
     {
-      "id": "simon-willison-1097361031",
+      "id": "simon-willison-4535665149",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -126,18 +137,7 @@
       "published_at": "2026-12-26T05:10:47+00:00"
     },
     {
-      "id": "the-decoder-6885083652",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/doom_comparison_image_skydive.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive.</p>\n<p>The article <...",
-      "link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-      "published_at": "2026-12-25T19:35:47+00:00"
-    },
-    {
-      "id": "simon-willison-6743621921",
+      "id": "simon-willison-1602719518",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -148,7 +148,7 @@
       "published_at": "2026-12-25T15:45:33+00:00"
     },
     {
-      "id": "simon-willison-8904839172",
+      "id": "simon-willison-8604812408",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -159,7 +159,7 @@
       "published_at": "2026-12-25T11:31:54+00:00"
     },
     {
-      "id": "simon-willison-8182770528",
+      "id": "simon-willison-6515019487",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -170,7 +170,7 @@
       "published_at": "2026-12-25T08:57:27+00:00"
     },
     {
-      "id": "thelec-424514481",
+      "id": "thelec-2297462924",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -181,7 +181,7 @@
       "published_at": "2026-12-25T01:44:45+00:00"
     },
     {
-      "id": "thelec-7373136068",
+      "id": "thelec-2508492402",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -192,7 +192,7 @@
       "published_at": "2026-12-25T01:44:45+00:00"
     },
     {
-      "id": "thelec-9046059547",
+      "id": "thelec-9831562874",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -203,7 +203,7 @@
       "published_at": "2026-12-25T01:44:45+00:00"
     },
     {
-      "id": "simon-willison-2012785018",
+      "id": "simon-willison-1535105016",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -214,7 +214,7 @@
       "published_at": "2026-12-24T22:58:15+00:00"
     },
     {
-      "id": "latent-space-5348237387",
+      "id": "latent-space-5543181264",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -225,7 +225,7 @@
       "published_at": "2026-12-24T19:22:22+00:00"
     },
     {
-      "id": "mit-tech-review-7101163728",
+      "id": "mit-tech-review-4404076712",
       "source_id": "mit-tech-review",
       "source_name": "MIT Technology Review",
       "category": "industry",
@@ -234,391 +234,6 @@
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the&#8230;",
       "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "published_at": "2026-12-24T10:00:00+00:00"
-    },
-    {
-      "id": "thelec-31954163",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Mobiltech Wins Indonesia National Base Map Contract",
-      "summary": "Mobiltech, a provider of spatial intelligence infrastructure for physical artificial intelligence (AI), has secured a contract for the Java Region 1 package of Indonesia\\'s national base map development project commissioned by the Geospatial Information Agency (BIG). The project is part of Indonesia\\'",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16749",
-      "published_at": "2026-12-24T08:27:48+00:00"
-    },
-    {
-      "id": "thelec-4342511096",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "AI Assistants Raise Privacy Concerns Over Non-User Data",
-      "summary": "People who do not use artificial intelligence (AI) assistants are also having their personal information collected, as AI assistants used by others gather data from smartphone contacts, messenger conversations and phone calls. Some services retain such information even after completing their assigne",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16748",
-      "published_at": "2026-12-24T08:27:48+00:00"
-    },
-    {
-      "id": "thelec-2476232071",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Cranberry Unveils AI River Rescue System",
-      "summary": "An artificial intelligence (AI)-powered rescue system has been developed to detect the sound of a person falling into the Han River and dispatch a drone to deploy flotation devices at the scene.Cranberry unveiled the field trial results of its physical AI-powered Han River rescue service, dubbed \\\"Pu",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16777",
-      "published_at": "2026-12-24T08:26:39+00:00"
-    },
-    {
-      "id": "thelec-2740102141",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "ServiceNow Zero-Day Vulnerability Actively Exploited",
-      "summary": "IT service automation provider ServiceNow has urged customers to promptly patch a critical zero-day vulnerability discovered in its AI Platform. The vulnerability has already been exploited and added to the US Cybersecurity and Infrastructure Security Agency\\'s (CISA) Known Exploited Vulnerabilities",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16765",
-      "published_at": "2026-12-24T08:26:39+00:00"
-    },
-    {
-      "id": "thelec-8674617908",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Rebellions Suffers Customer Data Breach",
-      "summary": "South Korean fabless chipmaker Rebellions suffered a customer data breach resulting from unauthorized external access.According to a notice posted on Rebellions\\' website and reviewed on Dec. 24, the initial attack occurred between Dec. 16 and 17. The attacker used stolen credentials to access some o",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16762",
-      "published_at": "2026-12-24T08:26:39+00:00"
-    },
-    {
-      "id": "thelec-771622097",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "General-Purpose AI Outperforms Robotics Models in Factory Tasks",
-      "summary": "General-purpose artificial intelligence (AI) models such as ChatGPT and Gemini achieved higher task completion rates than AI models specifically designed to control industrial robots, according to experimental results. Both categories, however, recorded low success rates, suggesting substantial tech",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16755",
-      "published_at": "2026-12-24T08:26:39+00:00"
-    },
-    {
-      "id": "thelec-8004973982",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "VAIV Company to Lead Government AI Policy Platform Project",
-      "summary": "AI company VAIV Company said Dec. 23 that it has been selected as the lead organization for the “AI-Based Direct Participatory Democracy: AI for Everyone Platform” project under the 2026 AI Transformation (AX) Demonstration Valley Development R&amp;D Program.The project is jointly led by the Ministry of",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16752",
-      "published_at": "2026-12-24T08:26:39+00:00"
-    },
-    {
-      "id": "thelec-2418570791",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "AIWORKX's AgentRigor Earns Grade 1 GS Certification",
-      "summary": "AIWORKX, a provider of software testing, artificial intelligence (AI) data and solutions, said its AgentRigor™ 1.0 received Grade 1 Good Software (GS) certification from the Telecommunications Technology Association (TTA). The company plans to leverage the certification to expand its customer base i",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16751",
-      "published_at": "2026-12-24T08:26:39+00:00"
-    },
-    {
-      "id": "thelec-8249649567",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Coway Website Wins Top Honor at Web Award Korea",
-      "summary": "Coway said Dec. 23 that its Environmental Analysis Center website won the grand prize in the information services category at Web Award Korea 2026, organized by the Korea Internet Professionals Association (KIPFA).Web Award Korea is an annual awards program in which a panel of South Korean web profe",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16746",
-      "published_at": "2026-12-24T08:11:43+00:00"
-    },
-    {
-      "id": "thelec-2072336192",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "DAPA, LIG D&A Launch Long-Range Radar Production",
-      "summary": "The Defense Acquisition Program Administration (DAPA) and LIG Defense & Aerospace (LIG D&amp;A) are moving forward with a 255.9 billion won contract signed on Dec. 15 for the mass production of long-range radar systems.DAPA said Dec. 23 that it held a production kickoff meeting at LIG D&amp;A\\'s Gumi facilit",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16757",
-      "published_at": "2026-12-24T08:11:32+00:00"
-    },
-    {
-      "id": "thelec-3533740274",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Kolon Spaceworks, Bone AI Target Global Unmanned Systems Market",
-      "summary": "Kolon Spaceworks is partnering with artificial intelligence (AI) defense company Bone AI to expand into the global unmanned systems market.Kolon Spaceworks said Dec. 23 that it signed a memorandum of understanding (MOU) with Bone AI on Dec. 22 to establish an unmanned systems manufacturing ecosystem",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16759",
-      "published_at": "2026-12-24T08:11:29+00:00"
-    },
-    {
-      "id": "thelec-7259932075",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Hanwha Systems to Invest 1 Trillion Won in Jeju Space Industry",
-      "summary": "Hanwha Systems will develop Jeju into a strategic hub for the space industry through a private-sector investment of 1 trillion won.Hanwha Systems said on Dec. 23 that it had signed an investment agreement for the Jeju Space Industry Mega Project at the Hanwha Jeju Space Center in Seogwipo, Jeju. The",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16772",
-      "published_at": "2026-12-24T08:11:22+00:00"
-    },
-    {
-      "id": "thelec-554556072",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "JR Battery System to Develop Mobile EV Chargers",
-      "summary": "JR Battery System is developing a mobile charging solution to recharge depleted electric vehicles (EVs) on-site. The initiative focuses on reducing the cost and weight of conventional mobile charging equipment by using swappable batteries designed for electric two-wheelers.JR Battery System said on",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16773",
-      "published_at": "2026-12-24T08:11:21+00:00"
-    },
-    {
-      "id": "thelec-5879117741",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "LIG D&A Wins Follow-On Hyeongung Production Contract",
-      "summary": "LIG Defense & Aerospace (D&amp;A) said in a regulatory filing on Dec. 24 that it had signed a Phase 4-2 mass-production contract for the Hyeongung anti-tank guided missile system with the Defense Acquisition Program Administration (DAPA).The agreement follows a 100.2 billion won fourth-phase production",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16774",
-      "published_at": "2026-12-24T08:11:20+00:00"
-    },
-    {
-      "id": "thelec-3645529445",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "LIG D&A to Develop Naval Intelligence Collection Systems",
-      "summary": "LIG Defense & Aerospace (D&amp;A) said in a regulatory filing on Dec. 24 that it had signed a contract with the Defense Acquisition Program Administration (DAPA) to develop three types of intelligence collection systems for the AGX-III naval intelligence ship.The contract is valued at 217.9 billion won,",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16775",
-      "published_at": "2026-12-24T08:11:19+00:00"
-    },
-    {
-      "id": "thelec-9504268254",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Innox Lithium Begins Lithium Hydroxide Supply, Samsung SDI Likely Customer",
-      "summary": "Innox Lithium is supplying mass-produced, high-purity lithium hydroxide to a major South Korean battery manufacturer. The company did not disclose the customer\\'s identity, but Samsung SDI is considered the most likely recipient.Innox Lithium said on Dec. 24 that it had obtained final quality approva",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16776",
-      "published_at": "2026-12-24T08:11:16+00:00"
-    },
-    {
-      "id": "latent-space-5306962515",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-      "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
-      "link": "https://latent.space/p/ainews-agent-oversight/",
-      "published_at": "2026-12-24T08:09:05+00:00"
-    },
-    {
-      "id": "thelec-3701924283",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Broadcom Validates Samsung Electro-Mechanics' Glass Substrate",
-      "summary": "Samsung Electro-Mechanics\\' glass substrate for semiconductor packaging has passed an initial reliability evaluation by US chipmaker Broadcom, THE ELEC confirmed on Dec. 24.The substrate reportedly underwent testing for performance, electrical characteristics and durability in a fully assembled packa",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16764",
-      "published_at": "2026-12-24T05:17:09+00:00"
-    },
-    {
-      "id": "thelec-1280593532",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "LG Innotek Captures Earth With Space Camera",
-      "summary": "LG Innotek has successfully captured images of Earth using its proprietary space camera module, marking the first time the company\\'s camera module performance has been validated in an actual space environment.LG Innotek said Dec. 23 that it captured images of Earth using a 5-megapixel camera module",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16761",
-      "published_at": "2026-12-24T05:17:09+00:00"
-    },
-    {
-      "id": "thelec-7091204324",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "KEC to Build 500 Billion Won Foundry in Gumi",
-      "summary": "Power semiconductor manufacturer KEC plans to establish a non-memory semiconductor foundry worth up to 500 billion won in partnership with North Gyeongsang Province and the city of Gumi. The project involves converting an existing production line to 8-inch wafers and building two additional lines.Th",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16760",
-      "published_at": "2026-12-24T05:17:09+00:00"
-    },
-    {
-      "id": "thelec-698710233",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Taesung's PCB Equipment Orders Surge, New Plant Nears Full Capacity",
-      "summary": "Taesung is expected to utilize most of the production capacity at its new Cheonan plant, completed in 2026, in 2027 amid a surge in orders for printed circuit board (PCB) manufacturing equipment.The increase comes as semiconductor substrate manufacturers expand equipment orders to meet growing deman",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16740",
-      "published_at": "2026-12-24T05:17:09+00:00"
-    },
-    {
-      "id": "thelec-7926412501",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "STMicroelectronics Unveils AI Data Center Optical Engine Platform",
-      "summary": "STMicroelectronics (ST) has launched an optical engine development and manufacturing platform for artificial intelligence (AI) data centers. By securing light source technology from a French optical semiconductor company, ST can now offer the key semiconductor technologies required for optical engin",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16736",
-      "published_at": "2026-12-24T05:17:09+00:00"
-    },
-    {
-      "id": "thelec-1183783413",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Philoptics Names New CEO to Lead Glass Substrate Business",
-      "summary": "Philoptics has promoted Senior Vice President (SVP) Ryu Sang-gil, who spearheaded its entry into the glass substrate market and equipment development, to president and CEO. The company is adopting a dual-CEO structure for the first time since its founding. Founder and Chairman Han Ki-soo will overse",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16734",
-      "published_at": "2026-12-24T05:17:09+00:00"
-    },
-    {
-      "id": "thelec-7427882233",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "JWMT Files for Kosdaq Listing Review",
-      "summary": "JWMT, formerly Jungwoo M-Tech, has filed for a preliminary Kosdaq listing review, formally initiating its initial public offering (IPO) process. The company aims to go public in the first half of 2027. It plans to use the IPO proceeds to invest in glass substrate mass production facilities, with pro",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16733",
-      "published_at": "2026-12-24T05:17:09+00:00"
-    },
-    {
-      "id": "thelec-3949685524",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "STMicroelectronics Signs Multibillion-Dollar AWS Deal",
-      "summary": "STMicroelectronics has signed a multibillion-dollar long-term supply agreement with Amazon Web Services (AWS). The chipmaker will supply large volumes of indium phosphide (InP)-based continuous-wave (CW) lasers for optical interconnects in artificial intelligence (AI) data centers.ST said on Dec. 23",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16732",
-      "published_at": "2026-12-24T05:17:09+00:00"
-    },
-    {
-      "id": "thelec-7971244471",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "S&P Cuts Nvidia's Credit Rating to AA-",
-      "summary": "S&amp;P Global Ratings downgraded Nvidia\\'s credit rating by one notch. The rating agency said that while Nvidia\\'s competitive position in the artificial intelligence (AI) chip market and financial strength remain robust, alleged export control violations and weaknesses in internal controls could adverse",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16730",
-      "published_at": "2026-12-24T05:17:09+00:00"
-    },
-    {
-      "id": "thelec-6804154011",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Panmnesia, AMD Explore CXL Memory Expansion",
-      "summary": "Panmnesia is working with AMD to develop artificial intelligence (AI) data center technology that enables multiple server racks to share a single large-capacity memory pool.Panmnesia said on Dec. 23 that it is exploring collaboration to integrate its proprietary PCIe 6.4-CXL 3.2 Fusion Switch with A",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16729",
-      "published_at": "2026-12-24T05:17:09+00:00"
-    },
-    {
-      "id": "thelec-5764977959",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Samsung to Unveil Agentic AI TVs",
-      "summary": "Samsung Electronics will unveil agentic artificial intelligence (AI) TVs in 2027 that can understand user requests and perform the necessary tasks. The company aims to transform TVs from screens for displaying content into AI devices that assist users in their daily lives.Samsung Electronics said on",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16720",
-      "published_at": "2026-12-24T05:17:09+00:00"
-    },
-    {
-      "id": "thelec-6165640451",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Samsung Display Unveils 83-Inch QD-OLED",
-      "summary": "Samsung Display is introducing its first 83-inch quantum dot organic light-emitting diode (QD-OLED) panel, adding to its existing 55-, 65- and 77-inch offerings. The new panel targets the ultra-large TV market.Samsung Display said on Dec. 23 that it will unveil its 2027 product lineup, including the",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16719",
-      "published_at": "2026-12-24T05:17:09+00:00"
-    },
-    {
-      "id": "thelec-5703988296",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Intel Secures Commitments for 2 Million AI GPUs in China",
-      "summary": "Intel has secured purchase commitments for artificial intelligence (AI) chips worth up to $22 billion in China. The US chipmaker is emerging as an alternative supplier after Nvidia halted shipments of AI chips designed for the Chinese market.According to Reuters on Dec. 22, Chinese technology giants",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16709",
-      "published_at": "2026-12-24T05:17:09+00:00"
-    },
-    {
-      "id": "thelec-3939505974",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Luken Technologies Raises 5 Billion Won at 48.3% Premium",
-      "summary": "Luken Technologies is securing a 5 billion won investment from SV Investment by issuing new shares at a 48.3% premium to the reference share price. The proceeds will be used to secure working capital to address shortages of certain raw materials.Luken Technologies said in a regulatory filing on Dec.",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16708",
-      "published_at": "2026-12-24T05:17:09+00:00"
-    },
-    {
-      "id": "thelec-4209375437",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Infineon Signs 8-Inch SiC Wafer Supply Deal With Resonac",
-      "summary": "German power semiconductor manufacturer Infineon has signed a long-term supply agreement (LTA) with Japan\\'s Resonac for 8-inch silicon carbide (SiC) epitaxial wafers. Infineon is accelerating its transition to 8-inch SiC production as demand for power semiconductors for artificial intelligence (AI)",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16707",
-      "published_at": "2026-12-24T05:17:09+00:00"
-    },
-    {
-      "id": "thelec-9278773062",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Toray to Establish Polyimide Production Base in Taiwan",
-      "summary": "Japan\\'s Toray plans to establish a production base for semiconductor-grade polyimide (PI) materials in Taiwan through a joint venture with a local semiconductor materials supplier.Toray announced on Dec. 21 that it would establish a joint venture, Toray AEMC, with Taiwan\\'s Advanced Echem Materials C",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16706",
-      "published_at": "2026-12-24T05:17:09+00:00"
-    },
-    {
-      "id": "thelec-8419102908",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "LG CEO Says Manufacturing Expertise Will Accelerate Physical AI",
-      "summary": "LG Electronics President Lyu Jae-cheol identified decades of manufacturing experience as a competitive advantage in the era of physical artificial intelligence (AI). The company aims to accelerate robot commercialization by combining Big Tech\\'s AI technologies with real-world data held by manufactur",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16705",
-      "published_at": "2026-12-24T05:17:09+00:00"
-    },
-    {
-      "id": "thelec-3743049441",
-      "source_id": "thelec",
-      "source_name": "TheElec",
-      "category": "supply-chain",
-      "module": "⚙️ 供应链与硬件",
-      "title": "Nvidia's Jensen Huang Eyes AI Infrastructure Expansion Into Space",
-      "summary": "Nvidia CEO Jensen Huang outlined the company\\'s business achievements this year and management strategy for next year in a year-end letter to employees. Following the mass production of next-generation artificial intelligence (AI) chips and networking products this year, Nvidia plans to expand its AI",
-      "link": "https://www.thelec.net/news/articleView.html?idxno=16695",
-      "published_at": "2026-12-24T05:17:09+00:00"
     }
   ]
 }
