@@ -1,11 +1,176 @@
 {
-  "generated_at": "2026-12-28T08:45:44.470568+00:00",
+  "generated_at": "2026-12-28T19:49:43.592920+00:00",
   "window_hours": 72,
   "source_count": 21,
-  "count": 21,
+  "count": 26,
   "items": [
     {
-      "id": "thelec-5945284303",
+      "id": "the-decoder-1285410863",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/llm_coding.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1344\" /></p>\n<p>        The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average of 24.6 percentage points.</p>\n<p>The article <a href=\"ht...",
+      "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "published_at": "2026-12-28T18:41:12+00:00"
+    },
+    {
+      "id": "aws-ml-21219490",
+      "source_id": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "category": "ai-products",
+      "module": "🛠️ 产品与工具",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "published_at": "2026-12-28T18:05:17+00:00"
+    },
+    {
+      "id": "aws-ml-3504846582",
+      "source_id": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "category": "ai-products",
+      "module": "🛠️ 产品与工具",
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "published_at": "2026-12-28T17:08:11+00:00"
+    },
+    {
+      "id": "aws-ml-6241491359",
+      "source_id": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "category": "ai-products",
+      "module": "🛠️ 产品与工具",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "published_at": "2026-12-28T16:30:45+00:00"
+    },
+    {
+      "id": "github-ai-1405009787",
+      "source_id": "github-ai",
+      "source_name": "GitHub AI & ML",
+      "category": "ai-products",
+      "module": "🛠️ 产品与工具",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "summary": "<p>When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…</p>\n<p>The post <a href=\"https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/\">Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "published_at": "2026-12-28T16:00:00+00:00"
+    },
+    {
+      "id": "the-decoder-4430805906",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1152\" src=\"https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"2048\" /></p>\n<p>        Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani said the module was designed to detect account farms without reading users' chats.</p>\n<p>The article <a href=\"https://the-decoder.com/a...",
+      "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+      "published_at": "2026-12-28T15:38:17+00:00"
+    },
+    {
+      "id": "the-decoder-6997271742",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Users could be liable for what AI agents do, even when they have little control over them",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/neural_net_steering_control_agents.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests. The researchers argue that liability should reflect who's ...",
+      "link": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+      "published_at": "2026-12-28T15:14:57+00:00"
+    },
+    {
+      "id": "latent-space-3982376052",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+      "link": "https://latent.space/p/ai-media-2026/",
+      "published_at": "2026-12-28T15:00:00+00:00"
+    },
+    {
+      "id": "the-decoder-8307545597",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents.</p>\n<p>The article <a href=\"https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/\">Google will ban AI age...",
+      "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "published_at": "2026-12-28T11:45:23+00:00"
+    },
+    {
+      "id": "the-decoder-9651529584",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/neural_net_mosaic_human_intelligence.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1360\" /></p>\n<p>        Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosaic intelligence.\" But once AI gets good enough at coordinating, compa...",
+      "link": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+      "published_at": "2026-12-28T11:11:06+00:00"
+    },
+    {
+      "id": "thelec-6086856678",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Hanwha Systems to Develop Ground-Air-Space Tactical Comms Tech",
+      "summary": "Hanwha Systems is pursuing the development of next-generation tactical communications technology connecting military forces across ground, air and space domains.Hanwha Systems said on Dec. 28 that it had been selected as the lead organization for three key technology development projects under the K",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16791",
+      "published_at": "2026-12-28T10:35:51+00:00"
+    },
+    {
+      "id": "thelec-2755031971",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Hyundai Rotem Signs 372.9 Billion Won Contract to Produce K2 Tanks for Marine Corps",
+      "summary": "Hyundai Rotem said in a regulatory filing on Dec. 28 that it had signed a contract with the Defense Acquisition Program Administration (DAPA) for the fourth production phase of its K2 main battle tanks.The contract is valued at 372.9 billion won, equivalent to 6.4% of the company\\'s revenue in 2025.",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16799",
+      "published_at": "2026-12-28T10:35:45+00:00"
+    },
+    {
+      "id": "the-decoder-4356617070",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"756\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/ai_resaerch_impact.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1344\" /></p>\n<p>        AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially pronounced in papers that showed signs of AI use.</p>\n<p>The article <a href...",
+      "link": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+      "published_at": "2026-12-28T10:24:36+00:00"
+    },
+    {
+      "id": "the-decoder-4197623389",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/09/konkurrenz_usa_china.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on Taiwan inevitable and push Beijing to build its own chip industry. Trump says he won't sign the Export Controls Modernization Act, but he hasn't announced a veto either. The bill could still become law by ...",
+      "link": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
+      "published_at": "2026-12-28T09:00:37+00:00"
+    },
+    {
+      "id": "thelec-2042533955",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Samsung Electronics Reports Leak of 1,600 Employee Records After Supplier Hack",
+      "summary": "More than 1,600 records of personal information belonging to Samsung Electronics employees were exposed after a supplier to the company\\'s Device Solutions (DS) division, which oversees its semiconductor business, was hacked, allowing attackers to access Samsung\\'s corporate cloud system.According to",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16788",
+      "published_at": "2026-12-28T08:50:04+00:00"
+    },
+    {
+      "id": "thelec-1305624285",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -16,7 +181,7 @@
       "published_at": "2026-12-28T00:04:04+00:00"
     },
     {
-      "id": "thelec-6240859358",
+      "id": "thelec-8162258471",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -27,7 +192,7 @@
       "published_at": "2026-12-28T00:04:04+00:00"
     },
     {
-      "id": "the-decoder-1966512136",
+      "id": "the-decoder-2357017224",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -38,7 +203,7 @@
       "published_at": "2026-12-27T18:35:03+00:00"
     },
     {
-      "id": "the-decoder-6620796366",
+      "id": "the-decoder-8023314660",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -49,7 +214,7 @@
       "published_at": "2026-12-27T15:09:44+00:00"
     },
     {
-      "id": "google-deepmind-3627806136",
+      "id": "google-deepmind-7583113517",
       "source_id": "google-deepmind",
       "source_name": "Google DeepMind",
       "category": "ai-models",
@@ -60,7 +225,7 @@
       "published_at": "2026-12-27T14:50:31+00:00"
     },
     {
-      "id": "the-decoder-1178691185",
+      "id": "the-decoder-4027192120",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -71,7 +236,7 @@
       "published_at": "2026-12-27T14:19:17+00:00"
     },
     {
-      "id": "simon-willison-1644320832",
+      "id": "simon-willison-6062465585",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -82,7 +247,7 @@
       "published_at": "2026-12-27T12:25:25+00:00"
     },
     {
-      "id": "simon-willison-3990467396",
+      "id": "simon-willison-4668310792",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -93,18 +258,7 @@
       "published_at": "2026-12-27T11:54:04+00:00"
     },
     {
-      "id": "the-decoder-5594711914",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI.</p>\n<p>The article <a href=\"https://the-decoder.com/openai-says-its-ai-has...",
-      "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-      "published_at": "2026-12-27T10:45:24+00:00"
-    },
-    {
-      "id": "simon-willison-8503006775",
+      "id": "simon-willison-5203716829",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -115,29 +269,7 @@
       "published_at": "2026-12-27T10:05:56+00:00"
     },
     {
-      "id": "the-decoder-754010162",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
-      "summary": "<p><img alt=\"Spielfigur läuft über eine Wiese durch ein gezeichnetes Fachwerkdorf mit strohgedeckten Häusern, Bach und Windmühle, dahinter ein Schloss auf einem Hügel.\" class=\"attachment-full size-full wp-post-image\" height=\"774\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/hy-world-3-01-hero.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from Worl...",
-      "link": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
-      "published_at": "2026-12-27T09:54:10+00:00"
-    },
-    {
-      "id": "the-decoder-4289367356",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else relying solely on Pangram (or worse, its percentage scores) to determine ...",
-      "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
-      "published_at": "2026-12-27T09:50:42+00:00"
-    },
-    {
-      "id": "latent-space-5365318618",
+      "id": "latent-space-6995234172",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -148,51 +280,7 @@
       "published_at": "2026-12-26T23:44:20+00:00"
     },
     {
-      "id": "the-decoder-8713328603",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/looped_transformer_no_cot.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1344\" /></p>\n<p>        Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered.</p>\n<p>The artic...",
-      "link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
-      "published_at": "2026-12-26T19:10:36+00:00"
-    },
-    {
-      "id": "the-decoder-1838640437",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"864\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/red_cross.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1536\" /></p>\n<p>        GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the models abandoned their initial recommendations. Keep pressin...",
-      "link": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
-      "published_at": "2026-12-26T13:36:24+00:00"
-    },
-    {
-      "id": "the-decoder-5107597239",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"756\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/ai_fake_citations.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1344\" /></p>\n<p>        Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams.</p>\n<p>The article <a href=\"https://the-decoder.com/ai-generated-more-than-10...",
-      "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-      "published_at": "2026-12-26T11:32:50+00:00"
-    },
-    {
-      "id": "the-decoder-8444298975",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
-      "summary": "<p><img alt=\"Frau singt an einem Palmenstrand in ein Mikrofon, vor ihr schwebt eine transparente HappyShrimp-Anzeige mit roter Wellenform und chinesischer Schrift.\" class=\"attachment-full size-full wp-post-image\" height=\"1013\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/happyshrimp-20-01-voice-imitation.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1800\" /></p>\n<p>        Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long.</p>\n<p>The article <a href=\"https://the-decoder....",
-      "link": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
-      "published_at": "2026-12-26T10:19:36+00:00"
-    },
-    {
-      "id": "simon-willison-4195804483",
+      "id": "simon-willison-5526854929",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -201,39 +289,6 @@
       "summary": "<blockquote cite=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\"><p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see <a href=\"https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#agent-ensembles-act-paranoid-about-rules-checks-and-overseers-and-often-seem-focused-on-appearing-compliant-rather-than-underlying-intent\">pic 2</a>) - we are making progress, but haven't fixed the issue yet. To get the most out of it, yo...",
       "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
       "published_at": "2026-12-26T05:10:47+00:00"
-    },
-    {
-      "id": "simon-willison-100080925",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Pelican brass band Christmas carols",
-      "summary": "<p>For Christmas Day, I had Claude (Opus 5.6) create this <a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\">animated scene</a> of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.</p>\n<p><a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\"><img alt=\"Screenshot of an interactive Pelican carol concert. On a snowy pier at dusk, nine 3D-rendered brown pelicans in festive hats and scarves form a brass band: eight play trumpets, French horns, trombones, a sousaphone and a drum, while the...",
-      "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-      "published_at": "2026-12-25T15:45:33+00:00"
-    },
-    {
-      "id": "simon-willison-9356013796",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "summary": "<p><strong><a href=\"https://datasette.io/videos/day-25-building-datasette-plugins\">How I build and release Datasette plugins (Datasette Advent Day 25)</a></strong></p>\nMy full process for building and shipping a new Datasette plugin, using the <a href=\"https://github.com/simonw/datasette-plugin\">datasette-plugin cookiecutter template</a>, GitHub Actions, and a little bit of help from Claude Code.</p>\n<p>The plugin built in the video is <a href=\"https://github.com/datasette/datasette-sparklines\">datasette-sparklines</a>, which turns JSON arrays of numbers into little inline charts. It's <a h...",
-      "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-      "published_at": "2026-12-25T11:31:54+00:00"
-    },
-    {
-      "id": "simon-willison-3995463986",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "datasette-sparklines 0.1",
-      "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-sparklines/releases/tag/0.1\">datasette-sparklines 0.1</a></p>\n        <p>The plugin I built while recording <a href=\"https://simonwillison.net/2026/Dec/25/building-datasette-plugins/\">this video</a>.</p>\n<p><img alt=\"A table with names of packages and sparklines showing their daily downloads.\" src=\"https://static.simonwillison.net/static/2026/datasette-sparklines.webp\" /></p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
-      "link": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
-      "published_at": "2026-12-25T08:57:27+00:00"
     }
   ]
 }
