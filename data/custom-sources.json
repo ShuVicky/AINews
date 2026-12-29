@@ -1,11 +1,143 @@
 {
-  "generated_at": "2026-12-29T10:31:02.790247+00:00",
+  "generated_at": "2026-12-29T18:33:45.478070+00:00",
   "window_hours": 72,
   "source_count": 21,
-  "count": 36,
+  "count": 45,
   "items": [
     {
-      "id": "the-decoder-7976086700",
+      "id": "the-decoder-2144286693",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Hacker steals code from two of Google's Gemini AI models",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work togethe...",
+      "link": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+      "published_at": "2026-12-29T17:35:23+00:00"
+    },
+    {
+      "id": "aws-ml-7858396472",
+      "source_id": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "category": "ai-products",
+      "module": "🛠️ 产品与工具",
+      "title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse what already exists.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "published_at": "2026-12-29T16:52:04+00:00"
+    },
+    {
+      "id": "aws-ml-4324118172",
+      "source_id": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "category": "ai-products",
+      "module": "🛠️ 产品与工具",
+      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "published_at": "2026-12-29T16:50:05+00:00"
+    },
+    {
+      "id": "github-ai-7485067509",
+      "source_id": "github-ai",
+      "source_name": "GitHub AI & ML",
+      "category": "ai-products",
+      "module": "🛠️ 产品与工具",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "summary": "<p>The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.</p>\n<p>The post <a href=\"https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/\">Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "published_at": "2026-12-29T16:00:00+00:00"
+    },
+    {
+      "id": "thelec-1781113266",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Changwon Gi Jun to Acquire LTC for 200 Billion Won",
+      "summary": "Changwon Gi Jun, a power infrastructure contractor for SK hynix, will acquire semiconductor and display materials supplier LTC for 200 billion won. The company will pay a control premium of approximately 82% to acquire a 26.07% stake in LTC, which has a market capitalization of around 420 billion wo",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16840",
+      "published_at": "2026-12-29T14:30:03+00:00"
+    },
+    {
+      "id": "thelec-5022230282",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Samsung, TechWing Jointly Develop Memory Test Handler",
+      "summary": "Samsung Electronics has jointly developed a next-generation memory test handler with TechWing, the world\\'s largest supplier of such equipment. TechWing is set to enter Samsung\\'s handler supply chain for the first time, ending more than two decades of exclusive supply by Samsung subsidiary Semes.Tech",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16821",
+      "published_at": "2026-12-29T14:30:03+00:00"
+    },
+    {
+      "id": "the-decoder-3578796862",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"758\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/claude_kraken_2.jpeg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1344\" /></p>\n<p>        After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tries to win back users' trust.</p>\n<p>The article <...",
+      "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "published_at": "2026-12-29T14:02:07+00:00"
+    },
+    {
+      "id": "thelec-3184890092",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Mplus Makes First Robot Supply to Chipmaker",
+      "summary": "Battery equipment maker Mplus has entered the semiconductor manufacturing robot market. The company is expected to accelerate revenue diversification following its first achievement in a business outside battery equipment.Mplus has supplied six safety inspection robots to a South Korean semiconducto",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16822",
+      "published_at": "2026-12-29T13:16:44+00:00"
+    },
+    {
+      "id": "thelec-1001042033",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Perigee Aerospace to Supply Rocket Engines to Hanwha Aerospace",
+      "summary": "Perigee Aerospace, a private space launch vehicle and propulsion system developer, said on Dec. 29 that it had signed a memorandum of understanding (MOU) with Hanwha Aerospace on Dec. 28 to collaborate on the development and supply of a three-ton-thrust upper-stage engine for the Hanwha Launch Vehic",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16825",
+      "published_at": "2026-12-29T13:16:34+00:00"
+    },
+    {
+      "id": "thelec-9540468471",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Naintech to Unveil AI Server Rack Cooling System at CES 2027",
+      "summary": "Naintech is expanding the application of its thermoelectric cooling technology from semiconductor chips to entire artificial intelligence (AI) server racks. The company has developed a system combining conventional air and liquid cooling with thermoelectric cooling technology.Naintech said on Dec. 2",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16831",
+      "published_at": "2026-12-29T13:16:25+00:00"
+    },
+    {
+      "id": "thelec-9921404405",
+      "source_id": "thelec",
+      "source_name": "TheElec",
+      "category": "supply-chain",
+      "module": "⚙️ 供应链与硬件",
+      "title": "Korea Zinc to Use Composite Copper Foil in Drone Batteries",
+      "summary": "Korea Zinc has developed composite copper foil designed to reduce battery weight. The company will test the commercial viability of the material by equipping industrial drones with batteries incorporating the composite foil.Korea Zinc said on Dec. 29 that it had produced prototype drone batteries us",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16834",
+      "published_at": "2026-12-29T13:16:22+00:00"
+    },
+    {
+      "id": "the-decoder-3887813626",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/07/openai_logo_large_right.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, while most investors are balking at the company's $1.25 trillion target valuation. Like rival Anthropic, OpenAI is under pressure to...",
+      "link": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+      "published_at": "2026-12-29T11:00:10+00:00"
+    },
+    {
+      "id": "the-decoder-32523370",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -16,7 +148,7 @@
       "published_at": "2026-12-29T10:16:13+00:00"
     },
     {
-      "id": "the-decoder-9155839725",
+      "id": "the-decoder-6446132099",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -27,7 +159,7 @@
       "published_at": "2026-12-29T10:01:39+00:00"
     },
     {
-      "id": "the-decoder-3570639131",
+      "id": "the-decoder-1487054788",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -38,7 +170,7 @@
       "published_at": "2026-12-29T09:35:14+00:00"
     },
     {
-      "id": "latent-space-2038967817",
+      "id": "latent-space-4973586156",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -49,7 +181,7 @@
       "published_at": "2026-12-29T06:27:20+00:00"
     },
     {
-      "id": "thelec-4898231643",
+      "id": "thelec-8333328241",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -60,7 +192,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-1792150314",
+      "id": "thelec-7668998328",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -71,7 +203,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-3113762182",
+      "id": "thelec-2548545541",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -82,7 +214,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-8386335457",
+      "id": "thelec-592192629",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -93,7 +225,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-8504733106",
+      "id": "thelec-5361112968",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -104,7 +236,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-5759926364",
+      "id": "thelec-4625383446",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -115,7 +247,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-830948125",
+      "id": "thelec-8917126",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -126,7 +258,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-6717545994",
+      "id": "thelec-5407134036",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -137,7 +269,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-6516228387",
+      "id": "thelec-9030741399",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -148,7 +280,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-3850999213",
+      "id": "thelec-9590940716",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -159,7 +291,7 @@
       "published_at": "2026-12-28T22:44:21+00:00"
     },
     {
-      "id": "the-decoder-4750758917",
+      "id": "the-decoder-3659207012",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -170,7 +302,7 @@
       "published_at": "2026-12-28T18:41:12+00:00"
     },
     {
-      "id": "aws-ml-1947299843",
+      "id": "aws-ml-817000536",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -181,7 +313,7 @@
       "published_at": "2026-12-28T18:05:17+00:00"
     },
     {
-      "id": "aws-ml-6683554366",
+      "id": "aws-ml-1103784911",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -192,7 +324,7 @@
       "published_at": "2026-12-28T17:08:11+00:00"
     },
     {
-      "id": "aws-ml-7296973253",
+      "id": "aws-ml-174341416",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -203,7 +335,7 @@
       "published_at": "2026-12-28T16:30:45+00:00"
     },
     {
-      "id": "github-ai-9749614843",
+      "id": "github-ai-5435683354",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -214,7 +346,7 @@
       "published_at": "2026-12-28T16:00:00+00:00"
     },
     {
-      "id": "the-decoder-1988877539",
+      "id": "the-decoder-6523091933",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -225,7 +357,7 @@
       "published_at": "2026-12-28T15:38:17+00:00"
     },
     {
-      "id": "the-decoder-2661258398",
+      "id": "the-decoder-1201659248",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -236,7 +368,7 @@
       "published_at": "2026-12-28T15:14:57+00:00"
     },
     {
-      "id": "latent-space-9532486405",
+      "id": "latent-space-4372798210",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -247,7 +379,7 @@
       "published_at": "2026-12-28T15:00:00+00:00"
     },
     {
-      "id": "the-decoder-1391430258",
+      "id": "the-decoder-1548829180",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -258,18 +390,7 @@
       "published_at": "2026-12-28T11:45:23+00:00"
     },
     {
-      "id": "the-decoder-9714658139",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/neural_net_mosaic_human_intelligence.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1360\" /></p>\n<p>        Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosaic intelligence.\" But once AI gets good enough at coordinating, compa...",
-      "link": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
-      "published_at": "2026-12-28T11:11:06+00:00"
-    },
-    {
-      "id": "thelec-6201598721",
+      "id": "thelec-9235884082",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -280,7 +401,7 @@
       "published_at": "2026-12-28T10:35:51+00:00"
     },
     {
-      "id": "thelec-575867834",
+      "id": "thelec-1780023643",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -291,29 +412,7 @@
       "published_at": "2026-12-28T10:35:45+00:00"
     },
     {
-      "id": "the-decoder-4658050499",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"756\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/ai_resaerch_impact.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1344\" /></p>\n<p>        AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially pronounced in papers that showed signs of AI use.</p>\n<p>The article <a href...",
-      "link": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
-      "published_at": "2026-12-28T10:24:36+00:00"
-    },
-    {
-      "id": "the-decoder-4506105116",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/09/konkurrenz_usa_china.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on Taiwan inevitable and push Beijing to build its own chip industry. Trump says he won't sign the Export Controls Modernization Act, but he hasn't announced a veto either. The bill could still become law by ...",
-      "link": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
-      "published_at": "2026-12-28T09:00:37+00:00"
-    },
-    {
-      "id": "thelec-1544399486",
+      "id": "thelec-918286163",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -324,7 +423,7 @@
       "published_at": "2026-12-28T08:50:04+00:00"
     },
     {
-      "id": "thelec-5868280085",
+      "id": "thelec-2773709006",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -335,7 +434,7 @@
       "published_at": "2026-12-28T00:04:04+00:00"
     },
     {
-      "id": "thelec-9240365423",
+      "id": "thelec-5185774441",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -346,7 +445,7 @@
       "published_at": "2026-12-28T00:04:04+00:00"
     },
     {
-      "id": "google-deepmind-508855145",
+      "id": "google-deepmind-2814236912",
       "source_id": "google-deepmind",
       "source_name": "Google DeepMind",
       "category": "ai-models",
@@ -357,7 +456,7 @@
       "published_at": "2026-12-27T14:50:31+00:00"
     },
     {
-      "id": "simon-willison-7181670365",
+      "id": "simon-willison-7029005203",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -368,7 +467,7 @@
       "published_at": "2026-12-27T12:25:25+00:00"
     },
     {
-      "id": "simon-willison-4428321004",
+      "id": "simon-willison-7556242057",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -379,7 +478,7 @@
       "published_at": "2026-12-27T11:54:04+00:00"
     },
     {
-      "id": "simon-willison-361625760",
+      "id": "simon-willison-3771730565",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -390,7 +489,7 @@
       "published_at": "2026-12-27T10:05:56+00:00"
     },
     {
-      "id": "latent-space-4519802768",
+      "id": "latent-space-5100121323",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
