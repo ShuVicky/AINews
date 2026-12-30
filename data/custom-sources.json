@@ -1,11 +1,88 @@
 {
-  "generated_at": "2026-12-30T06:59:47.496841+00:00",
+  "generated_at": "2026-12-30T14:58:45.947708+00:00",
   "window_hours": 72,
   "source_count": 21,
-  "count": 63,
+  "count": 61,
   "items": [
     {
-      "id": "simon-willison-7957207542",
+      "id": "the-decoder-3317598768",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1348\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/seedance_table_demo_screenshot-e1798642166843.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"2444\" /></p>\n<p>        ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even helped real-world robots complete tasks m...",
+      "link": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+      "published_at": "2026-12-30T14:46:24+00:00"
+    },
+    {
+      "id": "the-decoder-7746733273",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/qwen_dogs_image_35.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1360\" /></p>\n<p>        Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box.</p>\n<p>The article <a href=\"https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-deta...",
+      "link": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+      "published_at": "2026-12-30T13:26:54+00:00"
+    },
+    {
+      "id": "simon-willison-2617543974",
+      "source_id": "simon-willison",
+      "source_name": "Simon Willison",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Quoting Helen Toner",
+      "summary": "<blockquote cite=\"https://twitter.com/hlntnr/status/2138042531569188966\"><p>If Google's model weights were <em>not</em> stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://twitter.com/hlntnr/status/2138042531569188966\">Helen Toner</a>, responding to Google's frustratingly vague announcement <a href=\"https://blog.google/innovation-and-ai/technology/safety-security/un...",
+      "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "published_at": "2026-12-30T12:44:22+00:00"
+    },
+    {
+      "id": "the-decoder-2518129367",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"941\" src=\"https://the-decoder.com/wp-content/uploads/2026/09/claude_code_logo.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1672\" /></p>\n<p>        Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion.</p>\n<p>The article <a href=\"https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-...",
+      "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "published_at": "2026-12-30T11:21:33+00:00"
+    },
+    {
+      "id": "latent-space-3297377069",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "summary": "December 29, 2026 — CFP closes tomorrow!",
+      "link": "https://latent.space/p/ainews-gemini-4-breach/",
+      "published_at": "2026-12-30T10:40:07+00:00"
+    },
+    {
+      "id": "the-decoder-5864933879",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work togethe...",
+      "link": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+      "published_at": "2026-12-30T10:08:23+00:00"
+    },
+    {
+      "id": "the-decoder-9865563394",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/meta_alexandr_wang.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate deliberately focused on worst-case scenarios.</p>\n<p>The article <a...",
+      "link": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+      "published_at": "2026-12-30T09:41:34+00:00"
+    },
+    {
+      "id": "simon-willison-6198583718",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -16,7 +93,7 @@
       "published_at": "2026-12-30T01:28:11+00:00"
     },
     {
-      "id": "simon-willison-1991498136",
+      "id": "simon-willison-2363153462",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -27,7 +104,7 @@
       "published_at": "2026-12-30T01:19:23+00:00"
     },
     {
-      "id": "thelec-9336652432",
+      "id": "thelec-1460414751",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -38,7 +115,7 @@
       "published_at": "2026-12-29T23:21:12+00:00"
     },
     {
-      "id": "thelec-8594008002",
+      "id": "thelec-2439370136",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -49,7 +126,7 @@
       "published_at": "2026-12-29T23:21:12+00:00"
     },
     {
-      "id": "thelec-4841516063",
+      "id": "thelec-1952477521",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -60,7 +137,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-9490066329",
+      "id": "thelec-6793443985",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -71,7 +148,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-8783003763",
+      "id": "thelec-213128554",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -82,7 +159,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-9604638204",
+      "id": "thelec-4232718059",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -93,7 +170,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-320073668",
+      "id": "thelec-312374945",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -104,7 +181,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-2911291644",
+      "id": "thelec-5786021591",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -115,7 +192,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-8830309609",
+      "id": "thelec-7692734706",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -126,7 +203,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-1348559326",
+      "id": "thelec-7496246090",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -137,7 +214,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-4105460938",
+      "id": "thelec-5300078029",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -148,7 +225,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-7263570670",
+      "id": "thelec-3511604281",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -159,7 +236,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-1317756388",
+      "id": "thelec-9650196695",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -170,7 +247,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-7244154716",
+      "id": "thelec-2493286420",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -181,7 +258,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-5009704545",
+      "id": "thelec-5383893065",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -192,7 +269,7 @@
       "published_at": "2026-12-29T22:49:35+00:00"
     },
     {
-      "id": "thelec-5280732155",
+      "id": "thelec-1655510830",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -203,7 +280,7 @@
       "published_at": "2026-12-29T22:49:29+00:00"
     },
     {
-      "id": "thelec-6562844184",
+      "id": "thelec-1421986948",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -214,7 +291,7 @@
       "published_at": "2026-12-29T22:49:24+00:00"
     },
     {
-      "id": "thelec-783526421",
+      "id": "thelec-8929792209",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -225,7 +302,7 @@
       "published_at": "2026-12-29T22:49:22+00:00"
     },
     {
-      "id": "thelec-2434180533",
+      "id": "thelec-8662211273",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -236,7 +313,7 @@
       "published_at": "2026-12-29T22:49:20+00:00"
     },
     {
-      "id": "latent-space-5673661627",
+      "id": "latent-space-8242377622",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -247,7 +324,7 @@
       "published_at": "2026-12-29T21:57:06+00:00"
     },
     {
-      "id": "simon-willison-331250552",
+      "id": "simon-willison-9529160916",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -258,7 +335,7 @@
       "published_at": "2026-12-29T20:24:35+00:00"
     },
     {
-      "id": "the-decoder-890664340",
+      "id": "the-decoder-5956208646",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -269,18 +346,7 @@
       "published_at": "2026-12-29T19:06:07+00:00"
     },
     {
-      "id": "the-decoder-7388371743",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Hacker steals code from two of Google's Gemini AI models",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work togethe...",
-      "link": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
-      "published_at": "2026-12-29T17:35:23+00:00"
-    },
-    {
-      "id": "aws-ml-2172763799",
+      "id": "aws-ml-5422131476",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -291,7 +357,7 @@
       "published_at": "2026-12-29T16:52:04+00:00"
     },
     {
-      "id": "aws-ml-47048391",
+      "id": "aws-ml-8438372397",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -302,7 +368,7 @@
       "published_at": "2026-12-29T16:50:05+00:00"
     },
     {
-      "id": "github-ai-1055275704",
+      "id": "github-ai-6294689824",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -313,7 +379,7 @@
       "published_at": "2026-12-29T16:00:00+00:00"
     },
     {
-      "id": "thelec-314954424",
+      "id": "thelec-2192819768",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -324,7 +390,7 @@
       "published_at": "2026-12-29T14:30:03+00:00"
     },
     {
-      "id": "thelec-3654576787",
+      "id": "thelec-7943321636",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -335,7 +401,7 @@
       "published_at": "2026-12-29T14:30:03+00:00"
     },
     {
-      "id": "the-decoder-4243408767",
+      "id": "the-decoder-2190302000",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -346,7 +412,7 @@
       "published_at": "2026-12-29T14:02:07+00:00"
     },
     {
-      "id": "thelec-9297512936",
+      "id": "thelec-3745375498",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -357,7 +423,7 @@
       "published_at": "2026-12-29T13:16:44+00:00"
     },
     {
-      "id": "thelec-1387347703",
+      "id": "thelec-2537130287",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -368,7 +434,7 @@
       "published_at": "2026-12-29T13:16:34+00:00"
     },
     {
-      "id": "thelec-9307061813",
+      "id": "thelec-6447101938",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -379,7 +445,7 @@
       "published_at": "2026-12-29T13:16:25+00:00"
     },
     {
-      "id": "thelec-7498203501",
+      "id": "thelec-448807363",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -390,7 +456,7 @@
       "published_at": "2026-12-29T13:16:22+00:00"
     },
     {
-      "id": "the-decoder-8124666752",
+      "id": "the-decoder-278904880",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -401,7 +467,7 @@
       "published_at": "2026-12-29T11:00:10+00:00"
     },
     {
-      "id": "the-decoder-6797316117",
+      "id": "the-decoder-9799666298",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -412,7 +478,7 @@
       "published_at": "2026-12-29T10:16:13+00:00"
     },
     {
-      "id": "the-decoder-1687407318",
+      "id": "the-decoder-7288334573",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -423,18 +489,7 @@
       "published_at": "2026-12-29T10:01:39+00:00"
     },
     {
-      "id": "the-decoder-5496959787",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1352\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/openai_ios_dev.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"2273\" /></p>\n<p>        You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to install your app.</p>\n<p>The article <a href=\"https://the-decoder.com/openais-cod...",
-      "link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
-      "published_at": "2026-12-29T09:35:14+00:00"
-    },
-    {
-      "id": "latent-space-7768966241",
+      "id": "latent-space-2764007119",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -445,7 +500,7 @@
       "published_at": "2026-12-29T06:27:20+00:00"
     },
     {
-      "id": "thelec-858812030",
+      "id": "thelec-5051588179",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -456,7 +511,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-1131749214",
+      "id": "thelec-9085892272",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -467,7 +522,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-123660010",
+      "id": "thelec-2657651257",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -478,7 +533,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-3223057436",
+      "id": "thelec-8293760797",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -489,7 +544,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-243591298",
+      "id": "thelec-5845334166",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -500,7 +555,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-6025956447",
+      "id": "thelec-4737173346",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -511,7 +566,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-4147738472",
+      "id": "thelec-1370337942",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -522,7 +577,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-4985169005",
+      "id": "thelec-7654851556",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -533,7 +588,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-673226256",
+      "id": "thelec-1659856461",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -544,7 +599,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-4897612038",
+      "id": "thelec-7933939765",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -555,18 +610,7 @@
       "published_at": "2026-12-28T22:44:21+00:00"
     },
     {
-      "id": "the-decoder-2381250812",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/llm_coding.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1344\" /></p>\n<p>        The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average of 24.6 percentage points.</p>\n<p>The article <a href=\"ht...",
-      "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
-      "published_at": "2026-12-28T18:41:12+00:00"
-    },
-    {
-      "id": "aws-ml-641492383",
+      "id": "aws-ml-1853241598",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -577,7 +621,7 @@
       "published_at": "2026-12-28T18:05:17+00:00"
     },
     {
-      "id": "aws-ml-1017156702",
+      "id": "aws-ml-3578546903",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -588,7 +632,7 @@
       "published_at": "2026-12-28T17:08:11+00:00"
     },
     {
-      "id": "aws-ml-7115536475",
+      "id": "aws-ml-4454750718",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -599,7 +643,7 @@
       "published_at": "2026-12-28T16:30:45+00:00"
     },
     {
-      "id": "github-ai-6232075480",
+      "id": "github-ai-6662758135",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -610,29 +654,7 @@
       "published_at": "2026-12-28T16:00:00+00:00"
     },
     {
-      "id": "the-decoder-2086044096",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1152\" src=\"https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"2048\" /></p>\n<p>        Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani said the module was designed to detect account farms without reading users' chats.</p>\n<p>The article <a href=\"https://the-decoder.com/a...",
-      "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
-      "published_at": "2026-12-28T15:38:17+00:00"
-    },
-    {
-      "id": "the-decoder-5413102149",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Users could be liable for what AI agents do, even when they have little control over them",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/neural_net_steering_control_agents.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests. The researchers argue that liability should reflect who's ...",
-      "link": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
-      "published_at": "2026-12-28T15:14:57+00:00"
-    },
-    {
-      "id": "latent-space-7679971162",
+      "id": "latent-space-872460858",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -643,7 +665,7 @@
       "published_at": "2026-12-28T15:00:00+00:00"
     },
     {
-      "id": "thelec-6845119143",
+      "id": "thelec-9538151665",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -652,50 +674,6 @@
       "summary": "Hanwha Systems is pursuing the development of next-generation tactical communications technology connecting military forces across ground, air and space domains.Hanwha Systems said on Dec. 28 that it had been selected as the lead organization for three key technology development projects under the K",
       "link": "https://www.thelec.net/news/articleView.html?idxno=16791",
       "published_at": "2026-12-28T10:35:51+00:00"
-    },
-    {
-      "id": "google-deepmind-4736254418",
-      "source_id": "google-deepmind",
-      "source_name": "Google DeepMind",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "summary": "",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "published_at": "2026-12-27T14:50:31+00:00"
-    },
-    {
-      "id": "simon-willison-6066658501",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Publishing Git repos with a static site generator",
-      "summary": "<p><strong><a href=\"https://alexwlchan.net/2026/static-git/\">Publishing Git repos with a static site generator</a></strong></p>\nLovely piece of work by Alex Chan, who migrated <a href=\"https://alexwlchan.net/projects/\">their public projects</a> from GitHub to their own static hosting by taking advantage of Git's \"<a href=\"https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols#_the_dumb_protocol\">dumb protocol</a>\", which supports serving a read-only copy of a repository using static file served over HTTP.\n\n    <p><small></small>Via <a href=\"https://lobste.rs/s/12fja2/publishing_git...",
-      "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-      "published_at": "2026-12-27T12:25:25+00:00"
-    },
-    {
-      "id": "simon-willison-2720583557",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Endings and Beginnings",
-      "summary": "<p><strong><a href=\"https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/\">Endings and Beginnings</a></strong></p>\nArmin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.</p>\n<p>I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:</p>\n<blockquote>\n<p>Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my forme...",
-      "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "published_at": "2026-12-27T11:54:04+00:00"
-    },
-    {
-      "id": "simon-willison-268508571",
-      "source_id": "simon-willison",
-      "source_name": "Simon Willison",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "summary": "<p><a href=\"https://news.ycombinator.com/item?id=51035138#51072289\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=51035138\">You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</a> &mdash; Hacker News.</p><p>Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.</p>\n<p>It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on.</p>\n<p>Now, telling an agent to \"res...",
-      "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-      "published_at": "2026-12-27T10:05:56+00:00"
     }
   ]
 }
