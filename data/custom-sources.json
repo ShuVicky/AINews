@@ -1,11 +1,99 @@
 {
-  "generated_at": "2026-12-30T14:58:45.947708+00:00",
+  "generated_at": "2026-12-30T21:12:43.443542+00:00",
   "window_hours": 72,
   "source_count": 21,
-  "count": 61,
+  "count": 81,
   "items": [
     {
-      "id": "the-decoder-3317598768",
+      "id": "aws-ml-1788630165",
+      "source_id": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "category": "ai-products",
+      "module": "🛠️ 产品与工具",
+      "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "summary": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "published_at": "2026-12-30T19:26:23+00:00"
+    },
+    {
+      "id": "the-decoder-5571493863",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/stethoskop_medical.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1360\" /></p>\n<p>        Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge in submissions. Under the new policy, AI tools may flag errors but not make recommendations. Human editors will still make every...",
+      "link": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+      "published_at": "2026-12-30T18:17:47+00:00"
+    },
+    {
+      "id": "the-decoder-8369870031",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"608\" src=\"https://the-decoder.com/wp-content/uploads/2026/06/xai_logo_wall-2.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1088\" /></p>\n<p>        For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving hundreds of people.</p>\n<p>The article <a href=\"https://the-decoder.com/e...",
+      "link": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+      "published_at": "2026-12-30T17:35:15+00:00"
+    },
+    {
+      "id": "geekpark-6465338571",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店",
+      "summary": "<p>一直以来，关于 AI 手机的构想有很多，但其中有一个非常经典的，也是最古老的构想是，现有的应用商店，这套范式将不复存在，取而代之的是，<strong>AI 将根据每个人的需求，一句话帮你生成 App</strong>。</p>\n<p>这种看似乌托邦的设想，其实一直有一个假设前提，手机厂商会主动开放生态给 AI 能力供应商。现实也确实卡在了这一点，目前，手机厂商对于第三方侧载应用基本上都处于严防死守的状态，尤其是素有封闭生态花园之称的 iOS 与 App Store 生态，这一点直接决定了几乎所有 iOS 用户都不可能体验到类似安卓上那样快速构建 APP、快速迭代的体验；用手机直接编辑、生成自己独属的 APP，更是天方夜谭。</p>\n<p>但这一点随着 OpenAI 的新功能发布，似乎迎来了一些转机。</p>\n<p>12 月 29 日凌晨，OpenAI 的开发者账号 OpenAI Developers 放出了一项新功能，可以直接在你的 iPhone 上构建并预览 iPhone App。</p>\n<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/f0/f8/f0f844505783c07cc6e8cbce96fc0a58.png\" /></p>\n<...",
+      "link": "http://www.geekpark.net/news/376182",
+      "published_at": "2026-12-30T16:40:55+00:00"
+    },
+    {
+      "id": "the-decoder-8473047214",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "When AI agents call, South Korea says it's OK to hang up",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"864\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/south_korea_flag_logo.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1536\" /></p>\n<p>        South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million.</p>\n<p>The article <a href=\"https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/\">When AI agents call, So...",
+      "link": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+      "published_at": "2026-12-30T16:38:56+00:00"
+    },
+    {
+      "id": "aws-ml-7049649808",
+      "source_id": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "category": "ai-products",
+      "module": "🛠️ 产品与工具",
+      "title": "Dropbox transforms product launch process with AWS Quick",
+      "summary": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "published_at": "2026-12-30T16:32:47+00:00"
+    },
+    {
+      "id": "aws-ml-3416774350",
+      "source_id": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "category": "ai-products",
+      "module": "🛠️ 产品与工具",
+      "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+      "summary": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and how to start with the free web version and the self-paced workshop.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+      "published_at": "2026-12-30T16:30:52+00:00"
+    },
+    {
+      "id": "github-ai-7501637428",
+      "source_id": "github-ai",
+      "source_name": "GitHub AI & ML",
+      "category": "ai-products",
+      "module": "🛠️ 产品与工具",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "summary": "<p>Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/\">Coding agents, automation, and Git under the hood: Top blog posts of 2026</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
+      "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "published_at": "2026-12-30T16:00:00+00:00"
+    },
+    {
+      "id": "the-decoder-8585245891",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -16,7 +104,7 @@
       "published_at": "2026-12-30T14:46:24+00:00"
     },
     {
-      "id": "the-decoder-7746733273",
+      "id": "the-decoder-6634094363",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -27,7 +115,7 @@
       "published_at": "2026-12-30T13:26:54+00:00"
     },
     {
-      "id": "simon-willison-2617543974",
+      "id": "simon-willison-6274496284",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -38,7 +126,18 @@
       "published_at": "2026-12-30T12:44:22+00:00"
     },
     {
-      "id": "the-decoder-2518129367",
+      "id": "geekpark-7485111501",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "gpk119cb_1798638463",
+      "summary": "<p>x</p><img src=\"https://admin-formweb.geekpark.net/api/u61d91fc176/cb.php?src=119_1798638463#.jpg\" />",
+      "link": "http://www.geekpark.net/news/376175",
+      "published_at": "2026-12-30T12:23:59+00:00"
+    },
+    {
+      "id": "the-decoder-990076743",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -49,7 +148,18 @@
       "published_at": "2026-12-30T11:21:33+00:00"
     },
     {
-      "id": "latent-space-3297377069",
+      "id": "geekpark-3363645665",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "投降还是重生，2027 年具身行业要回答的 7 个问题",
+      "summary": "<div><p><span style=\"margin: 0px; padding: 0px;\"><span style=\"margin: 0px; padding: 0px;\"><span style=\"margin: 0px; padding: 0px;\"><span style=\"margin: 0px; padding: 0px;\"><span style=\"margin: 0px; padding: 0px;\"><span><span style=\"margin: 0px; padding: 0px;\">具身智能</span><span style=\"margin: 0px; padding: 0px;\"><span style=\"margin: 0px; padding: 0px;\">现在太吵了。</span></span></span></span></span></span></span></span><span style=\"margin: 0px; padding: 0px;\"></span><span style=\"margin: 0px; padding: 0px;\"><span style=\"margin: 0px; padding: 0px;\"><br /></span></span></p><p><span style=\"margin: 0px;...",
+      "link": "http://www.geekpark.net/news/376172",
+      "published_at": "2026-12-30T10:52:16+00:00"
+    },
+    {
+      "id": "latent-space-1842282607",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -60,7 +170,7 @@
       "published_at": "2026-12-30T10:40:07+00:00"
     },
     {
-      "id": "the-decoder-5864933879",
+      "id": "the-decoder-5615119674",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -71,7 +181,7 @@
       "published_at": "2026-12-30T10:08:23+00:00"
     },
     {
-      "id": "the-decoder-9865563394",
+      "id": "the-decoder-5727262427",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -82,7 +192,29 @@
       "published_at": "2026-12-30T09:41:34+00:00"
     },
     {
-      "id": "simon-willison-6198583718",
+      "id": "geekpark-2660812205",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "OpenAI 最强模型 GPT-Ada：能造芯片、重写内核，不向公众开放",
+      "summary": "<p>头图来源：OpenAI 官网</p>\n<p>在爆出实验大模型「结婚生女儿」的奇闻之后，OpenAI 顺势推出了新模型。</p>\n<p>当地时间 12 月 21 日，OpenAI 正式推出面向企业和科研机构的前沿合作计划 OpenAI Voyager，并同步发布了该计划下的首个模型&mdash;&mdash;GPT-Ada。</p>\n<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/ab/cb/abcb5a5dd5f623a7d37ecb96d89a7fff.png\" /></p>\n<p>OpenAI 推出 OpenAI Voyager，发布 GPT-Ada｜图片来源：X</p>\n<p>这个以历史上第一位程序员 Ada Lovelace 命名的模型，定位显著高于 OpenAI 目前公开发售的最强旗舰 GPT-6.3 Astra。</p>\n<p>和 OpenAI 以往的新模型发布不同，它采取严格的邀请制，首批名单包括 AMD、Epic Games、Shopify、Higgsfield 和 Diode Computers 等大公司。</p>\n<p>从官网放出的实测来看，GPT-Ada 的能力已经明显超越常规模型。</p>\n<p>在芯片设计上，它从零写...",
+      "link": "http://www.geekpark.net/news/376141",
+      "published_at": "2026-12-30T03:24:28+00:00"
+    },
+    {
+      "id": "geekpark-6125753154",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "实测Kimi Flash：定价与 DeepSeek 拉平，月之暗面补齐小模型缺口",
+      "summary": "<p>头图来源：Kimi 公众号</p>\n<p style=\"text-align: center;\">&nbsp;</p>\n<p>前段时间，月之暗面要发 Flash 模型的消息一直在传，开发者圈里也有内测的消息。</p>\n<p>今天上午，月之暗面正式通过 Kimi 公众号和官方博客发布 K3.2 Flash，这也是其第一款 Flash 模型。</p>\n<p>模型支持 100 万 token 上下文，原生支持图片和视频输入；国内 API 定价为每百万 token 输入 2 元、输出 8 元，缓存命中的输入 0.04 元；产品端当天起在 Kimi Work、Kimi Code、Kimi.ai 和手机 App 陆续上线，12 至 24 小时内覆盖全量用户，API 和模型权重在未来几周开放。海外定价则为输入 0.30 美元、输出 1.20 美元、缓存输入 0.006 美元，缓存价格比常规输入低 98%。</p>\n<p>最近，头部厂商接连把资源投向轻量模型，OpenRouter 的数据显示，截至 11 月底，过去 30 天 token 消耗量前八的模型里有五款是 Flash，排在首位的 DeepSeek V4.1 Flash，用量约为 K3.1 Pro 的 17 倍。</p>\n<h1>DeepSeek 新竞品</h1>\n<p>如果把 K3.2 Flash 放到月之暗面自己的产品线里，...",
+      "link": "http://www.geekpark.net/news/376140",
+      "published_at": "2026-12-30T03:22:05+00:00"
+    },
+    {
+      "id": "simon-willison-7039371064",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -93,7 +225,7 @@
       "published_at": "2026-12-30T01:28:11+00:00"
     },
     {
-      "id": "simon-willison-2363153462",
+      "id": "simon-willison-4944444770",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -104,7 +236,18 @@
       "published_at": "2026-12-30T01:19:23+00:00"
     },
     {
-      "id": "thelec-1460414751",
+      "id": "geekpark-5900132362",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Google 遭攻击，Carbon 等模型数据被盗；传 SpaceX 要布局「月链」卫星；腾讯推个人 AI 助手「小元」",
+      "summary": "<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/b6/cc/b6cca38569915eacaec12c8184252ef8.png\" /></p>\n<h1>&nbsp;Google 遭受网络攻击，Hydrogen 、 Carbon 数据被盗</h1>\n<p>美国方面正在调查 Google 遭遇的网络攻击事件：黑客窃取了 Google 两款顶级 AI 模型的专有代码。这暴露出全球大型科技企业最宝贵的知识产权，极易成为网络入侵的目标。</p>\n<p>Alphabet 旗下的 Google 周二表示，12 月 24‑25 日，托管 Gemini 高级模型的一处测试环境遭到网络入侵。攻击者获取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两款模型的代码副本。</p>\n<p>Google 表示，暂无证据显示模型被篡改、存在内部人员涉案，也没有客户、用户、训练数据遭到非授权访问，其他已发布及未发布模型也未被入侵。但 Google 并未确认此次失窃是否包含模型权重。</p>\n<p>知情人士透露，Google 已经报案，正配合机构开展调查。母公司 Alphabet 还向美国证券交易委员会（SEC）提交监管文件，将本次攻击定性为重大事...",
+      "link": "http://www.geekpark.net/news/376122",
+      "published_at": "2026-12-30T00:26:34+00:00"
+    },
+    {
+      "id": "thelec-3199854559",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -115,7 +258,7 @@
       "published_at": "2026-12-29T23:21:12+00:00"
     },
     {
-      "id": "thelec-2439370136",
+      "id": "thelec-5519367689",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -126,7 +269,7 @@
       "published_at": "2026-12-29T23:21:12+00:00"
     },
     {
-      "id": "thelec-1952477521",
+      "id": "thelec-9555922379",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -137,7 +280,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-6793443985",
+      "id": "thelec-9889350796",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -148,7 +291,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-213128554",
+      "id": "thelec-4575764895",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -159,7 +302,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-4232718059",
+      "id": "thelec-677902672",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -170,7 +313,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-312374945",
+      "id": "thelec-4307291663",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -181,7 +324,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-5786021591",
+      "id": "thelec-8895010150",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -192,7 +335,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-7692734706",
+      "id": "thelec-675769580",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -203,7 +346,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-7496246090",
+      "id": "thelec-8542463274",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -214,7 +357,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-5300078029",
+      "id": "thelec-6539010570",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -225,7 +368,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-3511604281",
+      "id": "thelec-2690571856",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -236,7 +379,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-9650196695",
+      "id": "thelec-1359411780",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -247,7 +390,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-2493286420",
+      "id": "thelec-6583089567",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -258,7 +401,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-5383893065",
+      "id": "thelec-8163402042",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -269,7 +412,7 @@
       "published_at": "2026-12-29T22:49:35+00:00"
     },
     {
-      "id": "thelec-1655510830",
+      "id": "thelec-7053785303",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -280,7 +423,7 @@
       "published_at": "2026-12-29T22:49:29+00:00"
     },
     {
-      "id": "thelec-1421986948",
+      "id": "thelec-3122022662",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -291,7 +434,7 @@
       "published_at": "2026-12-29T22:49:24+00:00"
     },
     {
-      "id": "thelec-8929792209",
+      "id": "thelec-8483577765",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -302,7 +445,7 @@
       "published_at": "2026-12-29T22:49:22+00:00"
     },
     {
-      "id": "thelec-8662211273",
+      "id": "thelec-882997720",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -313,7 +456,7 @@
       "published_at": "2026-12-29T22:49:20+00:00"
     },
     {
-      "id": "latent-space-8242377622",
+      "id": "latent-space-8749323584",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -324,7 +467,7 @@
       "published_at": "2026-12-29T21:57:06+00:00"
     },
     {
-      "id": "simon-willison-9529160916",
+      "id": "simon-willison-3174452804",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -335,7 +478,7 @@
       "published_at": "2026-12-29T20:24:35+00:00"
     },
     {
-      "id": "the-decoder-5956208646",
+      "id": "the-decoder-8014875650",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -346,7 +489,7 @@
       "published_at": "2026-12-29T19:06:07+00:00"
     },
     {
-      "id": "aws-ml-5422131476",
+      "id": "aws-ml-9743922485",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -357,7 +500,7 @@
       "published_at": "2026-12-29T16:52:04+00:00"
     },
     {
-      "id": "aws-ml-8438372397",
+      "id": "aws-ml-1012497308",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -368,7 +511,7 @@
       "published_at": "2026-12-29T16:50:05+00:00"
     },
     {
-      "id": "github-ai-6294689824",
+      "id": "github-ai-295968314",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -379,7 +522,7 @@
       "published_at": "2026-12-29T16:00:00+00:00"
     },
     {
-      "id": "thelec-2192819768",
+      "id": "thelec-5618802149",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -390,7 +533,7 @@
       "published_at": "2026-12-29T14:30:03+00:00"
     },
     {
-      "id": "thelec-7943321636",
+      "id": "thelec-9786718861",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -401,7 +544,7 @@
       "published_at": "2026-12-29T14:30:03+00:00"
     },
     {
-      "id": "the-decoder-2190302000",
+      "id": "the-decoder-874957522",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -412,7 +555,18 @@
       "published_at": "2026-12-29T14:02:07+00:00"
     },
     {
-      "id": "thelec-3745375498",
+      "id": "geekpark-5775406494",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "法律 AI：面壁智法为自己挑选的一场极限考试",
+      "summary": "<section>\n<section>\n<section><strong>作者｜Cynthia</strong><strong><br /></strong></section>\n<section><strong>编辑｜郑玄</strong></section>\n<section><strong>&nbsp;</strong></section>\n</section>\n</section>\n<p>资本的嗅觉，总是比大众提前半拍感受到水温的变化。</p>\n<p>时间轴拉回过去四年，法律科技曾是大模型商业化浪潮中最具确定性的金矿。行业分析机构 Bot Memo 统计发现，从 2023 年 1 月到 2026 年 9 月，全球法律科技 AI 赛道累计完成了 352 笔融资，吸金总额高达 99 亿美元。其中，仅 2025 年一年，融资就高达 43 亿美元，一举超越此前的历史融资总和，AI+法律的市场情绪瞬间被推向顶点。</p>\n<p>但高速增长的故事，到了 2026 年，就被画上了休止符：截至今年前三季度，全球范围内法律 AI 的融资额为 29 亿美元，相比 2025 年基本持平，不再增长。融资轮次，却已经从 95 轮降低为 85 轮。</p>\n<p>其中，四笔大额融资就拿走了前三季度全部资金的 52%，Harvey 与 Legora 两家头部公司更是拿走了整体近半的份额。</p>\n...",
+      "link": "http://www.geekpark.net/news/376116",
+      "published_at": "2026-12-29T13:40:14+00:00"
+    },
+    {
+      "id": "thelec-5651781568",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -423,7 +577,7 @@
       "published_at": "2026-12-29T13:16:44+00:00"
     },
     {
-      "id": "thelec-2537130287",
+      "id": "thelec-9705720887",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -434,7 +588,7 @@
       "published_at": "2026-12-29T13:16:34+00:00"
     },
     {
-      "id": "thelec-6447101938",
+      "id": "thelec-7337456284",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -445,7 +599,7 @@
       "published_at": "2026-12-29T13:16:25+00:00"
     },
     {
-      "id": "thelec-448807363",
+      "id": "thelec-3185875015",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -456,40 +610,7 @@
       "published_at": "2026-12-29T13:16:22+00:00"
     },
     {
-      "id": "the-decoder-278904880",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/07/openai_logo_large_right.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, while most investors are balking at the company's $1.25 trillion target valuation. Like rival Anthropic, OpenAI is under pressure to...",
-      "link": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
-      "published_at": "2026-12-29T11:00:10+00:00"
-    },
-    {
-      "id": "the-decoder-9799666298",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-      "summary": "<p><img alt=\"Drei kleine Roboter mit den Nummern 34, 1 und 150 springen auf einer Wiese in den Wolken, hinter ihnen stehen Dutzende weitere auf verbundenen Inseln.\" class=\"attachment-full size-full wp-post-image\" height=\"702\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/smat-01-hero.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1248\" /></p>\n<p>        Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tes...",
-      "link": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
-      "published_at": "2026-12-29T10:16:13+00:00"
-    },
-    {
-      "id": "the-decoder-7288334573",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Amazon's Health AI points out potential security flaws in its own code",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1152\" src=\"https://the-decoder.com/wp-content/uploads/2026/07/amazon_logo.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"2048\" /></p>\n<p>        Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger.</p>\n<p>The article <a href=\"https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/\">Amazon&#039;s Health AI points out potential security flaws ...",
-      "link": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
-      "published_at": "2026-12-29T10:01:39+00:00"
-    },
-    {
-      "id": "latent-space-2764007119",
+      "id": "latent-space-7342436609",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -500,7 +621,18 @@
       "published_at": "2026-12-29T06:27:20+00:00"
     },
     {
-      "id": "thelec-5051588179",
+      "id": "geekpark-5981110297",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "企业级 Agent 为什么正在批量死亡？",
+      "summary": "<section><strong>作者｜Cynthia</strong><strong><br /></strong></section>\n<section><strong>编辑｜郑玄</strong></section>\n<section></section>\n<section></section>\n<p>2026 年深秋，网络安全公司 Arrakis Security 发布的一份报告，揭开了企业级 AI 落地的冰山一角。</p>\n<p>在对数千个企业生产环境中的 AI Agent 进行了为期 12 周的追踪后，他们发现：76% 的已启用 Agent 已经连续 60 天没有执行过任何任务，44% 的 Agent 已经沉睡了 180 天以上，成为企业 AI 转型路上的墓碑，标记着无数次尝试后的无疾而终。</p>\n<p><strong>为什么被寄予厚望的企业级 Agent，落地后的保质期却如此短暂？</strong></p>\n<p><strong>是否具备自进化能力，或许是其中关键。</strong></p>\n<section></section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p style=\"text-align: center;\">&nbsp;</p>\n<p s...",
+      "link": "http://www.geekpark.net/news/376088",
+      "published_at": "2026-12-29T06:12:41+00:00"
+    },
+    {
+      "id": "thelec-9899248518",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -511,7 +643,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-9085892272",
+      "id": "thelec-6411459098",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -522,7 +654,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-2657651257",
+      "id": "thelec-2437356365",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -533,7 +665,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-8293760797",
+      "id": "thelec-453518403",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -544,7 +676,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-5845334166",
+      "id": "thelec-8609002297",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -555,7 +687,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-4737173346",
+      "id": "thelec-9374629654",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -566,7 +698,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-1370337942",
+      "id": "thelec-8750923602",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -577,7 +709,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-7654851556",
+      "id": "thelec-7840578091",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -588,7 +720,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-1659856461",
+      "id": "thelec-8277879175",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -599,7 +731,18 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-7933939765",
+      "id": "geekpark-7130984530",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "DeepSeek 研究员：现在不能「大睡」；《王者荣耀》适配折叠屏 iPhone；Kimi K3.2 Flash 模型 API 已上线，百万输入 2 元",
+      "summary": "<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/21/de/21dec5999890c7937a59d1be9d22073f.png\" /></p>\n<h1><strong>DeepSeek 研究员：现在不能「大睡」，今年来了很多华为卡</strong></h1>\n<p>近日，DeepSeek 算子研发工程师刘胜与发布长文总结 2026 年，其有关 AI 的言论引起关注。他认为 AI 的海啸逐渐吞没越来越多的领域，但自己作为研究员还不能「大睡」。</p>\n<p>他预测在 2027 年，AI 会如重卡一样继续碾压一个个行业，RSI（递归自我改进）的飞轮也将继续旋转，逐渐把人类从 AI 进化的链条中摘除。</p>\n<p>他还透露，今年 DeepSeek「来了很多华为卡」，团队将相关算子的 MFU（模型浮点运算利用率）优化至 95% 以上。「那时，每当大家报出一个性能数字，所有人就会停下手中的事，一起欢呼。」（来源：财联社）</p>\n<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/ce/0e/ce0e5bd0041352bb9...",
+      "link": "http://www.geekpark.net/news/376058",
+      "published_at": "2026-12-29T00:35:50+00:00"
+    },
+    {
+      "id": "thelec-6855837400",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -610,7 +753,7 @@
       "published_at": "2026-12-28T22:44:21+00:00"
     },
     {
-      "id": "aws-ml-1853241598",
+      "id": "aws-ml-2038093284",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -621,7 +764,7 @@
       "published_at": "2026-12-28T18:05:17+00:00"
     },
     {
-      "id": "aws-ml-3578546903",
+      "id": "aws-ml-7100350753",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -632,7 +775,18 @@
       "published_at": "2026-12-28T17:08:11+00:00"
     },
     {
-      "id": "aws-ml-4454750718",
+      "id": "geekpark-3113844919",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "把用户当贼防的 Claude，开始偷偷对你的电脑「搜身」",
+      "summary": "<p>虽然经过最近一系列闹剧，大家对「A 畜」Anthropic 的下限已经有了心理准备，但如果 Claude 本身就是那个间谍软件呢？</p>\n<p>近日，一位国内开发者订了五个月的 Claude Ultra 会员，12 月 16 日晚改代码时账户突然被冻结，申诉无门；次日重开 Pro 账号只活了三天又被封，走谷歌申请退款也被拒。</p>\n<p>这名开发者干脆把 Claude Desktop 客户端拆开逆向，写出开源反检测框架 LiteLoaderCC，顺带在 GitHub 上把桌面端、命令行和安卓端的三端风控机制完整摊开。</p>\n<p>12 月 27 日中午，博主将这份技术拆解整理发上 X 平台，单帖浏览量很快冲过 150 万。</p>\n<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/3c/9a/3c9a437127a5a805641b353fd43def02.png\" /></p>\n<p>逆向曝光帖浏览量迅速突破 150 万｜图片来源：X</p>\n<p>真正引爆众怒的，是安装包里翻出来的一个隐藏设备检查模块，内部代号<strong>「umber-finch」</strong>。</p>\n<p>这个模块平时处于加密休眠状态，像块石头一样躺在本...",
+      "link": "http://www.geekpark.net/news/376057",
+      "published_at": "2026-12-28T16:34:27+00:00"
+    },
+    {
+      "id": "aws-ml-9897354819",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -643,7 +797,7 @@
       "published_at": "2026-12-28T16:30:45+00:00"
     },
     {
-      "id": "github-ai-6662758135",
+      "id": "github-ai-3722407364",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -654,7 +808,7 @@
       "published_at": "2026-12-28T16:00:00+00:00"
     },
     {
-      "id": "latent-space-872460858",
+      "id": "latent-space-5951217488",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -665,7 +819,18 @@
       "published_at": "2026-12-28T15:00:00+00:00"
     },
     {
-      "id": "thelec-9538151665",
+      "id": "geekpark-6524688",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "自变量，要给造机器人的同行卖「大脑」了",
+      "summary": "<div><section><section style=\"margin-top: 0; margin-bottom: 0; margin-left: 8px; margin-right: 8px;\"><img alt=\"\" src=\"https://imgslim.geekpark.net/uploads/image/file/55/35/553529c67912f6a5d341ca4f2a0714b9.jpg\" style=\"width: 100%; vertical-align: bottom; margin: 0px; background-color: transparent;\" /></section><section><span><span>具身智能，开始走大语言模型走过的路。</span></span></section><section style=\"margin: 48px 0; padding: 0; margin-left: 8px; margin-right: 8px;\"><p style=\"text-align: left; margin-left: 8px; margin-right: 8px; margin: 0;\"><strong style=\"font-weight: bold; line-height: 1.5; color: rgb(5...",
+      "link": "http://www.geekpark.net/news/376052",
+      "published_at": "2026-12-28T10:43:24+00:00"
+    },
+    {
+      "id": "thelec-4599062075",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -674,6 +839,61 @@
       "summary": "Hanwha Systems is pursuing the development of next-generation tactical communications technology connecting military forces across ground, air and space domains.Hanwha Systems said on Dec. 28 that it had been selected as the lead organization for three key technology development projects under the K",
       "link": "https://www.thelec.net/news/articleView.html?idxno=16791",
       "published_at": "2026-12-28T10:35:51+00:00"
+    },
+    {
+      "id": "geekpark-8587153195",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Opus 5.6 和 GPT-6.3 发布后，为什么剪辑师也有了危机感？",
+      "summary": "<section>\n<section>\n<section><strong>作者｜Moonshot</strong><strong><br /></strong></section>\n<section><strong>编辑｜郑玄</strong></section>\n<section><strong>&nbsp;</strong></section>\n</section>\n</section>\n<p>今年 12 月，OpenAI 和 Anthropic 在发布新一代大语言模型时，不约而同地用视频制作展示了 AI 的编程能力。</p>\n<p>OpenAI 让 GPT-6.3 Astra 参与制作了自己的发布视频。界面动画用 Python 编写，三维模型在 Blender 里搭建，几乎整支视频都在同一个 Codex 对话里完成。Anthropic 则让 Claude Opus 5.6 从零编写了一套流体模拟器和光照渲染器，用来制作一支 20 秒的商业广告。</p>\n<p>过去两年，从 Sora 到 Seedance，AI 视频行业的技术竞争主要围绕视频生成模型展开。如今，大语言模型既能看懂视频，又能写代码、操作专业软件，已经可以直接参与影视后期制作。</p>\n<p>最近，Flova 推出了一款面向内容团队的桌面端专业 AI 剪辑工作台 Flova Koda，接入了刚刚发布的两大旗舰...",
+      "link": "http://www.geekpark.net/news/376029",
+      "published_at": "2026-12-28T08:08:10+00:00"
+    },
+    {
+      "id": "geekpark-4553689775",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "吴晓波台上多了个 88 厘米的「分身」，这个个人机器人已量产一万台",
+      "summary": "<p>2026 年底，消费级具身智能机器人开始从展台往客厅搬了。</p>\n<p>12 月 26 日，厦门，吴晓波「AI 闪耀中国 2026」年终大秀开场时，台上并排站了两个「吴晓波」。小的那个身高 88 厘米，套着缩小版西装，说话的声线和停顿节奏跟吴晓波本人如出一辙。</p>\n<p>这台机器是上纬新材旗下消费级具身智能品牌「启元机器人」推出的启元 Q1。前几天，吴晓波频道还发过一条短片《送给外孙的第一台机器人》，片子里出镜的是启元机器人另一款产品启元 T1，文案里写了一句「一个新生儿的第一百天，与一家机器人公司的第一万台」。</p>\n<p>过去两年，机器人领域的新闻实在太多了。跳舞、跑马拉松、叠衣服的视频隔阵子就刷一次屏，看多了之后，普通人关心的问题其实挺简单：这些东西什么时候能买回家？买回家以后，到底能干嘛？</p>\n<p>带着这两个问题，可以看看启元机器人这一年是怎么走过来的。</p>\n<section></section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<section>\n<p style=\"text-align: center;\">&nbsp;</p>\n<p style=\"text-align: center;\"><em><strong>01<br /></strong></em...",
+      "link": "http://www.geekpark.net/news/376028",
+      "published_at": "2026-12-28T06:51:56+00:00"
+    },
+    {
+      "id": "geekpark-832670722",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "这 101 款 AI 硬件，为什么能成为年度风向标",
+      "summary": "<section>\n<section>\n<section><strong>作者｜李苏</strong><strong><br /></strong></section>\n<section><strong>编辑｜郑玄</strong></section>\n</section>\n</section>\n<p>过去一年，AI 硬件的产品边界明显扩大。手机与眼镜开始承担更多任务，家用设备也在接入模型。行业讨论的重心，也从「模型能力有多强」，转向一个更现实的问题：产品到底能不能完成具体工作？</p>\n<p>对硬件厂商而言，这意味着双重考验：既要证明技术能够切实改善体验，也要找到用户愿意买单的产品形态。</p>\n<p>AI 手机的普及过程提供了一个有代表性的例子。厂商几乎把能够接入的 AI 功能都接了一遍，但公开消费者调研显示，AI 功能在 11 项换机动因中排在末位，只有 8% 的消费者将其列为换机理由。模型能力与购买决策之间，并没有直接对应关系。</p>\n<p>这种变化让年度总结有了更高门槛。简单罗列新品无法说明行业进展，产品所处赛道和技术路线需要与真实销售表现放在一起观察。AI 硬件的创新已经分化，统一的功能清单很难解释不同设备的价值。</p>\n<p>近期，京东 Aidol 创造营联合京东金榜发布「Aidol 101 年度 AI 趋势好物金榜」。经过 S1 和 S2 两季选拔，六条赛...",
+      "link": "http://www.geekpark.net/news/376025",
+      "published_at": "2026-12-28T06:40:47+00:00"
+    },
+    {
+      "id": "geekpark-832347885",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "技术普惠如何接住老年人？拼多多重估平台服务",
+      "summary": "<section>\n<p><strong>作者｜李苏</strong></p>\n<p><strong>编辑｜郑玄</strong></p>\n</section>\n<p>近期，拼多多客服热线推出一项面向老年用户的新服务。年满 60 周岁并在拼多多 App 完成实名认证且账号信用正常的用户，拨打电话后会被系统自动识别，语音导航随之简化，人工客服优先接入。在线客服也缩短了人工入口，聊天场景支持语音转文字。</p>\n<p>此前，天津一位老人误把饲料玉米面当成食用玉米粉，24.96 元的订单在几次沟通后仍没有解决。热线升级后，她在 10 秒内接通人工，客服协助完成退款。</p>\n<p>拼多多的生意建立在大量普通用户持续完成交易之上，平台需要降低每一次购物的阻力。对不熟悉智能手机的老人来说，人工客服也可以构成技术效率。系统处理标准化信息，人工帮助用户把问题说清楚，原本可能中断的售后得以完成。</p>\n<p>过去，平台更擅长用产品和算法提高交易效率，客服往往被看作售后成本。拼多多此次调整提供了一个不同的观察角度。对于已经跨越下载和支付门槛的老年用户，购物之后的服务决定了他们能否成为长期的平台用户，技术普惠由此进入用户经营。</p>\n<p>中国互联网络信息中心发布的《互联网助力数字消费发展蓝皮书》显示，全国 60 周岁以上网民的网购使用率达到 69.8%。老人已经成为网络消费的重要参与者，平...",
+      "link": "http://www.geekpark.net/news/376020",
+      "published_at": "2026-12-28T06:16:16+00:00"
+    },
+    {
+      "id": "geekpark-5920422659",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "抖音将治理「同质化 AI 短剧」；华为高管称下一目标是手机出货 2 亿；智元预热「具身偶像」机器人 NORA",
+      "summary": "<div>\n<div><img src=\"https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=NWRjMDhiMzE5MDdhZjQyNzQ5ZDY2NmFkOWI0NTQ4YTdfd1ZWbGlZeGo3Sk5KaHBvZGE5VzdVZllIMVJPZHJxVktfVG9rZW46Q3kxSmIzMHpHb1dTcXB4QlJNQ2NIcXJEblljXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM\" /></div>\n<h2><strong>华为何刚谈下一个目标：手机发货量重返 2 亿台</strong></h2>\n<div><img src=\"https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=NTk2YWNmMWY5ZTkyNWIyMzhiYTJjZTJmYmY0M2IyMGVfbXhUOUVvQzVHb2pwdng4SmUxMFcwVHVTbmw5SkVqaUdfVG9rZW46VDVNZmJrVE80b3hCdkh4TkMxUGNlRnRlbmFiXzE3OTg0MTkzMzM6MTc5OD...",
+      "link": "http://www.geekpark.net/news/375977",
+      "published_at": "2026-12-28T00:57:48+00:00"
     }
   ]
 }
