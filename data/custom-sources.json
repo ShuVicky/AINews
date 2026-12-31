@@ -1,11 +1,99 @@
 {
-  "generated_at": "2026-12-31T08:59:54.011737+00:00",
+  "generated_at": "2026-12-31T17:06:01.462813+00:00",
   "window_hours": 72,
   "source_count": 21,
-  "count": 80,
+  "count": 78,
   "items": [
     {
-      "id": "latent-space-4245663448",
+      "id": "aws-ml-7835939634",
+      "source_id": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "category": "ai-products",
+      "module": "🛠️ 产品与工具",
+      "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+      "summary": "Samsung Account's SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to help operate a service used by about 2.1 billion people. In this second post, see how the system is used day to day, how the team's work has shifted toward agentic engineering, and how they're preparing for greater operational autonomy.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
+      "published_at": "2026-12-31T15:38:20+00:00"
+    },
+    {
+      "id": "aws-ml-3804631383",
+      "source_id": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "category": "ai-products",
+      "module": "🛠️ 产品与工具",
+      "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+      "summary": "The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people. Part 1 covers the multiagent architecture and the foundations for dependable operations: managed runtime, observability, evaluation, and guardrails, with humans in control of higher-risk changes.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
+      "published_at": "2026-12-31T15:38:00+00:00"
+    },
+    {
+      "id": "the-decoder-6472700064",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"941\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/Frontier-Radar-6-Thinking.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1672\" /></p>\n<p>        Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will still be able to afford the time to thin...",
+      "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+      "published_at": "2026-12-31T13:59:56+00:00"
+    },
+    {
+      "id": "the-decoder-2853209583",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/claude_critics_conjectures.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticism raises broader questions about the use of generative AI in science.</p>\n<p>Th...",
+      "link": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+      "published_at": "2026-12-31T13:31:12+00:00"
+    },
+    {
+      "id": "the-decoder-4566555961",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team.</p>\n<p>The article <a href=\"https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/\">Ch...",
+      "link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "published_at": "2026-12-31T12:33:29+00:00"
+    },
+    {
+      "id": "geekpark-1734463763",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "当辅助驾驶越来越普及，我们该如何衡量它的进步？",
+      "summary": "<p>一脚紧急刹车，或许能让人记住一项技术。但一次提前减速，让一切平安如常，又该如何衡量它的价值？ 2026 年，当辅助驾驶逐渐成为新车的基础配置，衡量技术进步的标准也在发生变化。 从世界模型的演进，到主动安全能力的升级，再到数百万辆汽车的真实道路表现，极客公园梳理了华为乾崑智驾 ADS 这一年的技术进展，试图理解，那些发生在技术研发端的「大事」，如何让更多人的日常出行，平安顺利，无事发生。 </p>",
+      "link": "http://www.geekpark.net/news/376242",
+      "published_at": "2026-12-31T11:57:09+00:00"
+    },
+    {
+      "id": "the-decoder-7517361338",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"864\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1536\" /></p>\n<p>        Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year. Amodei says there's no point in democracies maintaining a lead in AI if they can't protect their models from theft.</p>\n<p>The article <a ...",
+      "link": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+      "published_at": "2026-12-31T11:07:55+00:00"
+    },
+    {
+      "id": "the-decoder-83216089",
+      "source_id": "the-decoder",
+      "source_name": "The Decoder",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/us_flag_wireframe.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DSA, the agencies want companies to phase out P-256 and Ed25519 quickly. Mathematical research by Anthropic and OpenAI helped prompt the warnings, but ...",
+      "link": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+      "published_at": "2026-12-31T09:55:57+00:00"
+    },
+    {
+      "id": "latent-space-141807523",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -16,7 +104,7 @@
       "published_at": "2026-12-31T06:33:49+00:00"
     },
     {
-      "id": "thelec-9348744310",
+      "id": "thelec-7443402031",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -27,7 +115,7 @@
       "published_at": "2026-12-31T01:49:21+00:00"
     },
     {
-      "id": "thelec-9725537780",
+      "id": "thelec-3387713937",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -38,7 +126,7 @@
       "published_at": "2026-12-31T01:49:10+00:00"
     },
     {
-      "id": "thelec-9455846025",
+      "id": "thelec-4615372805",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -49,7 +137,7 @@
       "published_at": "2026-12-31T01:48:58+00:00"
     },
     {
-      "id": "thelec-2454282844",
+      "id": "thelec-4052297976",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -60,7 +148,7 @@
       "published_at": "2026-12-31T01:48:56+00:00"
     },
     {
-      "id": "thelec-6536293158",
+      "id": "thelec-9658289033",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -71,7 +159,7 @@
       "published_at": "2026-12-31T01:48:53+00:00"
     },
     {
-      "id": "thelec-2712532823",
+      "id": "thelec-1112972697",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -82,7 +170,7 @@
       "published_at": "2026-12-31T01:48:51+00:00"
     },
     {
-      "id": "thelec-8588328790",
+      "id": "thelec-3750234518",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -93,7 +181,7 @@
       "published_at": "2026-12-31T01:48:19+00:00"
     },
     {
-      "id": "thelec-6961235653",
+      "id": "thelec-1385035639",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -104,7 +192,7 @@
       "published_at": "2026-12-31T01:48:18+00:00"
     },
     {
-      "id": "thelec-2526016125",
+      "id": "thelec-5450713776",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -115,7 +203,7 @@
       "published_at": "2026-12-31T01:48:16+00:00"
     },
     {
-      "id": "geekpark-9692836347",
+      "id": "geekpark-9365781027",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -126,7 +214,7 @@
       "published_at": "2026-12-31T00:49:46+00:00"
     },
     {
-      "id": "aws-ml-5804762984",
+      "id": "aws-ml-155801698",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -137,7 +225,7 @@
       "published_at": "2026-12-30T23:30:18+00:00"
     },
     {
-      "id": "latent-space-9799148058",
+      "id": "latent-space-6779351977",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -148,7 +236,7 @@
       "published_at": "2026-12-30T22:45:31+00:00"
     },
     {
-      "id": "aws-ml-2181809859",
+      "id": "aws-ml-8846150687",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -159,7 +247,7 @@
       "published_at": "2026-12-30T19:26:23+00:00"
     },
     {
-      "id": "the-decoder-6794518739",
+      "id": "the-decoder-1433247718",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -170,7 +258,7 @@
       "published_at": "2026-12-30T18:17:47+00:00"
     },
     {
-      "id": "the-decoder-3686111771",
+      "id": "the-decoder-5437507049",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -181,7 +269,7 @@
       "published_at": "2026-12-30T17:35:15+00:00"
     },
     {
-      "id": "geekpark-3516886235",
+      "id": "geekpark-414222114",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -192,7 +280,7 @@
       "published_at": "2026-12-30T16:40:55+00:00"
     },
     {
-      "id": "the-decoder-9430723401",
+      "id": "the-decoder-1112300672",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -203,7 +291,7 @@
       "published_at": "2026-12-30T16:38:56+00:00"
     },
     {
-      "id": "aws-ml-4585714612",
+      "id": "aws-ml-3077883460",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -214,7 +302,7 @@
       "published_at": "2026-12-30T16:32:47+00:00"
     },
     {
-      "id": "aws-ml-8393571827",
+      "id": "aws-ml-1746165541",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -225,7 +313,7 @@
       "published_at": "2026-12-30T16:30:52+00:00"
     },
     {
-      "id": "github-ai-8136341226",
+      "id": "github-ai-8015388953",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -236,7 +324,7 @@
       "published_at": "2026-12-30T16:00:00+00:00"
     },
     {
-      "id": "the-decoder-2318893861",
+      "id": "the-decoder-6005199082",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -247,7 +335,7 @@
       "published_at": "2026-12-30T14:46:24+00:00"
     },
     {
-      "id": "the-decoder-2691009618",
+      "id": "the-decoder-5523232198",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -258,7 +346,7 @@
       "published_at": "2026-12-30T13:26:54+00:00"
     },
     {
-      "id": "simon-willison-8681950322",
+      "id": "simon-willison-1208993460",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -269,18 +357,7 @@
       "published_at": "2026-12-30T12:44:22+00:00"
     },
     {
-      "id": "the-decoder-1558610033",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"941\" src=\"https://the-decoder.com/wp-content/uploads/2026/09/claude_code_logo.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1672\" /></p>\n<p>        Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion.</p>\n<p>The article <a href=\"https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-...",
-      "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
-      "published_at": "2026-12-30T11:21:33+00:00"
-    },
-    {
-      "id": "geekpark-8548299655",
+      "id": "geekpark-4122177570",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -291,7 +368,7 @@
       "published_at": "2026-12-30T10:52:16+00:00"
     },
     {
-      "id": "latent-space-4184511214",
+      "id": "latent-space-1088624772",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -302,29 +379,7 @@
       "published_at": "2026-12-30T10:40:07+00:00"
     },
     {
-      "id": "the-decoder-4625068150",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work togethe...",
-      "link": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
-      "published_at": "2026-12-30T10:08:23+00:00"
-    },
-    {
-      "id": "the-decoder-4735253842",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/meta_alexandr_wang.png\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate deliberately focused on worst-case scenarios.</p>\n<p>The article <a...",
-      "link": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
-      "published_at": "2026-12-30T09:41:34+00:00"
-    },
-    {
-      "id": "geekpark-857818298",
+      "id": "geekpark-259867355",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -335,7 +390,7 @@
       "published_at": "2026-12-30T03:24:28+00:00"
     },
     {
-      "id": "geekpark-9879533999",
+      "id": "geekpark-9522771489",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -346,7 +401,7 @@
       "published_at": "2026-12-30T03:22:05+00:00"
     },
     {
-      "id": "simon-willison-4743493698",
+      "id": "simon-willison-3306137943",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -357,7 +412,7 @@
       "published_at": "2026-12-30T01:28:11+00:00"
     },
     {
-      "id": "simon-willison-9087405790",
+      "id": "simon-willison-5879363545",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -368,7 +423,7 @@
       "published_at": "2026-12-30T01:19:23+00:00"
     },
     {
-      "id": "geekpark-98871174",
+      "id": "geekpark-2113508083",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -379,7 +434,7 @@
       "published_at": "2026-12-30T00:26:34+00:00"
     },
     {
-      "id": "thelec-5300556006",
+      "id": "thelec-1660057469",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -390,7 +445,7 @@
       "published_at": "2026-12-29T23:21:12+00:00"
     },
     {
-      "id": "thelec-3842921219",
+      "id": "thelec-903389458",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -401,7 +456,7 @@
       "published_at": "2026-12-29T23:21:12+00:00"
     },
     {
-      "id": "thelec-6846727702",
+      "id": "thelec-5478626088",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -412,7 +467,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-3295304046",
+      "id": "thelec-6155842234",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -423,7 +478,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-721055119",
+      "id": "thelec-6919738257",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -434,7 +489,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-1962203833",
+      "id": "thelec-5827678162",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -445,7 +500,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-8356137027",
+      "id": "thelec-9491612018",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -456,7 +511,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-6956756274",
+      "id": "thelec-9474798",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -467,7 +522,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-4208463396",
+      "id": "thelec-4273373336",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -478,7 +533,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-7390318745",
+      "id": "thelec-2004626676",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -489,7 +544,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-7815432219",
+      "id": "thelec-5076582034",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -500,7 +555,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-3144862076",
+      "id": "thelec-2950993747",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -511,7 +566,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-1299813023",
+      "id": "thelec-2195238653",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -522,7 +577,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-1097694181",
+      "id": "thelec-6112331363",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -533,7 +588,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-4954382047",
+      "id": "thelec-9058011713",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -544,7 +599,7 @@
       "published_at": "2026-12-29T22:49:35+00:00"
     },
     {
-      "id": "thelec-6801021572",
+      "id": "thelec-9122758617",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -555,7 +610,7 @@
       "published_at": "2026-12-29T22:49:29+00:00"
     },
     {
-      "id": "thelec-2041208815",
+      "id": "thelec-560652061",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -566,7 +621,7 @@
       "published_at": "2026-12-29T22:49:24+00:00"
     },
     {
-      "id": "thelec-6087294205",
+      "id": "thelec-1679724198",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -577,7 +632,7 @@
       "published_at": "2026-12-29T22:49:22+00:00"
     },
     {
-      "id": "thelec-5011430853",
+      "id": "thelec-1271723420",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -588,7 +643,7 @@
       "published_at": "2026-12-29T22:49:20+00:00"
     },
     {
-      "id": "latent-space-495513212",
+      "id": "latent-space-4136156827",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -599,7 +654,7 @@
       "published_at": "2026-12-29T21:57:06+00:00"
     },
     {
-      "id": "simon-willison-7045215159",
+      "id": "simon-willison-6747145701",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -610,18 +665,7 @@
       "published_at": "2026-12-29T20:24:35+00:00"
     },
     {
-      "id": "the-decoder-11662197",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/claude_math.jpg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1376\" /></p>\n<p>        An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it.</p>\n<p>The article <a href=\"https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/\">Som...",
-      "link": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
-      "published_at": "2026-12-29T19:06:07+00:00"
-    },
-    {
-      "id": "aws-ml-2853994293",
+      "id": "aws-ml-8890710593",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -632,7 +676,7 @@
       "published_at": "2026-12-29T16:52:04+00:00"
     },
     {
-      "id": "aws-ml-1786010485",
+      "id": "aws-ml-1890435249",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -643,7 +687,7 @@
       "published_at": "2026-12-29T16:50:05+00:00"
     },
     {
-      "id": "github-ai-2223978183",
+      "id": "github-ai-1720371242",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -654,7 +698,7 @@
       "published_at": "2026-12-29T16:00:00+00:00"
     },
     {
-      "id": "thelec-5851521942",
+      "id": "thelec-8041778725",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -665,7 +709,7 @@
       "published_at": "2026-12-29T14:30:03+00:00"
     },
     {
-      "id": "thelec-9933443899",
+      "id": "thelec-1494060342",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -676,18 +720,7 @@
       "published_at": "2026-12-29T14:30:03+00:00"
     },
     {
-      "id": "the-decoder-5743294307",
-      "source_id": "the-decoder",
-      "source_name": "The Decoder",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"758\" src=\"https://the-decoder.com/wp-content/uploads/2026/12/claude_kraken_2.jpeg\" style=\"height: auto; margin-bottom: 10px;\" width=\"1344\" /></p>\n<p>        After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tries to win back users' trust.</p>\n<p>The article <...",
-      "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-      "published_at": "2026-12-29T14:02:07+00:00"
-    },
-    {
-      "id": "geekpark-8518589166",
+      "id": "geekpark-4210071420",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -698,7 +731,7 @@
       "published_at": "2026-12-29T13:40:14+00:00"
     },
     {
-      "id": "thelec-5132223299",
+      "id": "thelec-5793700416",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -709,7 +742,7 @@
       "published_at": "2026-12-29T13:16:44+00:00"
     },
     {
-      "id": "thelec-1280045756",
+      "id": "thelec-4496083517",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -720,7 +753,7 @@
       "published_at": "2026-12-29T13:16:34+00:00"
     },
     {
-      "id": "thelec-3394145506",
+      "id": "thelec-1015205418",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -731,7 +764,7 @@
       "published_at": "2026-12-29T13:16:25+00:00"
     },
     {
-      "id": "thelec-3841638114",
+      "id": "thelec-4221015726",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -742,7 +775,7 @@
       "published_at": "2026-12-29T13:16:22+00:00"
     },
     {
-      "id": "latent-space-1391521067",
+      "id": "latent-space-2771538823",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -753,7 +786,7 @@
       "published_at": "2026-12-29T06:27:20+00:00"
     },
     {
-      "id": "geekpark-4538467936",
+      "id": "geekpark-9190209293",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -764,7 +797,7 @@
       "published_at": "2026-12-29T06:12:41+00:00"
     },
     {
-      "id": "thelec-894990492",
+      "id": "thelec-6527453862",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -775,7 +808,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-2105958506",
+      "id": "thelec-5613528349",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -786,7 +819,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-5881051141",
+      "id": "thelec-3309408848",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -797,7 +830,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "geekpark-84287988",
+      "id": "geekpark-55205713",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -808,7 +841,7 @@
       "published_at": "2026-12-29T00:35:50+00:00"
     },
     {
-      "id": "aws-ml-108266075",
+      "id": "aws-ml-3798195905",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -819,7 +852,7 @@
       "published_at": "2026-12-28T18:05:17+00:00"
     },
     {
-      "id": "aws-ml-745511867",
+      "id": "aws-ml-552650850",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -828,61 +861,6 @@
       "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
       "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
       "published_at": "2026-12-28T17:08:11+00:00"
-    },
-    {
-      "id": "geekpark-6287554146",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "把用户当贼防的 Claude，开始偷偷对你的电脑「搜身」",
-      "summary": "<p>虽然经过最近一系列闹剧，大家对「A 畜」Anthropic 的下限已经有了心理准备，但如果 Claude 本身就是那个间谍软件呢？</p>\n<p>近日，一位国内开发者订了五个月的 Claude Ultra 会员，12 月 16 日晚改代码时账户突然被冻结，申诉无门；次日重开 Pro 账号只活了三天又被封，走谷歌申请退款也被拒。</p>\n<p>这名开发者干脆把 Claude Desktop 客户端拆开逆向，写出开源反检测框架 LiteLoaderCC，顺带在 GitHub 上把桌面端、命令行和安卓端的三端风控机制完整摊开。</p>\n<p>12 月 27 日中午，博主将这份技术拆解整理发上 X 平台，单帖浏览量很快冲过 150 万。</p>\n<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/3c/9a/3c9a437127a5a805641b353fd43def02.png\" /></p>\n<p>逆向曝光帖浏览量迅速突破 150 万｜图片来源：X</p>\n<p>真正引爆众怒的，是安装包里翻出来的一个隐藏设备检查模块，内部代号<strong>「umber-finch」</strong>。</p>\n<p>这个模块平时处于加密休眠状态，像块石头一样躺在本...",
-      "link": "http://www.geekpark.net/news/376057",
-      "published_at": "2026-12-28T16:34:27+00:00"
-    },
-    {
-      "id": "aws-ml-3312779349",
-      "source_id": "aws-ml",
-      "source_name": "AWS Machine Learning",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
-      "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
-      "published_at": "2026-12-28T16:30:45+00:00"
-    },
-    {
-      "id": "github-ai-3323213526",
-      "source_id": "github-ai",
-      "source_name": "GitHub AI & ML",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-      "summary": "<p>When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…</p>\n<p>The post <a href=\"https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/\">Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>",
-      "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
-      "published_at": "2026-12-28T16:00:00+00:00"
-    },
-    {
-      "id": "latent-space-4507195584",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "category": "ai-models",
-      "module": "🤖 模型与研究",
-      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
-      "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
-      "link": "https://latent.space/p/ai-media-2026/",
-      "published_at": "2026-12-28T15:00:00+00:00"
-    },
-    {
-      "id": "geekpark-3399409424",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "自变量，要给造机器人的同行卖「大脑」了",
-      "summary": "<div><section><section style=\"margin-top: 0; margin-bottom: 0; margin-left: 8px; margin-right: 8px;\"><img alt=\"\" src=\"https://imgslim.geekpark.net/uploads/image/file/55/35/553529c67912f6a5d341ca4f2a0714b9.jpg\" style=\"width: 100%; vertical-align: bottom; margin: 0px; background-color: transparent;\" /></section><section><span><span>具身智能，开始走大语言模型走过的路。</span></span></section><section style=\"margin: 48px 0; padding: 0; margin-left: 8px; margin-right: 8px;\"><p style=\"text-align: left; margin-left: 8px; margin-right: 8px; margin: 0;\"><strong style=\"font-weight: bold; line-height: 1.5; color: rgb(5...",
-      "link": "http://www.geekpark.net/news/376052",
-      "published_at": "2026-12-28T10:43:24+00:00"
     }
   ]
 }
