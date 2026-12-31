@@ -1,11 +1,44 @@
 {
-  "generated_at": "2026-12-30T21:12:43.443542+00:00",
+  "generated_at": "2026-12-31T01:50:37.590732+00:00",
   "window_hours": 72,
   "source_count": 21,
-  "count": 81,
+  "count": 83,
   "items": [
     {
-      "id": "aws-ml-1788630165",
+      "id": "geekpark-3245914908",
+      "source_id": "geekpark",
+      "source_name": "极客公园",
+      "category": "industry",
+      "module": "📊 行业观察",
+      "title": "传 Grok「蒸馏」Claude，马斯克炮轰媒体；MiniMax 披露内部 AI 攻防实践，推网络安全解决方案；《变形金刚 8》2027 年开拍",
+      "summary": "<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/32/24/3224f04cf2c5b344b1168093e44c7772.png\" /></p>\n<h2>Grok「蒸馏」Claude 引争议，马斯克炮轰《纽约时报》</h2>\n<p>12 月 31 日，《纽约时报》报道称，SpaceX 工程师曾使用 Anthropic 的模型训练 Grok。马斯克随后在 X 上抨击该报，称近期是他下令暂停 SpaceX 和特斯拉使用 Anthropic 的服务，起因是双方对经过 AI 工具处理的数据如何使用存在分歧。</p>\n<p>《纽约时报》援引知情人士称，SpaceX 团队原计划收集 100 万个由 Claude 分步骤完成编程任务的样例，用来训练 Grok 的编程模型，最终在收集约 10 万个后停止。这种利用一个模型的输出来训练另一个模型的做法，通常被称为「蒸馏」。据该报报道，Anthropic 的服务条款禁止这种做法。</p>\n<p>马斯克称，Grok 使用约 130 万亿个词元进行训练，他认为少量由 Claude 生成的编程样例对 Grok 的训练无关紧要。他还表示，企业使用 AI 工具处理工程数据，工具供应商不应因此取得这些数据的所有权。马斯克称，双...",
+      "link": "http://www.geekpark.net/news/376183",
+      "published_at": "2026-12-31T00:49:46+00:00"
+    },
+    {
+      "id": "aws-ml-7712755991",
+      "source_id": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "category": "ai-products",
+      "module": "🛠️ 产品与工具",
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "published_at": "2026-12-30T23:30:18+00:00"
+    },
+    {
+      "id": "latent-space-2488657287",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+      "link": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+      "published_at": "2026-12-30T22:45:31+00:00"
+    },
+    {
+      "id": "aws-ml-6040215755",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -16,7 +49,7 @@
       "published_at": "2026-12-30T19:26:23+00:00"
     },
     {
-      "id": "the-decoder-5571493863",
+      "id": "the-decoder-4806858353",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -27,7 +60,7 @@
       "published_at": "2026-12-30T18:17:47+00:00"
     },
     {
-      "id": "the-decoder-8369870031",
+      "id": "the-decoder-6014555035",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -38,7 +71,7 @@
       "published_at": "2026-12-30T17:35:15+00:00"
     },
     {
-      "id": "geekpark-6465338571",
+      "id": "geekpark-1034502532",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -49,7 +82,7 @@
       "published_at": "2026-12-30T16:40:55+00:00"
     },
     {
-      "id": "the-decoder-8473047214",
+      "id": "the-decoder-9066622401",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -60,7 +93,7 @@
       "published_at": "2026-12-30T16:38:56+00:00"
     },
     {
-      "id": "aws-ml-7049649808",
+      "id": "aws-ml-6684237258",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -71,7 +104,7 @@
       "published_at": "2026-12-30T16:32:47+00:00"
     },
     {
-      "id": "aws-ml-3416774350",
+      "id": "aws-ml-2868794589",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -82,7 +115,7 @@
       "published_at": "2026-12-30T16:30:52+00:00"
     },
     {
-      "id": "github-ai-7501637428",
+      "id": "github-ai-6130171980",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -93,7 +126,7 @@
       "published_at": "2026-12-30T16:00:00+00:00"
     },
     {
-      "id": "the-decoder-8585245891",
+      "id": "the-decoder-5232096100",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -104,7 +137,7 @@
       "published_at": "2026-12-30T14:46:24+00:00"
     },
     {
-      "id": "the-decoder-6634094363",
+      "id": "the-decoder-5044697857",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -115,7 +148,7 @@
       "published_at": "2026-12-30T13:26:54+00:00"
     },
     {
-      "id": "simon-willison-6274496284",
+      "id": "simon-willison-9104567935",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -126,7 +159,7 @@
       "published_at": "2026-12-30T12:44:22+00:00"
     },
     {
-      "id": "geekpark-7485111501",
+      "id": "geekpark-7099845851",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -137,7 +170,7 @@
       "published_at": "2026-12-30T12:23:59+00:00"
     },
     {
-      "id": "the-decoder-990076743",
+      "id": "the-decoder-8734827282",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -148,7 +181,7 @@
       "published_at": "2026-12-30T11:21:33+00:00"
     },
     {
-      "id": "geekpark-3363645665",
+      "id": "geekpark-6341373145",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -159,7 +192,7 @@
       "published_at": "2026-12-30T10:52:16+00:00"
     },
     {
-      "id": "latent-space-1842282607",
+      "id": "latent-space-383617663",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -170,7 +203,7 @@
       "published_at": "2026-12-30T10:40:07+00:00"
     },
     {
-      "id": "the-decoder-5615119674",
+      "id": "the-decoder-2131525829",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -181,7 +214,7 @@
       "published_at": "2026-12-30T10:08:23+00:00"
     },
     {
-      "id": "the-decoder-5727262427",
+      "id": "the-decoder-9502972737",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -192,7 +225,7 @@
       "published_at": "2026-12-30T09:41:34+00:00"
     },
     {
-      "id": "geekpark-2660812205",
+      "id": "geekpark-5900789189",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -203,7 +236,7 @@
       "published_at": "2026-12-30T03:24:28+00:00"
     },
     {
-      "id": "geekpark-6125753154",
+      "id": "geekpark-9854714264",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -214,7 +247,7 @@
       "published_at": "2026-12-30T03:22:05+00:00"
     },
     {
-      "id": "simon-willison-7039371064",
+      "id": "simon-willison-1213234931",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -225,7 +258,7 @@
       "published_at": "2026-12-30T01:28:11+00:00"
     },
     {
-      "id": "simon-willison-4944444770",
+      "id": "simon-willison-1373758044",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -236,7 +269,7 @@
       "published_at": "2026-12-30T01:19:23+00:00"
     },
     {
-      "id": "geekpark-5900132362",
+      "id": "geekpark-9516949487",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -247,7 +280,7 @@
       "published_at": "2026-12-30T00:26:34+00:00"
     },
     {
-      "id": "thelec-3199854559",
+      "id": "thelec-2858864976",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -258,7 +291,7 @@
       "published_at": "2026-12-29T23:21:12+00:00"
     },
     {
-      "id": "thelec-5519367689",
+      "id": "thelec-398418347",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -269,7 +302,7 @@
       "published_at": "2026-12-29T23:21:12+00:00"
     },
     {
-      "id": "thelec-9555922379",
+      "id": "thelec-8172048144",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -280,7 +313,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-9889350796",
+      "id": "thelec-3715836357",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -291,7 +324,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-4575764895",
+      "id": "thelec-442408144",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -302,7 +335,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-677902672",
+      "id": "thelec-2821624807",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -313,7 +346,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-4307291663",
+      "id": "thelec-1389687565",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -324,7 +357,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-8895010150",
+      "id": "thelec-9169247929",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -335,7 +368,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-675769580",
+      "id": "thelec-5567845198",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -346,7 +379,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-8542463274",
+      "id": "thelec-6795348239",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -357,7 +390,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-6539010570",
+      "id": "thelec-2247840776",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -368,7 +401,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-2690571856",
+      "id": "thelec-9165801390",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -379,7 +412,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-1359411780",
+      "id": "thelec-3866384327",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -390,7 +423,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-6583089567",
+      "id": "thelec-3809023777",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -401,7 +434,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-8163402042",
+      "id": "thelec-2081252406",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -412,7 +445,7 @@
       "published_at": "2026-12-29T22:49:35+00:00"
     },
     {
-      "id": "thelec-7053785303",
+      "id": "thelec-4351400357",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -423,7 +456,7 @@
       "published_at": "2026-12-29T22:49:29+00:00"
     },
     {
-      "id": "thelec-3122022662",
+      "id": "thelec-9482612923",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -434,7 +467,7 @@
       "published_at": "2026-12-29T22:49:24+00:00"
     },
     {
-      "id": "thelec-8483577765",
+      "id": "thelec-7659650459",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -445,7 +478,7 @@
       "published_at": "2026-12-29T22:49:22+00:00"
     },
     {
-      "id": "thelec-882997720",
+      "id": "thelec-7907745349",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -456,7 +489,7 @@
       "published_at": "2026-12-29T22:49:20+00:00"
     },
     {
-      "id": "latent-space-8749323584",
+      "id": "latent-space-2809717630",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -467,7 +500,7 @@
       "published_at": "2026-12-29T21:57:06+00:00"
     },
     {
-      "id": "simon-willison-3174452804",
+      "id": "simon-willison-92270129",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -478,7 +511,7 @@
       "published_at": "2026-12-29T20:24:35+00:00"
     },
     {
-      "id": "the-decoder-8014875650",
+      "id": "the-decoder-1823603106",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -489,7 +522,7 @@
       "published_at": "2026-12-29T19:06:07+00:00"
     },
     {
-      "id": "aws-ml-9743922485",
+      "id": "aws-ml-8701079755",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -500,7 +533,7 @@
       "published_at": "2026-12-29T16:52:04+00:00"
     },
     {
-      "id": "aws-ml-1012497308",
+      "id": "aws-ml-5473589262",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -511,7 +544,7 @@
       "published_at": "2026-12-29T16:50:05+00:00"
     },
     {
-      "id": "github-ai-295968314",
+      "id": "github-ai-6433725525",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -522,7 +555,7 @@
       "published_at": "2026-12-29T16:00:00+00:00"
     },
     {
-      "id": "thelec-5618802149",
+      "id": "thelec-8923097910",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -533,7 +566,7 @@
       "published_at": "2026-12-29T14:30:03+00:00"
     },
     {
-      "id": "thelec-9786718861",
+      "id": "thelec-8700915129",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -544,7 +577,7 @@
       "published_at": "2026-12-29T14:30:03+00:00"
     },
     {
-      "id": "the-decoder-874957522",
+      "id": "the-decoder-4014596040",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -555,7 +588,7 @@
       "published_at": "2026-12-29T14:02:07+00:00"
     },
     {
-      "id": "geekpark-5775406494",
+      "id": "geekpark-6608552494",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -566,7 +599,7 @@
       "published_at": "2026-12-29T13:40:14+00:00"
     },
     {
-      "id": "thelec-5651781568",
+      "id": "thelec-717592815",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -577,7 +610,7 @@
       "published_at": "2026-12-29T13:16:44+00:00"
     },
     {
-      "id": "thelec-9705720887",
+      "id": "thelec-7990038415",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -588,7 +621,7 @@
       "published_at": "2026-12-29T13:16:34+00:00"
     },
     {
-      "id": "thelec-7337456284",
+      "id": "thelec-3651663324",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -599,7 +632,7 @@
       "published_at": "2026-12-29T13:16:25+00:00"
     },
     {
-      "id": "thelec-3185875015",
+      "id": "thelec-66768960",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -610,7 +643,7 @@
       "published_at": "2026-12-29T13:16:22+00:00"
     },
     {
-      "id": "latent-space-7342436609",
+      "id": "latent-space-5061184742",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -621,7 +654,7 @@
       "published_at": "2026-12-29T06:27:20+00:00"
     },
     {
-      "id": "geekpark-5981110297",
+      "id": "geekpark-75944585",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -632,7 +665,7 @@
       "published_at": "2026-12-29T06:12:41+00:00"
     },
     {
-      "id": "thelec-9899248518",
+      "id": "thelec-3609653362",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -643,7 +676,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-6411459098",
+      "id": "thelec-1713118863",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -654,7 +687,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-2437356365",
+      "id": "thelec-4165849941",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -665,7 +698,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-453518403",
+      "id": "thelec-8821872852",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -676,7 +709,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-8609002297",
+      "id": "thelec-130482250",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -687,7 +720,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-9374629654",
+      "id": "thelec-1946002987",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -698,7 +731,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-8750923602",
+      "id": "thelec-6111996586",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -709,7 +742,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-7840578091",
+      "id": "thelec-6383937115",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -720,7 +753,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-8277879175",
+      "id": "thelec-1970485506",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -731,7 +764,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "geekpark-7130984530",
+      "id": "geekpark-5541295344",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -742,7 +775,7 @@
       "published_at": "2026-12-29T00:35:50+00:00"
     },
     {
-      "id": "thelec-6855837400",
+      "id": "thelec-211802324",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -753,7 +786,7 @@
       "published_at": "2026-12-28T22:44:21+00:00"
     },
     {
-      "id": "aws-ml-2038093284",
+      "id": "aws-ml-3486231483",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -764,7 +797,7 @@
       "published_at": "2026-12-28T18:05:17+00:00"
     },
     {
-      "id": "aws-ml-7100350753",
+      "id": "aws-ml-5977931107",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -775,7 +808,7 @@
       "published_at": "2026-12-28T17:08:11+00:00"
     },
     {
-      "id": "geekpark-3113844919",
+      "id": "geekpark-9798977310",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -786,7 +819,7 @@
       "published_at": "2026-12-28T16:34:27+00:00"
     },
     {
-      "id": "aws-ml-9897354819",
+      "id": "aws-ml-8527660111",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -797,7 +830,7 @@
       "published_at": "2026-12-28T16:30:45+00:00"
     },
     {
-      "id": "github-ai-3722407364",
+      "id": "github-ai-9937097768",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -808,7 +841,7 @@
       "published_at": "2026-12-28T16:00:00+00:00"
     },
     {
-      "id": "latent-space-5951217488",
+      "id": "latent-space-2932059382",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -819,7 +852,7 @@
       "published_at": "2026-12-28T15:00:00+00:00"
     },
     {
-      "id": "geekpark-6524688",
+      "id": "geekpark-9461903905",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -830,7 +863,7 @@
       "published_at": "2026-12-28T10:43:24+00:00"
     },
     {
-      "id": "thelec-4599062075",
+      "id": "thelec-9829516129",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -841,7 +874,7 @@
       "published_at": "2026-12-28T10:35:51+00:00"
     },
     {
-      "id": "geekpark-8587153195",
+      "id": "geekpark-1770617764",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -852,7 +885,7 @@
       "published_at": "2026-12-28T08:08:10+00:00"
     },
     {
-      "id": "geekpark-4553689775",
+      "id": "geekpark-8819795948",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -863,7 +896,7 @@
       "published_at": "2026-12-28T06:51:56+00:00"
     },
     {
-      "id": "geekpark-832670722",
+      "id": "geekpark-5935296111",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -874,7 +907,7 @@
       "published_at": "2026-12-28T06:40:47+00:00"
     },
     {
-      "id": "geekpark-832347885",
+      "id": "geekpark-5355773232",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -883,17 +916,6 @@
       "summary": "<section>\n<p><strong>作者｜李苏</strong></p>\n<p><strong>编辑｜郑玄</strong></p>\n</section>\n<p>近期，拼多多客服热线推出一项面向老年用户的新服务。年满 60 周岁并在拼多多 App 完成实名认证且账号信用正常的用户，拨打电话后会被系统自动识别，语音导航随之简化，人工客服优先接入。在线客服也缩短了人工入口，聊天场景支持语音转文字。</p>\n<p>此前，天津一位老人误把饲料玉米面当成食用玉米粉，24.96 元的订单在几次沟通后仍没有解决。热线升级后，她在 10 秒内接通人工，客服协助完成退款。</p>\n<p>拼多多的生意建立在大量普通用户持续完成交易之上，平台需要降低每一次购物的阻力。对不熟悉智能手机的老人来说，人工客服也可以构成技术效率。系统处理标准化信息，人工帮助用户把问题说清楚，原本可能中断的售后得以完成。</p>\n<p>过去，平台更擅长用产品和算法提高交易效率，客服往往被看作售后成本。拼多多此次调整提供了一个不同的观察角度。对于已经跨越下载和支付门槛的老年用户，购物之后的服务决定了他们能否成为长期的平台用户，技术普惠由此进入用户经营。</p>\n<p>中国互联网络信息中心发布的《互联网助力数字消费发展蓝皮书》显示，全国 60 周岁以上网民的网购使用率达到 69.8%。老人已经成为网络消费的重要参与者，平...",
       "link": "http://www.geekpark.net/news/376020",
       "published_at": "2026-12-28T06:16:16+00:00"
-    },
-    {
-      "id": "geekpark-5920422659",
-      "source_id": "geekpark",
-      "source_name": "极客公园",
-      "category": "industry",
-      "module": "📊 行业观察",
-      "title": "抖音将治理「同质化 AI 短剧」；华为高管称下一目标是手机出货 2 亿；智元预热「具身偶像」机器人 NORA",
-      "summary": "<div>\n<div><img src=\"https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=NWRjMDhiMzE5MDdhZjQyNzQ5ZDY2NmFkOWI0NTQ4YTdfd1ZWbGlZeGo3Sk5KaHBvZGE5VzdVZllIMVJPZHJxVktfVG9rZW46Q3kxSmIzMHpHb1dTcXB4QlJNQ2NIcXJEblljXzE3OTg0MTkzMzM6MTc5ODQyMjkzM19WNA&amp;add_watermark=true&amp;scene_type=CCM\" /></div>\n<h2><strong>华为何刚谈下一个目标：手机发货量重返 2 亿台</strong></h2>\n<div><img src=\"https://geek.feishu.cn/space/api/box/stream/download/asynccode/?code=NTk2YWNmMWY5ZTkyNWIyMzhiYTJjZTJmYmY0M2IyMGVfbXhUOUVvQzVHb2pwdng4SmUxMFcwVHVTbmw5SkVqaUdfVG9rZW46VDVNZmJrVE80b3hCdkh4TkMxUGNlRnRlbmFiXzE3OTg0MTkzMzM6MTc5OD...",
-      "link": "http://www.geekpark.net/news/375977",
-      "published_at": "2026-12-28T00:57:48+00:00"
     }
   ]
 }
