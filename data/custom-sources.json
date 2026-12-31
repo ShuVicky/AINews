@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-31T17:06:01.462813+00:00",
+  "generated_at": "2026-12-31T22:46:44.913035+00:00",
   "window_hours": 72,
   "source_count": 21,
-  "count": 78,
+  "count": 77,
   "items": [
     {
-      "id": "aws-ml-7835939634",
+      "id": "latent-space-4884697748",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then one day I watched JSConf Iceland from home, wrote up what I’d understood of Dan Abramov’s talk on Concurrent React, and Dan shared it. Was that luck? And what do you call ...",
+      "link": "https://latent.space/p/2026-recap/",
+      "published_at": "2026-12-31T21:37:40+00:00"
+    },
+    {
+      "id": "aws-ml-5775444837",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
       "module": "🛠️ 产品与工具",
-      "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
-      "summary": "Samsung Account's SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to help operate a service used by about 2.1 billion people. In this second post, see how the system is used day to day, how the team's work has shifted toward agentic engineering, and how they're preparing for greater operational autonomy.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
-      "published_at": "2026-12-31T15:38:20+00:00"
+      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes.",
+      "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+      "published_at": "2026-12-31T17:56:15+00:00"
     },
     {
-      "id": "aws-ml-3804631383",
-      "source_id": "aws-ml",
-      "source_name": "AWS Machine Learning",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
-      "summary": "The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people. Part 1 covers the multiagent architecture and the foundations for dependable operations: managed runtime, observability, evaluation, and guardrails, with humans in control of higher-risk changes.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
-      "published_at": "2026-12-31T15:38:00+00:00"
-    },
-    {
-      "id": "the-decoder-6472700064",
+      "id": "the-decoder-7110726586",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -38,7 +38,7 @@
       "published_at": "2026-12-31T13:59:56+00:00"
     },
     {
-      "id": "the-decoder-2853209583",
+      "id": "the-decoder-3797797075",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -49,7 +49,7 @@
       "published_at": "2026-12-31T13:31:12+00:00"
     },
     {
-      "id": "the-decoder-4566555961",
+      "id": "the-decoder-2570698011",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -60,7 +60,7 @@
       "published_at": "2026-12-31T12:33:29+00:00"
     },
     {
-      "id": "geekpark-1734463763",
+      "id": "geekpark-4929244860",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -71,7 +71,7 @@
       "published_at": "2026-12-31T11:57:09+00:00"
     },
     {
-      "id": "the-decoder-7517361338",
+      "id": "the-decoder-7473967344",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -82,7 +82,7 @@
       "published_at": "2026-12-31T11:07:55+00:00"
     },
     {
-      "id": "the-decoder-83216089",
+      "id": "the-decoder-5028015981",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -93,7 +93,7 @@
       "published_at": "2026-12-31T09:55:57+00:00"
     },
     {
-      "id": "latent-space-141807523",
+      "id": "latent-space-1993531682",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -104,7 +104,7 @@
       "published_at": "2026-12-31T06:33:49+00:00"
     },
     {
-      "id": "thelec-7443402031",
+      "id": "thelec-5060786330",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -115,7 +115,7 @@
       "published_at": "2026-12-31T01:49:21+00:00"
     },
     {
-      "id": "thelec-3387713937",
+      "id": "thelec-2166858915",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -126,7 +126,7 @@
       "published_at": "2026-12-31T01:49:10+00:00"
     },
     {
-      "id": "thelec-4615372805",
+      "id": "thelec-6694854109",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -137,7 +137,7 @@
       "published_at": "2026-12-31T01:48:58+00:00"
     },
     {
-      "id": "thelec-4052297976",
+      "id": "thelec-2559059656",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -148,7 +148,7 @@
       "published_at": "2026-12-31T01:48:56+00:00"
     },
     {
-      "id": "thelec-9658289033",
+      "id": "thelec-8380750337",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -159,7 +159,7 @@
       "published_at": "2026-12-31T01:48:53+00:00"
     },
     {
-      "id": "thelec-1112972697",
+      "id": "thelec-7630753850",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -170,7 +170,7 @@
       "published_at": "2026-12-31T01:48:51+00:00"
     },
     {
-      "id": "thelec-3750234518",
+      "id": "thelec-9358856742",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -181,7 +181,7 @@
       "published_at": "2026-12-31T01:48:19+00:00"
     },
     {
-      "id": "thelec-1385035639",
+      "id": "thelec-6129507754",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -192,7 +192,7 @@
       "published_at": "2026-12-31T01:48:18+00:00"
     },
     {
-      "id": "thelec-5450713776",
+      "id": "thelec-3464697387",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -203,7 +203,7 @@
       "published_at": "2026-12-31T01:48:16+00:00"
     },
     {
-      "id": "geekpark-9365781027",
+      "id": "geekpark-4706985662",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -214,7 +214,7 @@
       "published_at": "2026-12-31T00:49:46+00:00"
     },
     {
-      "id": "aws-ml-155801698",
+      "id": "aws-ml-3369911620",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -225,7 +225,7 @@
       "published_at": "2026-12-30T23:30:18+00:00"
     },
     {
-      "id": "latent-space-6779351977",
+      "id": "latent-space-3514857893",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -236,7 +236,7 @@
       "published_at": "2026-12-30T22:45:31+00:00"
     },
     {
-      "id": "aws-ml-8846150687",
+      "id": "aws-ml-3692207450",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -247,7 +247,7 @@
       "published_at": "2026-12-30T19:26:23+00:00"
     },
     {
-      "id": "the-decoder-1433247718",
+      "id": "the-decoder-6649392595",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -258,7 +258,7 @@
       "published_at": "2026-12-30T18:17:47+00:00"
     },
     {
-      "id": "the-decoder-5437507049",
+      "id": "the-decoder-5470066459",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -269,7 +269,7 @@
       "published_at": "2026-12-30T17:35:15+00:00"
     },
     {
-      "id": "geekpark-414222114",
+      "id": "geekpark-4807205711",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -280,7 +280,7 @@
       "published_at": "2026-12-30T16:40:55+00:00"
     },
     {
-      "id": "the-decoder-1112300672",
+      "id": "the-decoder-5003075172",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -291,7 +291,7 @@
       "published_at": "2026-12-30T16:38:56+00:00"
     },
     {
-      "id": "aws-ml-3077883460",
+      "id": "aws-ml-7666126527",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -302,7 +302,7 @@
       "published_at": "2026-12-30T16:32:47+00:00"
     },
     {
-      "id": "aws-ml-1746165541",
+      "id": "aws-ml-4575899383",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -313,7 +313,7 @@
       "published_at": "2026-12-30T16:30:52+00:00"
     },
     {
-      "id": "github-ai-8015388953",
+      "id": "github-ai-7467108781",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -324,7 +324,7 @@
       "published_at": "2026-12-30T16:00:00+00:00"
     },
     {
-      "id": "the-decoder-6005199082",
+      "id": "the-decoder-1413404578",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -335,7 +335,7 @@
       "published_at": "2026-12-30T14:46:24+00:00"
     },
     {
-      "id": "the-decoder-5523232198",
+      "id": "the-decoder-5355167973",
       "source_id": "the-decoder",
       "source_name": "The Decoder",
       "category": "industry",
@@ -346,7 +346,7 @@
       "published_at": "2026-12-30T13:26:54+00:00"
     },
     {
-      "id": "simon-willison-1208993460",
+      "id": "simon-willison-9527792280",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -357,7 +357,7 @@
       "published_at": "2026-12-30T12:44:22+00:00"
     },
     {
-      "id": "geekpark-4122177570",
+      "id": "geekpark-4122999127",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -368,7 +368,7 @@
       "published_at": "2026-12-30T10:52:16+00:00"
     },
     {
-      "id": "latent-space-1088624772",
+      "id": "latent-space-192595239",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -379,7 +379,7 @@
       "published_at": "2026-12-30T10:40:07+00:00"
     },
     {
-      "id": "geekpark-259867355",
+      "id": "geekpark-95725967",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -390,7 +390,7 @@
       "published_at": "2026-12-30T03:24:28+00:00"
     },
     {
-      "id": "geekpark-9522771489",
+      "id": "geekpark-1054044781",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -401,7 +401,7 @@
       "published_at": "2026-12-30T03:22:05+00:00"
     },
     {
-      "id": "simon-willison-3306137943",
+      "id": "simon-willison-472902488",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -412,7 +412,7 @@
       "published_at": "2026-12-30T01:28:11+00:00"
     },
     {
-      "id": "simon-willison-5879363545",
+      "id": "simon-willison-2196727871",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -423,7 +423,7 @@
       "published_at": "2026-12-30T01:19:23+00:00"
     },
     {
-      "id": "geekpark-2113508083",
+      "id": "geekpark-3782722657",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -434,7 +434,18 @@
       "published_at": "2026-12-30T00:26:34+00:00"
     },
     {
-      "id": "thelec-1660057469",
+      "id": "huggingface-369497897",
+      "source_id": "huggingface",
+      "source_name": "HuggingFace Blog",
+      "category": "ai-models",
+      "module": "🤖 模型与研究",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "",
+      "link": "https://huggingface.co/blog/agentic-resource-discovery",
+      "published_at": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "id": "thelec-4285617931",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -445,7 +456,7 @@
       "published_at": "2026-12-29T23:21:12+00:00"
     },
     {
-      "id": "thelec-903389458",
+      "id": "thelec-2460805307",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -456,7 +467,7 @@
       "published_at": "2026-12-29T23:21:12+00:00"
     },
     {
-      "id": "thelec-5478626088",
+      "id": "thelec-9116140182",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -467,7 +478,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-6155842234",
+      "id": "thelec-4245790881",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -478,7 +489,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-6919738257",
+      "id": "thelec-9144018934",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -489,7 +500,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-5827678162",
+      "id": "thelec-4145013806",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -500,7 +511,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-9491612018",
+      "id": "thelec-3435100469",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -511,7 +522,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-9474798",
+      "id": "thelec-433193641",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -522,7 +533,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-4273373336",
+      "id": "thelec-4273751838",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -533,7 +544,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-2004626676",
+      "id": "thelec-5861883900",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -544,7 +555,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-5076582034",
+      "id": "thelec-153006370",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -555,7 +566,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-2950993747",
+      "id": "thelec-295277670",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -566,7 +577,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-2195238653",
+      "id": "thelec-1215648078",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -577,7 +588,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-6112331363",
+      "id": "thelec-4530613060",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -588,7 +599,7 @@
       "published_at": "2026-12-29T23:20:49+00:00"
     },
     {
-      "id": "thelec-9058011713",
+      "id": "thelec-1514839055",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -599,7 +610,7 @@
       "published_at": "2026-12-29T22:49:35+00:00"
     },
     {
-      "id": "thelec-9122758617",
+      "id": "thelec-1633776980",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -610,7 +621,7 @@
       "published_at": "2026-12-29T22:49:29+00:00"
     },
     {
-      "id": "thelec-560652061",
+      "id": "thelec-575658055",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -621,7 +632,7 @@
       "published_at": "2026-12-29T22:49:24+00:00"
     },
     {
-      "id": "thelec-1679724198",
+      "id": "thelec-170516392",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -632,7 +643,7 @@
       "published_at": "2026-12-29T22:49:22+00:00"
     },
     {
-      "id": "thelec-1271723420",
+      "id": "thelec-9099004500",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -643,7 +654,7 @@
       "published_at": "2026-12-29T22:49:20+00:00"
     },
     {
-      "id": "latent-space-4136156827",
+      "id": "latent-space-577966037",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -654,7 +665,7 @@
       "published_at": "2026-12-29T21:57:06+00:00"
     },
     {
-      "id": "simon-willison-6747145701",
+      "id": "simon-willison-4917422350",
       "source_id": "simon-willison",
       "source_name": "Simon Willison",
       "category": "industry",
@@ -665,7 +676,7 @@
       "published_at": "2026-12-29T20:24:35+00:00"
     },
     {
-      "id": "aws-ml-8890710593",
+      "id": "aws-ml-8398576764",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -676,7 +687,7 @@
       "published_at": "2026-12-29T16:52:04+00:00"
     },
     {
-      "id": "aws-ml-1890435249",
+      "id": "aws-ml-8033951245",
       "source_id": "aws-ml",
       "source_name": "AWS Machine Learning",
       "category": "ai-products",
@@ -687,7 +698,7 @@
       "published_at": "2026-12-29T16:50:05+00:00"
     },
     {
-      "id": "github-ai-1720371242",
+      "id": "github-ai-7417744327",
       "source_id": "github-ai",
       "source_name": "GitHub AI & ML",
       "category": "ai-products",
@@ -698,7 +709,7 @@
       "published_at": "2026-12-29T16:00:00+00:00"
     },
     {
-      "id": "thelec-8041778725",
+      "id": "thelec-2446056432",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -709,7 +720,7 @@
       "published_at": "2026-12-29T14:30:03+00:00"
     },
     {
-      "id": "thelec-1494060342",
+      "id": "thelec-3566814841",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -720,7 +731,7 @@
       "published_at": "2026-12-29T14:30:03+00:00"
     },
     {
-      "id": "geekpark-4210071420",
+      "id": "geekpark-1581808405",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -731,7 +742,7 @@
       "published_at": "2026-12-29T13:40:14+00:00"
     },
     {
-      "id": "thelec-5793700416",
+      "id": "thelec-2324151878",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -742,7 +753,7 @@
       "published_at": "2026-12-29T13:16:44+00:00"
     },
     {
-      "id": "thelec-4496083517",
+      "id": "thelec-2652045876",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -753,7 +764,7 @@
       "published_at": "2026-12-29T13:16:34+00:00"
     },
     {
-      "id": "thelec-1015205418",
+      "id": "thelec-1004239241",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -764,7 +775,7 @@
       "published_at": "2026-12-29T13:16:25+00:00"
     },
     {
-      "id": "thelec-4221015726",
+      "id": "thelec-2688661097",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -775,7 +786,7 @@
       "published_at": "2026-12-29T13:16:22+00:00"
     },
     {
-      "id": "latent-space-2771538823",
+      "id": "latent-space-6778353596",
       "source_id": "latent-space",
       "source_name": "Latent Space",
       "category": "ai-models",
@@ -786,7 +797,7 @@
       "published_at": "2026-12-29T06:27:20+00:00"
     },
     {
-      "id": "geekpark-9190209293",
+      "id": "geekpark-5743801933",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -797,7 +808,7 @@
       "published_at": "2026-12-29T06:12:41+00:00"
     },
     {
-      "id": "thelec-6527453862",
+      "id": "thelec-9003429243",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -808,7 +819,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-5613528349",
+      "id": "thelec-6994861278",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -819,7 +830,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "thelec-3309408848",
+      "id": "thelec-4325040389",
       "source_id": "thelec",
       "source_name": "TheElec",
       "category": "supply-chain",
@@ -830,7 +841,7 @@
       "published_at": "2026-12-29T05:29:59+00:00"
     },
     {
-      "id": "geekpark-55205713",
+      "id": "geekpark-3921237592",
       "source_id": "geekpark",
       "source_name": "极客公园",
       "category": "industry",
@@ -839,28 +850,6 @@
       "summary": "<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/21/de/21dec5999890c7937a59d1be9d22073f.png\" /></p>\n<h1><strong>DeepSeek 研究员：现在不能「大睡」，今年来了很多华为卡</strong></h1>\n<p>近日，DeepSeek 算子研发工程师刘胜与发布长文总结 2026 年，其有关 AI 的言论引起关注。他认为 AI 的海啸逐渐吞没越来越多的领域，但自己作为研究员还不能「大睡」。</p>\n<p>他预测在 2027 年，AI 会如重卡一样继续碾压一个个行业，RSI（递归自我改进）的飞轮也将继续旋转，逐渐把人类从 AI 进化的链条中摘除。</p>\n<p>他还透露，今年 DeepSeek「来了很多华为卡」，团队将相关算子的 MFU（模型浮点运算利用率）优化至 95% 以上。「那时，每当大家报出一个性能数字，所有人就会停下手中的事，一起欢呼。」（来源：财联社）</p>\n<p style=\"text-align: center;\"><img src=\"https://imgslim.geekpark.net/uploads/image/file/ce/0e/ce0e5bd0041352bb9...",
       "link": "http://www.geekpark.net/news/376058",
       "published_at": "2026-12-29T00:35:50+00:00"
-    },
-    {
-      "id": "aws-ml-3798195905",
-      "source_id": "aws-ml",
-      "source_name": "AWS Machine Learning",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-      "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-      "published_at": "2026-12-28T18:05:17+00:00"
-    },
-    {
-      "id": "aws-ml-552650850",
-      "source_id": "aws-ml",
-      "source_name": "AWS Machine Learning",
-      "category": "ai-products",
-      "module": "🛠️ 产品与工具",
-      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
-      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
-      "published_at": "2026-12-28T17:08:11+00:00"
     }
   ]
 }
